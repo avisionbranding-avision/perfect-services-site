@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-28T15:55:00Z",
- "now": "Revisei os títulos dos artigos de hoje e as dicas de 6 cidades (Pacolet, Wellford, Mauldin, Travelers Rest, Campobello, Moore); 3 títulos longos encurtados.",
+ "updatedAt": "2026-11-28T18:55:00Z",
+ "now": "Revisei 596 artigos e as dicas de 6 cidades (Simpsonville, Berea, Liberty, Gantt, Parker, Pickens); 3 títulos longos encurtados.",
  "items": [
   {
    "id": "seo-diretorios",
@@ -1233,6 +1233,20 @@
    "foundAt": "2026-11-28",
    "doneAt": "2026-11-28T15:55:00Z",
    "result": "3 títulos reduzidos para 61 a 64 caracteres; build e links ok."
+  },
+  {
+   "id": "seo-titulos-berea-i85-2026-11-28c",
+   "title": "Encurtar 3 títulos acima de 65 caracteres (Berea e I-85 em Greer)",
+   "area": "conteudo",
+   "owner": "auto",
+   "status": "feita",
+   "priority": 3,
+   "page": "https://perfectservicespaintingcleaning.com/blog/",
+   "why": "Títulos de 66 a 68 caracteres são cortados no Google.",
+   "action": "Títulos reduzidos para até 55 caracteres.",
+   "foundAt": "2026-11-28",
+   "doneAt": "2026-11-28",
+   "result": "3 títulos encurtados; entram no ar às 7h"
   }
  ]
 }

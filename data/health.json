@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-28T15:55:00Z",
+ "checkedAt": "2026-11-28T18:55:00Z",
  "overall": "warning",
  "checks": [
   {
@@ -76,9 +76,14 @@
   }
  ],
  "fixes": [
-  "Encurtados 3 títulos de artigos longos (I-85, Startex, ZIP 29651)"
+  "Encurtados 3 títulos de artigos longos (Berea e I-85 em Greer)"
  ],
  "history": [
+  {
+   "at": "2026-11-28T18:55:00Z",
+   "overall": "warning",
+   "summary": "Aviso: temas de Greer acabando; 3 títulos encurtados; 6 cidades e 3 diretórios verificados"
+  },
   {
    "at": "2026-11-28T15:55:00Z",
    "overall": "warning",
@@ -373,11 +378,6 @@
    "at": "2026-11-21T03:50:00Z",
    "overall": "ok",
    "summary": "Tudo certo; 1 melhoria automática de conteúdo"
-  },
-  {
-   "at": "2026-11-21T00:55:00Z",
-   "overall": "ok",
-   "summary": "Tudo certo"
   }
  ]
 }
