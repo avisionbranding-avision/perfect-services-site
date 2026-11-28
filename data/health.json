@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-28T12:45:00Z",
+ "checkedAt": "2026-11-28T15:55:00Z",
  "overall": "warning",
  "checks": [
   {
@@ -24,7 +24,7 @@
    "id": "daily_run",
    "label": "Rotina diária",
    "status": "ok",
-   "detail": "Rotina de hoje (28/11) rodou: 32 artigos. Observação: 27/11 ficou sem artigos"
+   "detail": "Rotina de hoje (28/11) rodou: 32 artigos"
   },
   {
    "id": "daily_count",
@@ -60,7 +60,7 @@
    "id": "sitemap",
    "label": "Sitemap",
    "status": "ok",
-   "detail": "1105 páginas no sitemap, igual ao esperado"
+   "detail": "1137 páginas no sitemap, igual ao esperado"
   },
   {
    "id": "gtm",
@@ -76,9 +76,14 @@
   }
  ],
  "fixes": [
-  "Encurtados 3 títulos de artigos de hoje (até 61 caracteres)"
+  "Encurtados 3 títulos de artigos longos (I-85, Startex, ZIP 29651)"
  ],
  "history": [
+  {
+   "at": "2026-11-28T15:55:00Z",
+   "overall": "warning",
+   "summary": "Aviso: temas de Greer acabando; 3 títulos encurtados"
+  },
   {
    "at": "2026-11-28T12:45:00Z",
    "overall": "warning",
@@ -371,11 +376,6 @@
   },
   {
    "at": "2026-11-21T00:55:00Z",
-   "overall": "ok",
-   "summary": "Tudo certo"
-  },
-  {
-   "at": "2026-11-20T21:50:00Z",
    "overall": "ok",
    "summary": "Tudo certo"
   }

@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-28T12:45:00Z",
- "now": "Revisei 596 artigos (títulos, descrições e aberturas) e as dicas de 6 cidades; 3 títulos longos de hoje encurtados; o dia 27/11 ficou sem artigos.",
+ "updatedAt": "2026-11-28T15:55:00Z",
+ "now": "Revisei os títulos dos artigos de hoje e as dicas de 6 cidades (Pacolet, Wellford, Mauldin, Travelers Rest, Campobello, Moore); 3 títulos longos encurtados.",
  "items": [
   {
    "id": "seo-diretorios",
@@ -1219,6 +1219,20 @@
    "foundAt": "2026-11-28",
    "doneAt": "2026-11-28T12:45:00Z",
    "result": "Títulos de 3 artigos de 28/11 encurtados para até 61 caracteres (I-85 mudança, I-85 Airbnb, limpeza brasileira)"
+  },
+  {
+   "id": "seo-titulos-i85-startex-29651-2026-11-28b",
+   "title": "Encurtar 3 títulos de artigos de hoje (I-85, Startex, ZIP 29651)",
+   "area": "conteudo",
+   "owner": "auto",
+   "status": "feita",
+   "priority": 3,
+   "page": null,
+   "why": "Títulos com 70 a 95 caracteres são cortados nos resultados do Google.",
+   "action": "Reduzir cada título para até 65 caracteres mantendo cidade e serviço.",
+   "foundAt": "2026-11-28",
+   "doneAt": "2026-11-28T15:55:00Z",
+   "result": "3 títulos reduzidos para 61 a 64 caracteres; build e links ok."
   }
  ]
 }
