@@ -1,12 +1,12 @@
 {
- "checkedAt": "2026-11-28T09:45:00Z",
- "overall": "error",
+ "checkedAt": "2026-11-28T12:45:00Z",
+ "overall": "warning",
  "checks": [
   {
    "id": "build",
    "label": "Geração do site",
    "status": "ok",
-   "detail": "1105 páginas geradas"
+   "detail": "1137 páginas geradas"
   },
   {
    "id": "links",
@@ -23,26 +23,26 @@
   {
    "id": "daily_run",
    "label": "Rotina diária",
-   "status": "error",
-   "detail": "Sem artigos de ontem (27/11) nem de hoje: o último dia publicado foi 26/11. A rotina das 7h de São Paulo não rodou em 27/11 nem em 28/11 até agora. Verificar a rotina diária"
+   "status": "ok",
+   "detail": "Rotina de hoje (28/11) rodou: 32 artigos. Observação: 27/11 ficou sem artigos"
   },
   {
    "id": "daily_count",
    "label": "Quantidade de artigos",
-   "status": "warning",
-   "detail": "Nenhum artigo novo desde 26/11 (32 artigos naquele dia)"
+   "status": "ok",
+   "detail": "32 artigos hoje (28/11)"
   },
   {
    "id": "gbp_posts",
    "label": "Posts do Google Meu Negócio",
-   "status": "warning",
-   "detail": "Posts do Google Meu Negócio de 27/11 não foram gerados (último: 26/11)"
+   "status": "ok",
+   "detail": "3 posts do Google Meu Negócio de hoje, sem telefone, link ou e-mail"
   },
   {
    "id": "greer_queue",
    "label": "Temas de Greer",
    "status": "warning",
-   "detail": "Temas de Greer acabando: 5 dias restantes. Pedir novos ângulos"
+   "detail": "Temas de Greer acabando: 4 dias restantes. Pedir novos ângulos"
   },
   {
    "id": "cities",
@@ -75,8 +75,15 @@
    "detail": "Formulários enviam para /api/lead no build do Cloudflare"
   }
  ],
- "fixes": [],
+ "fixes": [
+  "Encurtados 3 títulos de artigos de hoje (até 61 caracteres)"
+ ],
  "history": [
+  {
+   "at": "2026-11-28T12:45:00Z",
+   "overall": "warning",
+   "summary": "Rotina diária voltou (32 artigos); site e links ok; 6 cidades e 3 diretórios verificados; 3 títulos encurtados"
+  },
   {
    "at": "2026-11-28T09:45:00Z",
    "overall": "error",
@@ -369,11 +376,6 @@
   },
   {
    "at": "2026-11-20T21:50:00Z",
-   "overall": "ok",
-   "summary": "Tudo certo"
-  },
-  {
-   "at": "2026-11-20T18:55:00Z",
    "overall": "ok",
    "summary": "Tudo certo"
   }

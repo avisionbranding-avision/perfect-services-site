@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-28T09:45:00Z",
- "now": "Revisei as dicas de 6 cidades (Woodruff, Reidville, Five Forks, Pauline, Gray Court, Pelzer) e o estado do site; sem correções automáticas nesta rodada.",
+ "updatedAt": "2026-11-28T12:45:00Z",
+ "now": "Revisei 596 artigos (títulos, descrições e aberturas) e as dicas de 6 cidades; 3 títulos longos de hoje encurtados; o dia 27/11 ficou sem artigos.",
  "items": [
   {
    "id": "seo-diretorios",
@@ -1197,14 +1197,28 @@
    "title": "Rotina diária parada desde 26/11: retomar a publicação",
    "area": "tecnico",
    "owner": "voce",
-   "status": "aberta",
+   "status": "feita",
    "priority": 1,
    "page": "https://perfectservicespaintingcleaning.com/blog/",
    "why": "Não há commit 'Daily articles' em 27/11 nem em 28/11; o site parou de receber os 32 artigos por dia.",
    "action": "Conferir a rotina diária (agendamento e erros da última execução) e reiniciar.",
    "foundAt": "2026-11-28",
-   "doneAt": null,
-   "result": null
+   "doneAt": "2026-11-28T12:45:00Z",
+   "result": "A rotina rodou às 10h UTC de 28/11 com 32 artigos; o dia 27/11 não teve artigos."
+  },
+  {
+   "id": "seo-titulo-i85-brazilian-2026-11-28",
+   "title": "Encurtar 3 títulos de artigos publicados hoje",
+   "area": "conteudo",
+   "owner": "auto",
+   "status": "feita",
+   "priority": 3,
+   "page": "https://perfectservicespaintingcleaning.com/blog/",
+   "why": "Títulos com 67 a 72 caracteres são cortados no Google.",
+   "action": "Reduzir os títulos para 52 a 61 caracteres, sem mudar o endereço.",
+   "foundAt": "2026-11-28",
+   "doneAt": "2026-11-28T12:45:00Z",
+   "result": "Títulos de 3 artigos de 28/11 encurtados para até 61 caracteres (I-85 mudança, I-85 Airbnb, limpeza brasileira)"
   }
  ]
 }
