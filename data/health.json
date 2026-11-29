@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T00:50:00Z",
+  "checkedAt": "2026-11-29T03:50:00Z",
   "overall": "warning",
   "checks": [
     {
@@ -36,7 +36,7 @@
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "ok",
-      "detail": "3 posts do Google Meu Negócio de hoje, sem telefone, link ou e-mail"
+      "detail": "Posts de hoje ainda não gerados (a rotina roda às 10:00 UTC); os de ontem estão corretos"
     },
     {
       "id": "greer_queue",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-11-29T03:50:00Z",
+      "overall": "warning",
+      "summary": "Tudo certo, exceto: temas de Greer acabando (4 dias)"
+    },
     {
       "at": "2026-11-29T00:50:00Z",
       "overall": "warning",
@@ -369,11 +374,6 @@
     },
     {
       "at": "2026-11-21T12:45:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-11-21T09:45:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
     }
