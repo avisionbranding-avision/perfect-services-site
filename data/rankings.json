@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:50:00Z",
+  "updatedAt": "2026-11-29T06:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -88,29 +88,29 @@
     "taylors-sc": {
       "city": "Taylors, SC",
       "query": "house cleaning Taylors SC",
-      "checkedAt": "2026-11-28T06:50:00Z",
+      "checkedAt": "2026-11-29T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com house cleaning Taylors"
+          "title": "Care.com: house cleaners in Taylors, SC"
         },
         {
           "pos": 2,
           "domain": "bbb.org",
-          "title": "House Cleaning Taylors"
+          "title": "BBB: House Cleaning in Taylors, SC"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "cleaning"
+          "title": "Angi: cleaning in Taylors"
         },
         {
           "pos": 4,
           "domain": "angi.com",
-          "title": "house cleaning"
+          "title": "Angi: house cleaning in Taylors"
         },
         {
           "pos": 5,
@@ -120,31 +120,21 @@
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com housekeeping Taylors"
+          "title": "Care.com: housekeeping Taylors"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com cleaning lady Taylors"
+          "title": "Care.com: cleaning lady Taylors"
         },
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "Walls Ceilings Clean"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com cleaning lady Taylors page 2"
-        },
-        {
-          "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com housekeeping Taylors page 2"
+          "title": "HomeAdvisor: Walls Ceilings Clean Taylors"
         }
       ],
       "competitors": [],
-      "tip": "O topo é de diretórios (Care.com, BBB, Angi); poucas empresas próprias aparecem. Reforçar a página de Taylors com área atendida, estimativa grátis e avaliações.",
+      "tip": "Só diretórios (Care.com, BBB, Angi) aparecem; nenhuma empresa local própria no topo. Reforçar a página de Taylors com preço inicial, avaliações do Google e FAQ para competir com os diretórios.",
       "error": null
     },
     "duncan-sc": {
@@ -509,7 +499,7 @@
     "reidville-sc": {
       "city": "Reidville, SC",
       "query": "house cleaning Reidville SC",
-      "checkedAt": "2026-11-28T09:45:00Z",
+      "checkedAt": "2026-11-29T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -536,22 +526,22 @@
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Post Construction Clean up"
+          "title": "HomeAdvisor: Post Construction Clean up Reidville"
         },
         {
           "pos": 6,
           "domain": "instaservice.com",
-          "title": "Bedroom Cleaning in Reidville"
+          "title": "Bedroom Cleaning in Reidville, South Carolina"
         },
         {
           "pos": 7,
           "domain": "merrymaids.com",
-          "title": "Merry Maids of Spartanburg area"
+          "title": "Merry Maids of (Spartanburg area)"
         },
         {
           "pos": 8,
           "domain": "merrymaids.com",
-          "title": "Merry Maids: maid service"
+          "title": "Merry Maids maid service"
         },
         {
           "pos": 9,
@@ -566,45 +556,45 @@
       ],
       "competitors": [
         {
-          "pos": 1,
+          "pos": 6,
+          "domain": "instaservice.com",
+          "name": "Instaservice"
+        },
+        {
+          "pos": 7,
           "domain": "merrymaids.com",
           "name": "Merry Maids"
         },
         {
-          "pos": 2,
+          "pos": 10,
           "domain": "maidpro.com",
           "name": "MaidPro Greer"
-        },
-        {
-          "pos": 3,
-          "domain": "homeadvisor.com",
-          "name": "SC Professional Cleaning"
         }
       ],
-      "tip": "Franquias (Merry Maids, MaidPro) e diretórios dominam; destacar na página de Reidville a proximidade com Greer, orçamento grátis e avaliações do Google.",
+      "tip": "Franquias (Merry Maids, MaidPro) e diretórios dominam. Destacar na página de Reidville a proximidade com Greer, frequência semanal/quinzenal e avaliações reais.",
       "error": null
     },
     "five-forks-sc": {
       "city": "Five Forks, SC",
       "query": "house cleaning Five Forks SC",
-      "checkedAt": "2026-11-28T09:45:00Z",
+      "checkedAt": "2026-11-29T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi: house cleaning (Fork, SC)"
+          "title": "Angi: house cleaning Fork, SC"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: cleaning"
+          "title": "Angi: cleaning Fork, SC"
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "BBB: maid service Fork SC"
+          "title": "BBB: maid service Fork, SC"
         },
         {
           "pos": 4,
@@ -613,43 +603,27 @@
         },
         {
           "pos": 5,
-          "domain": "bbb.org",
+          "domain": "prod.bbb.org",
           "title": "BBB: house cleaning Five Points"
         },
         {
           "pos": 6,
           "domain": "angi.com",
-          "title": "Angi: Conestee"
+          "title": "Angi: Conestee house cleaning"
         },
         {
           "pos": 7,
           "domain": "angi.com",
-          "title": "Angi: Fairforest"
+          "title": "Angi: Fairforest house cleaning"
         },
         {
           "pos": 8,
           "domain": "angi.com",
-          "title": "Angi: Six Mile"
-        },
-        {
-          "pos": 9,
-          "domain": "angi.com",
-          "title": "A Little House Cleaning Service"
-        },
-        {
-          "pos": 10,
-          "domain": "maids.com",
-          "title": "House Cleaning Services in South Carolina"
+          "title": "Angi: Six Mile house cleaning"
         }
       ],
-      "competitors": [
-        {
-          "pos": 1,
-          "domain": "homeadvisor.com",
-          "name": "SC Professional Cleaning"
-        }
-      ],
-      "tip": "A busca não mostra empresas de limpeza específicas de Five Forks; página local clara (Five Forks perto de Greer/Simpsonville) pode ranquear com pouca disputa.",
+      "competitors": [],
+      "tip": "A busca mistura Five Forks com outras cidades e nenhuma empresa local aparece. Oportunidade: usar 'Five Forks, SC' no título, citar bairros e CEP e ligar para a página de Greenville/Simpsonville.",
       "error": null
     },
     "inman-sc": {
@@ -1609,14 +1583,14 @@
     "woodruff-sc": {
       "city": "Woodruff, SC",
       "query": "house cleaning Woodruff SC",
-      "checkedAt": "2026-11-28T09:45:00Z",
+      "checkedAt": "2026-11-29T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Woodruff SC"
+          "title": "Care.com: house cleaning Woodruff, SC"
         },
         {
           "pos": 2,
@@ -1626,7 +1600,7 @@
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Woodruff SC (pág. 2)"
+          "title": "Care.com: housekeeping Woodruff"
         },
         {
           "pos": 4,
@@ -1640,32 +1614,22 @@
         },
         {
           "pos": 6,
-          "domain": "angi.com",
-          "title": "Angi: match Woodruff"
+          "domain": "match.angi.com",
+          "title": "Angi match"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Woodruff"
+          "title": "Care.com: housekeeping Woodruff p3"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping (pág. 3)"
-        },
-        {
-          "pos": 9,
           "domain": "angi.com",
           "title": "Angi: cleaning Woodruff"
-        },
-        {
-          "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Maid Service Woodruff"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios aparecem no topo (Care.com, Angi, HomeAdvisor) e nenhuma empresa local. Oportunidade: reforçar a página de Woodruff com preço inicial, FAQ e depoimentos; nenhuma concorrente local forte nos resultados.",
+      "tip": "Só diretórios aparecem no topo (Care.com, Angi, HomeAdvisor). Reforçar a página de Woodruff com serviço de limpeza única, preço inicial e avaliações para ganhar espaço.",
       "error": null
     },
     "powdersville-sc": {
@@ -1848,7 +1812,7 @@
     "pauline-sc": {
       "city": "Pauline, SC",
       "query": "house cleaning Pauline SC",
-      "checkedAt": "2026-11-28T09:45:00Z",
+      "checkedAt": "2026-11-29T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1875,7 +1839,7 @@
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com: housekeeping (pág. 2)"
+          "title": "Care.com: housekeeping Pauline p2"
         },
         {
           "pos": 6,
@@ -1884,33 +1848,17 @@
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers (pág. 0)"
+          "domain": "bbb.org",
+          "title": "BBB: janitor Pauline"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers (pág. 2)"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers (pág. 3)"
-        },
-        {
-          "pos": 10,
-          "domain": "bbb.org",
-          "title": "BBB: janitor Pauline"
+          "domain": "prod.bbb.org",
+          "title": "BBB: maid service Pauline"
         }
       ],
-      "competitors": [
-        {
-          "pos": 1,
-          "domain": "bbb.org",
-          "name": "Molly Maid of Greenville"
-        }
-      ],
-      "tip": "Só diretórios no topo; quase nenhuma empresa local. Reforçar a página de Pauline com serviços, FAQ e área atendida a partir de Greer.",
+      "competitors": [],
+      "tip": "Resultados são só diretórios e a concorrência é fraca. Uma página de Pauline com FAQ, área atendida e avaliações pode chegar ao topo rápido.",
       "error": null
     },
     "saluda-nc": {
@@ -2114,7 +2062,7 @@
     "gray-court-sc": {
       "city": "Gray Court, SC",
       "query": "house cleaning Gray Court SC",
-      "checkedAt": "2026-11-28T09:45:00Z",
+      "checkedAt": "2026-11-29T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2146,37 +2094,21 @@
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB: Cleaning Services"
+          "title": "BBB: Cleaning Services Gray Court"
         },
         {
           "pos": 7,
           "domain": "bbb.org",
-          "title": "BBB: Estate Cleaning Services"
+          "title": "BBB: Estate Cleaning Gray Court"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com: move out cleaning"
-        },
-        {
-          "pos": 9,
-          "domain": "bbb.org",
-          "title": "BBB: Maid Service"
-        },
-        {
-          "pos": 10,
-          "domain": "bbb.org",
-          "title": "BBB: Floor Cleaning"
+          "title": "Care.com: move-out Gray Court"
         }
       ],
-      "competitors": [
-        {
-          "pos": 1,
-          "domain": "care.com",
-          "name": "One Mommy And A Broom"
-        }
-      ],
-      "tip": "Diretórios (BBB, Angi, Care.com) dominam. Destacar limpeza de mudança (move-out) na página de Gray Court, que aparece nas buscas.",
+      "competitors": [],
+      "tip": "Só diretórios e BBB aparecem. Destacar limpeza de mudança (move-out) e preço inicial na página de Gray Court, já que Care.com mostra esse serviço.",
       "error": null
     },
     "pelzer-sc": {
