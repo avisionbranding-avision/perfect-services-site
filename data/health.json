@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-29T06:45:00Z",
-  "overall": "warning",
+  "checkedAt": "2026-12-01T18:45:00Z",
+  "overall": "error",
   "checks": [
     {
       "id": "build",
@@ -23,20 +23,20 @@
     {
       "id": "daily_run",
       "label": "Rotina diária",
-      "status": "ok",
-      "detail": "Rotina de ontem (28/11) rodou: 32 artigos"
+      "status": "error",
+      "detail": "Rotina diária parada: último \"Daily articles\" foi em 28/11. Nenhum artigo em 29/11, 30/11 e 01/12"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
-      "status": "ok",
-      "detail": "32 artigos ontem (28/11); a rotina de hoje roda às 10:00 UTC"
+      "status": "warning",
+      "detail": "0 artigos de hoje (01/12) e dos 3 dias anteriores; esperado 32 por dia"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
-      "status": "ok",
-      "detail": "Posts de hoje ainda não gerados (a rotina roda às 10:00 UTC); os de ontem estão corretos"
+      "status": "warning",
+      "detail": "Sem posts do Google Meu Negócio desde 28/11 (hoje, 01/12, não foi gerado)"
     },
     {
       "id": "greer_queue",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-01T18:45:00Z",
+      "overall": "error",
+      "summary": "Rotina diária parada desde 28/11 (sem artigos em 29/11, 30/11 e 01/12); 6 cidades e 3 diretórios verificados"
+    },
     {
       "at": "2026-11-29T06:45:00Z",
       "overall": "warning",
@@ -369,11 +374,6 @@
     },
     {
       "at": "2026-11-21T18:45:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-11-21T15:45:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
     }

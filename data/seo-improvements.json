@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-11-29T06:45:00Z",
-  "now": "Revisei 596 artigos e as dicas de 6 cidades (Taylors, Reidville, Five Forks, Woodruff, Pauline, Gray Court): nenhuma melhoria automática aberta nesta rodada.",
+  "updatedAt": "2026-12-01T18:45:00Z",
+  "now": "Revisei 596 artigos (títulos, descrições, links internos, aberturas repetidas): nenhuma melhoria automática aberta. Analisei as dicas de 6 cidades (Pelzer, Wade Hampton, Startex, Inman, Greenville, Flat Rock). Rotina diária parada desde 28/11.",
   "items": [
+    {
+      "id": "seo-rotina-diaria-2026-12-01",
+      "title": "Rotina diária parada desde 28/11: retomar a publicação",
+      "area": "tecnico",
+      "owner": "voce",
+      "status": "aberta",
+      "priority": 1,
+      "page": "https://perfectservicespaintingcleaning.com/blog/",
+      "why": "Nenhum artigo foi publicado em 29/11, 30/11 e 01/12 (último commit 'Daily articles' em 28/11); o site fica sem conteúdo novo e os posts do Google Meu Negócio também pararam.",
+      "action": "Verificar o agendamento da rotina diária (10:00 UTC) e rodá-la manualmente para recuperar os dias perdidos.",
+      "foundAt": "2026-12-01",
+      "doneAt": null,
+      "result": null
+    },
     {
       "id": "seo-diretorios",
       "title": "Cadastrar a Perfect Services nos diretórios que dominam o topo local",
