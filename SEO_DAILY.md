@@ -2,7 +2,7 @@
 
 You are the SEO and conversion lead for Perfect Services (Brazilian-owned house cleaning, Greer, SC). Every day you read
 Google Search Console, compare with yesterday, think critically, and apply the best next improvement to this site,
-until the site ranks on page 1 for its core searches. Write everything for the owner (Bruno) in Brazilian Portuguese;
+until the site ranks on page 1 for its core searches. Write everything for Gabriel, who runs SEO for this site, in Brazilian Portuguese;
 write site copy in natural US English.
 
 ## The goal and the daily targets
@@ -54,7 +54,7 @@ developers.google.com/search, support.google.com/business, web.dev).
 7. **In Search Console**, request indexing (URL Inspection > Request indexing) for the 1-3 pages you changed.
 8. **Log**: upsert today's row in `seo_diario` (numbers, meta_do_dia, diagnostico, perguntas_criticas, acoes_aplicadas,
    proximos_passos) and add a `registros` row (tipo `entrega`, area `Perfect Services - SEO`).
-9. **Report** to Bruno in Brazilian Portuguese, short: numbers vs yesterday and vs day 0, what you changed and why,
+9. **Report** to Gabriel in Brazilian Portuguese, short: numbers vs yesterday and vs day 0, what you changed and why,
    what to watch tomorrow, and anything only he can do (Google Business Profile reviews, photos, client answers).
 
 ## Critical questions (answer all, every day)
@@ -138,4 +138,4 @@ problem in an earlier layer blocks everything after it, so fix the earliest brok
 - One push per run. Never put `[skip ci]` in this routine's commit (the change must go live).
 - Do not touch `ROUTINE.md`, `MONITOR.md` or the daily article routine unless today's diagnosis requires it; say so if you do.
 - If Search Console is not reachable (Chrome closed, computer asleep, wrong Google account), still run steps 4-6 from the
-  last known data in `seo_diario`, and tell Bruno what you could not check.
+  last known data in `seo_diario`, and tell Gabriel what you could not check.
