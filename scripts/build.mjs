@@ -283,7 +283,7 @@ function cityFaqs(city, svc) {
     [`Do you offer ${s} in ${city.full}?`, `Yes. Perfect Services provides ${s} in ${city.name} and across ${city.county}, including ZIP code${city.zips.length > 1 ? 's' : ''} ${list(city.zips)}.`],
     [`How far is ${city.name} from your team?`, city.isBase ? 'Greer is our home base, so we are usually just minutes away.' : `${city.name} is about ${city.distRound} miles ${city.dir} of our base in Greer, roughly ${city.drive} minutes away. We schedule visits there every week.`],
     [`Do you also clean near ${city.name}?`, `Yes. We also serve ${list(near)} and the rest of the Upstate. <a href="/areas/">See all areas we serve</a>.`],
-    [`How do I get a cleaning price in ${city.name}?`, `Book a free in-home estimate: fill out our <a href="/#estimate">estimate form</a>, call ${site.phoneDisplay} or text ${site.smsDisplay}. We visit your home in ${city.name}, see the space and give you an exact price, with no commitment.`],
+    [`How do I get a cleaning price in ${city.name}?`, `Book a free in-home estimate: fill out our <a href="/#estimate">estimate form</a>, call ${site.phoneDisplay} or text ${site.smsDisplay}. We visit your home in ${city.name}, see the space and build your cleaning plan, with no commitment.`],
   ];
 }
 
@@ -314,7 +314,7 @@ function buildServices() {
 <section class="lp"><div class="wrap cols"><div class="prose">${svc.intro.map((p) => `<p>${esc(p)}</p>`).join('')}<h2>What's included</h2><ul class="chk">${svc.includes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><h2>Who it's for</h2><ul>${svc.idealFor.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>
 <aside class="side-facts"><h3>${esc(svc.name)} at a glance</h3><dl><dt>Service area</dt><dd>Greer + ${cities.length - 1} nearby cities</dd><dt>Estimate</dt><dd>Free, in your home</dd><dt>Method</dt><dd>Brazilian detail-first</dd><dt>Supplies</dt><dd>We bring everything</dd></dl><a class="btn btn-blue" href="/#estimate">Get my free estimate</a></aside></div></section>
 <section class="lp alt"><div class="wrap"><h2>Real homes, real results</h2>${gallery(rotate(svc.images, seed, 4), svc, null, seed)}</div></section>
-<section class="lp"><div class="wrap prose"><h2>What affects the price</h2><div class="table-wrap"><table><thead><tr><th>Factor</th><th>Why it matters</th></tr></thead><tbody>${svc.priceFactors.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table></div>${faqHTML(faqs)}${faqMore(svc.slug)}</div></section>
+<section class="lp"><div class="wrap prose"><h2>What we look at in your free estimate visit</h2><div class="table-wrap"><table><thead><tr><th>Factor</th><th>Why it matters</th></tr></thead><tbody>${svc.priceFactors.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table></div>${faqHTML(faqs)}${faqMore(svc.slug)}</div></section>
 <section class="lp alt"><div class="wrap"><h2>${esc(svc.name)} by city</h2>${cityLinks(cities.filter(isCore), (c) => cityServiceUrl(c, svc), (c) => `${esc(svc.short)} ${esc(c.full)}`)}<p style="margin-top:16px"><a class="blue-link" href="/areas/">See all areas we serve →</a></p></div></section>
 <section class="related"><div class="wrap"><h2>${esc(svc.short)} guides</h2><div class="post-grid">${rel.map(postCard).join('')}</div></div></section>
 <section class="lp"><div class="wrap">${cta()}</div></section>`,
@@ -351,7 +351,7 @@ function buildAreas() {
       jsonld: [{ '@type': 'Service', name: `House cleaning in ${city.full}`, serviceType: 'House cleaning', provider: BUSINESS, areaServed: { '@type': 'City', name: city.full }, url: `${D}${cityUrl(city)}` }, crumbsLD(items2), faqLD(faqs)],
       body: `<section class="page-hero"><div class="wrap">${crumbs(items2)}<span class="tag">${city.isBase ? 'Our home base' : `${city.distRound} miles from Greer`}</span><h1>House cleaning in ${esc(city.full)}</h1><p class="sub">Brazilian-style house cleaning, maid service and commercial cleaning for homes and businesses in ${esc(city.name)}. Every corner, every visit.</p><ul class="facts"><li>${esc(city.county)}</li><li>ZIP ${esc(city.zips.join(', '))}</li><li>Free in-home estimate</li></ul><div class="hero-actions"><a class="btn btn-white" href="/#estimate">Get my free estimate</a></div></div></section>
 <section class="lp"><div class="wrap cols"><div class="prose"><p>${esc(localParagraph(city, null, seed))}</p><p>${esc(pick(services[0].intro, seed))}</p><h2>Cleaning services in ${esc(city.name)}</h2><p>Choose the service that fits your home or business. Each one has its own checklist, price factors and answers for ${esc(city.name)} clients.</p></div>
-<aside class="side-facts"><h3>${esc(city.full)} service area</h3>${cityFacts(city)}<div class="map-box"><iframe title="Map of ${esc(city.full)}" loading="lazy" src="https://maps.google.com/maps?q=${encodeURIComponent(city.full)}&z=12&output=embed"></iframe></div><a class="btn btn-blue" href="/#estimate">Check my price</a></aside></div>
+<aside class="side-facts"><h3>${esc(city.full)} service area</h3>${cityFacts(city)}<div class="map-box"><iframe title="Map of ${esc(city.full)}" loading="lazy" src="https://maps.google.com/maps?q=${encodeURIComponent(city.full)}&z=12&output=embed"></iframe></div><a class="btn btn-blue" href="/#estimate">Get my free estimate</a></aside></div>
 <div class="wrap"><div class="cards">${services.map((s) => svcCard(s, cityServiceUrl(city, s), city)).join('')}</div></div></section>
 <section class="lp alt"><div class="wrap"><h2>Homes we clean around ${esc(city.name)}</h2>${gallery(imgs, null, city, seed)}</div></section>
 <section class="lp"><div class="wrap prose">${faqHTML(faqs, `House cleaning FAQ: ${city.full}`)}${faqMore()}</div></section>
@@ -391,8 +391,8 @@ function intentBlocks(city, svc, seed) {
   ], seed);
   return `<p>${keywordLine}</p>
 <h2>How much does ${esc(s)} cost in ${n}?</h2>
-<p>The price of ${esc(s)} in ${n} depends on the size of the home, the number of bedrooms and bathrooms, how long since the last professional clean and any extras you add. We never quote a blind number over the phone: every home is different, so we give you an exact price after a <strong>free in-home estimate</strong>, with no commitment.</p>
-<p><strong>How to get your exact price:</strong> use the short form below, call ${site.phoneDisplay} or text ${site.smsDisplay}. We schedule a quick visit to your ${n} home, look at the rooms and the condition, and tell you the price before any work starts. If you want ongoing help, ask about a recurring schedule (weekly, every two weeks or monthly) during the visit.</p>
+<p>The price of ${esc(s)} in ${n} depends on the size of the home, the number of bedrooms and bathrooms, how long since the last professional clean and any extras you add. We never quote a blind number over the phone: every home is different, so we build your cleaning plan after a <strong>free in-home estimate</strong>, with no commitment.</p>
+<p><strong>How to get your cleaning plan:</strong> use the short form below, call ${site.phoneDisplay} or text ${site.smsDisplay}. We schedule a quick visit to your ${n} home, look at the rooms and the condition, and tell you the price before any work starts. If you want ongoing help, ask about a recurring schedule (weekly, every two weeks or monthly) during the visit.</p>
 <h2>How long does ${esc(s)} take?</h2>
 <p>It depends on the same factors as the price. A recurring visit in a maintained home is the quickest, while a first-time ${esc(s)} or a home that has not been cleaned in a while takes longer. When we send your price, we also tell you how long the team expects to be at your ${n} home, so you can plan your day.</p>
 <h2>Need ${esc(s)} this week in ${n}?</h2>
@@ -429,7 +429,7 @@ function buildCityService(city, svc) {
   const items = [['Home', '/'], ['Areas', '/areas/'], [city.full, cityUrl(city)], [svc.name, null]];
   const sLow = svc.short.toLowerCase();
   const intentFaqs = [
-    [`How much does ${sLow} cost in ${city.name}?`, `It depends on the size of your home, the number of bedrooms and bathrooms, and how long since the last professional clean. We give you an exact price after a free in-home estimate: request it with the form on this page, call ${site.phoneDisplay} or text ${site.smsDisplay}. No commitment.`],
+    [`How much does ${sLow} cost in ${city.name}?`, `It depends on the size of your home, the number of bedrooms and bathrooms, and how long since the last professional clean. We build your cleaning plan after a free in-home estimate: request it with the form on this page, call ${site.phoneDisplay} or text ${site.smsDisplay}. No commitment.`],
     [`How long does ${sLow} take?`, `A maintained home takes less time than a first-time or overdue clean. With your price, we also tell you how long the team expects to be at your ${city.name} home.`],
     [`Can I book ${sLow} this week in ${city.name}?`, `Often, yes. Text or call ${site.phoneDisplay} and we tell you the next available opening for your ${city.zips[0]} address.`],
     ...(SERVICE_DEF[svc.slug] ? [SERVICE_DEF[svc.slug]] : []),
@@ -455,7 +455,7 @@ function buildCityService(city, svc) {
 <section class="lp"><div class="wrap cols"><div class="prose">
 <p>${esc(pick(svc.intro, seed))}</p>
 <p>${esc(localParagraph(city, svc, seed >> 3))}</p>
-<p>Whether you search for ${esc(kw[1])}, ${esc(kw[2])} or ${esc(kw[3])} in ${esc(city.name)}, you get the same thing from Perfect Services: a written checklist, a local team and an exact price after a free in-home estimate.</p>
+<p>Whether you search for ${esc(kw[1])}, ${esc(kw[2])} or ${esc(kw[3])} in ${esc(city.name)}, you get the same thing from Perfect Services: a written checklist, a local team and your cleaning plan after a free in-home estimate.</p>
 <p>${pairParagraph(city, svc, seed)}</p>
 <h2>What our ${esc(svc.short.toLowerCase())} in ${esc(city.name)} includes</h2><ul class="chk">${shuffle(svc.includes, seed).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
 <h2>Why ${esc(city.name)} ${audience} choose Perfect Services</h2><ul>
@@ -464,10 +464,10 @@ function buildCityService(city, svc) {
 <li><strong>Free in-home estimate.</strong> We visit, see the space and give you a free estimate made for it, with no commitment.</li>
 <li><strong>Built for ${esc(svc.idealFor[seed % svc.idealFor.length].charAt(0).toLowerCase() + svc.idealFor[seed % svc.idealFor.length].slice(1))}.</strong> ${esc(svc.name)} is planned around how you actually use your space.</li>
 </ul></div>
-<aside class="side-facts"><h3>${esc(svc.short)} in ${esc(city.full)}</h3>${cityFacts(city)}<a class="btn btn-blue" href="#book">Get my ${esc(city.name)} price</a><a class="side-phone" style="color:var(--blue)" href="tel:${site.phone.replace(/-/g, '')}">or call ${site.phoneDisplay}</a></aside></div></section>
+<aside class="side-facts"><h3>${esc(svc.short)} in ${esc(city.full)}</h3>${cityFacts(city)}<a class="btn btn-blue" href="#book">Get my free ${esc(city.name)} estimate</a><a class="side-phone" style="color:var(--blue)" href="tel:${site.phone.replace(/-/g, '')}">or call ${site.phoneDisplay}</a></aside></div></section>
 <section class="lp alt"><div class="wrap"><h2>${esc(svc.short)} results from our team</h2>${gallery(imgs, svc, city, seed)}</div></section>
 <section class="lp"><div class="wrap prose">${intentBlocks(city, svc, seed)}
-<h3>What changes the price of ${esc(sLow)} in ${esc(city.name)}</h3>
+<h3>What we look at when we visit for ${esc(sLow)} in ${esc(city.name)}</h3>
 <div class="table-wrap"><table><thead><tr><th>Factor</th><th>Why it matters</th></tr></thead><tbody>${svc.priceFactors.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table></div>
 <h2>Who books ${esc(sLow)} in ${esc(city.name)}</h2><ul>${svc.idealFor.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
 </div></section>
