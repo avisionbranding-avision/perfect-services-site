@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:45:00Z",
+  "updatedAt": "2026-12-02T00:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -886,7 +886,7 @@
     "simpsonville-sc": {
       "city": "Simpsonville, SC",
       "query": "house cleaning Simpsonville SC",
-      "checkedAt": "2026-11-28T18:55:00Z",
+      "checkedAt": "2026-12-02T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -934,11 +934,6 @@
           "pos": 9,
           "domain": "thumbtack.com",
           "title": "Purely Cleaning Solutions"
-        },
-        {
-          "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com cleaning lady Simpsonville"
         }
       ],
       "competitors": [
@@ -946,20 +941,15 @@
           "pos": 3,
           "domain": "maidpro.com",
           "name": "MaidPro Simpsonville"
-        },
-        {
-          "pos": 9,
-          "domain": "thumbtack.com",
-          "name": "Purely Cleaning Solutions"
         }
       ],
-      "tip": "Só MaidPro e diretórios aparecem; destacar na página de Simpsonville nota de 5 estrelas, orçamento grátis e o que a franquia não oferece (equipe própria e detalhe nos rodapés).",
+      "tip": "MaidPro aparece em 3º com página própria da cidade; destacar na página de Simpsonville avaliações do Google, serviços e preço inicial para competir.",
       "error": null
     },
     "berea-sc": {
       "city": "Berea, SC",
       "query": "house cleaning Berea SC",
-      "checkedAt": "2026-11-28T18:55:00Z",
+      "checkedAt": "2026-12-02T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -991,7 +981,7 @@
         {
           "pos": 6,
           "domain": "homeadvisor.com",
-          "title": "Cleaning one time service (Berea, KY)"
+          "title": "Cleaning one time service Berea KY"
         },
         {
           "pos": 7,
@@ -1002,49 +992,33 @@
           "pos": 8,
           "domain": "homeaglow.com",
           "title": "House Cleaning Services in Gaston, SC"
-        },
-        {
-          "pos": 9,
-          "domain": "angi.com",
-          "title": "A Little House Cleaning Service"
-        },
-        {
-          "pos": 10,
-          "domain": "thumbtack.com",
-          "title": "Peerless Maids"
         }
       ],
-      "competitors": [
-        {
-          "pos": 9,
-          "domain": "angi.com",
-          "name": "A Little House Cleaning Service"
-        }
-      ],
-      "tip": "Nenhuma empresa local de limpeza aparece para Berea; deixar a página de Berea clara (Berea, Greenville County) com serviços, preço inicial e orçamento grátis para ocupar o topo.",
+      "competitors": [],
+      "tip": "Nenhuma empresa de limpeza residencial de Berea aparece; página de Berea com 'house cleaning in Berea SC', mapa da área e FAQ pode ocupar o espaço.",
       "error": null
     },
     "parker-sc": {
       "city": "Parker, SC",
       "query": "house cleaning Parker SC",
-      "checkedAt": "2026-11-28T18:55:00Z",
+      "checkedAt": "2026-12-02T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "homeadvisor.com",
-          "title": "Parker's Cleaning"
+          "title": "Parkers Cleaning"
         },
         {
           "pos": 2,
           "domain": "thumbtack.com",
-          "title": "cleaning services (Jasper GA)"
+          "title": "cleaning services (GA)"
         },
         {
           "pos": 3,
           "domain": "thumbtack.com",
-          "title": "Sparkling Touch of SC"
+          "title": "Sparkling Touch of SC LLC"
         },
         {
           "pos": 4,
@@ -1054,53 +1028,38 @@
         {
           "pos": 5,
           "domain": "match.angi.com",
-          "title": "Compare Quotes House Cleaning"
+          "title": "State Park SC"
         },
         {
           "pos": 6,
           "domain": "angi.com",
-          "title": "Parker SD house cleaning"
+          "title": "house cleaning Parker SD"
         },
         {
           "pos": 7,
-          "domain": "thumbtack.com",
-          "title": "Parker Cleaning Solutions NC"
-        },
-        {
-          "pos": 8,
           "domain": "servpro.com",
           "title": "Parker Cleanup and Restoration"
-        },
-        {
-          "pos": 9,
-          "domain": "thumbtack.com",
-          "title": "SC Cleaning Services"
-        },
-        {
-          "pos": 10,
-          "domain": "care.com",
-          "title": "SC Housekeeping Services"
         }
       ],
       "competitors": [
         {
-          "pos": 1,
-          "domain": "homeadvisor.com",
-          "name": "Parker's Cleaning"
-        },
-        {
-          "pos": 8,
+          "pos": 7,
           "domain": "servpro.com",
           "name": "SERVPRO of Parker"
+        },
+        {
+          "pos": 15,
+          "domain": "maidpro.com",
+          "name": "MaidPro Greer"
         }
       ],
-      "tip": "Concorrência fraca em Parker; destacar na página de Parker (Greenville County) preço inicial, avaliações e orçamento grátis.",
+      "tip": "Resultados fracos e de outras cidades chamadas Parker; a página de Parker deve citar Greenville/Greer e o código ZIP para ficar claro que é Parker, SC.",
       "error": null
     },
     "gantt-sc": {
       "city": "Gantt, SC",
       "query": "house cleaning Gantt SC",
-      "checkedAt": "2026-11-28T18:55:00Z",
+      "checkedAt": "2026-12-02T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1127,36 +1086,21 @@
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "SC Housekeeping Services"
+          "title": "South Carolina Housekeeping Services"
         },
         {
           "pos": 6,
           "domain": "angi.com",
-          "title": "Gaston house cleaning"
+          "title": "house cleaning Gaston"
         },
         {
           "pos": 7,
           "domain": "maids.com",
           "title": "House Cleaning Services in South Carolina"
-        },
-        {
-          "pos": 8,
-          "domain": "angi.com",
-          "title": "Gable cleaning"
-        },
-        {
-          "pos": 9,
-          "domain": "thumbtack.com",
-          "title": "SC Preferred Cleaners"
-        },
-        {
-          "pos": 10,
-          "domain": "angi.com",
-          "title": "Galivants Ferry cleaning"
         }
       ],
       "competitors": [],
-      "tip": "Resultados são de outras cidades; a página de Gantt, com Anderson e Greenville citados, pode ficar com o topo se mostrar preço inicial e orçamento grátis.",
+      "tip": "Só um diretório genérico cita Gantt; página de Gantt com texto específico da área e perguntas frequentes tem boa chance de aparecer.",
       "error": null
     },
     "roebuck-sc": {
@@ -2265,7 +2209,7 @@
     "pacolet-sc": {
       "city": "Pacolet, SC",
       "query": "house cleaning Pacolet SC",
-      "checkedAt": "2026-11-28T15:55:00Z",
+      "checkedAt": "2026-12-02T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2308,38 +2252,28 @@
           "pos": 8,
           "domain": "bbb.org",
           "title": "maid service Pacolet"
-        },
-        {
-          "pos": 9,
-          "domain": "bbb.org",
-          "title": "wall cleaning Pacolet"
-        },
-        {
-          "pos": 10,
-          "domain": "bbb.org",
-          "title": "clean up services Pacolet"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios (Care.com, Angi, BBB) no topo, sem empresa local com site; a página de Pacolet pode competir mostrando área atendida, como funciona o orçamento grátis e perguntas frequentes.",
+      "tip": "Só diretórios aparecem para Pacolet; reforçar na página de Pacolet o texto 'house cleaning in Pacolet SC' com FAQ e faixa de preço para disputar com Care.com e Angi.",
       "error": null
     },
     "pickens-sc": {
       "city": "Pickens, SC",
       "query": "house cleaning Pickens SC",
-      "checkedAt": "2026-11-28T18:55:00Z",
+      "checkedAt": "2026-12-02T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House cleaning services Pickens"
+          "title": "Find Trusted House Cleaning Services in Pickens, SC"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "House cleaning Pickens"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
@@ -2359,7 +2293,7 @@
         {
           "pos": 6,
           "domain": "walmart.com",
-          "title": "Pickens Supercenter cleaning services"
+          "title": "House Cleaning Services at Pickens Supercenter"
         },
         {
           "pos": 7,
@@ -2373,28 +2307,18 @@
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com housekeeping Pickens p2"
-        },
-        {
-          "pos": 10,
           "domain": "thumbtack.com",
-          "title": "Breathe Easy Cleaning Co"
+          "title": "Breathe Easy Cleaning Co."
         }
       ],
       "competitors": [
         {
           "pos": 4,
           "domain": "thumbtack.com",
-          "name": "Southern Cleaning Services Upstate LLC"
-        },
-        {
-          "pos": 10,
-          "domain": "thumbtack.com",
-          "name": "Breathe Easy Cleaning Co"
+          "name": "Southern Cleaning Services Upstate"
         }
       ],
-      "tip": "Empresas locais só aparecem no Thumbtack; na página de Pickens mostrar nota 5,0, preço inicial e quantos anos de experiência de forma verdadeira.",
+      "tip": "Concorrentes locais aparecem só via Thumbtack; na página de Pickens mostrar anos de experiência, garantia e preço para se destacar.",
       "error": null
     },
     "liberty-sc": {
