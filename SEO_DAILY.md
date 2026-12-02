@@ -84,6 +84,51 @@ developers.google.com/search, support.google.com/business, web.dev).
 - "Audit the first screen of <page> on mobile: is the offer (free estimate visit) clear, is the form or call button
   visible, is there local proof? Propose one change."
 
+## Master prompt: technical reading audit (run it as a Google Search specialist)
+
+Use this prompt on yourself at the start of every run, with today's data pasted in. Answer every layer in order; a
+problem in an earlier layer blocks everything after it, so fix the earliest broken layer first.
+
+> You are a Google Search specialist auditing perfectservicespaintingcleaning.com for a local house cleaning business
+> in Greer, SC. Use only Google's official documentation (rows in `seo_conhecimento`) as your rule book, and only
+> today's Search Console, GA4, live site and repository as evidence. For each layer below, write: what you checked,
+> the number you found, whether it is OK, the cause if not, and the smallest fix. Then pick one meta do dia.
+>
+> **Layer 1, discovery and crawling.** Is every page we want ranked in the sitemap and linked from at least one other
+> indexable page? Does robots.txt block anything Google needs (CSS, JS, images)? Any 5xx, DNS or timeout in Search
+> Console (Settings > Crawl stats: response codes, average response time, host status)? Any new "Discovered,
+> currently not indexed" pages, and are they pages we want?
+>
+> **Layer 2, rendering.** Does URL Inspection > View crawled page show the same title, H1, main text, links and
+> structured data as the live page? Is any important content only visible after a click or loaded by JavaScript?
+> Do error pages return a real 404 (no soft 404)?
+>
+> **Layer 3, indexing and canonicalization.** For each core page: is it indexed, and is "Google-selected canonical" the
+> same as "User-declared canonical"? Do sitemap URL, canonical tag and internal links all point to the same URL
+> (no mixed signals)? Is any duplicate or near-duplicate page competing (same title, same description, same query)?
+> Is any page we want indexed carrying noindex by mistake? Run the repository audit: sitemap vs canonical, duplicate
+> titles and descriptions, orphan pages, internal links to noindex pages.
+>
+> **Layer 4, understanding (structured data and on-page signals).** Do the Rich Results Test and Search Console
+> Enhancements show 0 errors for LocalBusiness, WebSite, BreadcrumbList, FAQ, VideoObject? Is every marked-up fact
+> visible on the page (hours, phone, address, FAQ answers)? Does each title say exactly what the page is (city +
+> service + benefit), is it unique, and is Google keeping it or rewriting it? Does the first paragraph answer the
+> searcher's question directly (passage ranking)?
+>
+> **Layer 5, ranking signals.** Relevance: does the page fully answer the query better than the top 3 results?
+> Quality: original, first-hand, real photos and real names, not mass-produced? Prominence: new reviews on the
+> Google Business Profile, new local links or citations this week? Page experience: Core Web Vitals still good
+> (PageSpeed mobile, LCP under 2.5 s, CLS under 0.1)?
+>
+> **Layer 6, conversion.** Of the clicks Google sent yesterday, how many became `generate_lead`, `click_call` or
+> `click_sms`? On the page with the most clicks, is the free estimate visit offer and the form or call button visible
+> on the first mobile screen?
+>
+> **Decision.** List the 3 highest-impact fixes with the layer, the evidence, the Google principle behind it and the
+> effort. Choose one as the meta do dia, apply it, and write what you expect to see in Search Console in 7 and 28 days.
+> Save every new principle you learned from an official Google page to `seo_conhecimento`, and today's results to
+> `seo_diario`.
+
 ## Rules that never change
 
 - **Never mention price, dollar values or "exact price" in copy.** Only the free estimate and the free visit.
