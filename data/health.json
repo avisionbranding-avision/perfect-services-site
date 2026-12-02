@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T12:50:00Z",
+  "checkedAt": "2026-12-02T15:45:00Z",
   "overall": "warning",
   "checks": [
     {
@@ -75,10 +75,13 @@
       "detail": "Formulários enviam para /api/lead no build do Cloudflare"
     }
   ],
-  "fixes": [
-    "2 títulos de artigos encurtados (Powdersville e Boiling Springs); entram no ar às 7h"
-  ],
+  "fixes": [],
   "history": [
+    {
+      "at": "2026-12-02T15:45:00Z",
+      "overall": "warning",
+      "summary": "Aviso: temas de Greer acabando (3 dias); demais verificações ok"
+    },
     {
       "at": "2026-12-02T12:50:00Z",
       "overall": "warning",
@@ -373,11 +376,6 @@
       "at": "2026-11-22T15:45:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-11-22T12:45:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo; 4 melhorias SEO em artigos"
     }
   ]
 }
