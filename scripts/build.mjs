@@ -13,6 +13,11 @@ const D = site.domain.replace(/\/$/, '');
 const TODAY = new Date().toISOString().slice(0, 10);
 const posts = loadPosts();
 const urls = []; // for sitemap
+// Honest <lastmod>: a page keeps its date until its content really changes (Google ignores lastmod that
+// changes on every build). Hashes live in data/lastmod.json.
+const LASTMOD_FILE = path.join(ROOT, 'data', 'lastmod.json');
+let LASTMOD = {}; try { LASTMOD = JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')); } catch { LASTMOD = {}; }
+const pageHash = (html) => { let h = 0; const t = html.replace(/<!--ps-ga4-->[\s\S]*?<!--\/ps-ga4-->/, ''); for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (s) => String(s).replace(/<[^>]+>/g, '');
@@ -69,6 +74,9 @@ function write(rel, html, { sitemap = true, priority = 0.6, lastmod = TODAY } = 
   fs.writeFileSync(file, html);
   if (sitemap) {
     const loc = `${D}/${rel.replace(/\\/g, '/').replace(/index\.html$/, '').replace(/\.html$/, '')}`;
+    const hsh = pageHash(html); const prev = LASTMOD[loc];
+    if (lastmod === TODAY && prev && prev.h === hsh) lastmod = prev.d;
+    LASTMOD[loc] = { h: hsh, d: lastmod };
     urls.push({ loc, priority, lastmod });
   }
 }
@@ -466,6 +474,10 @@ ${faqHTML(faqs, `${svc.short} FAQ: ${city.full}`)}${faqMore(svc.slug)}</div></se
 }
 
 // ---------- blog ----------
+// Saramin-style consolidation of the blog: formula articles (one per ZIP code, per highway, per pollen season)
+// repeat the same text with one word changed. Google crawled them and chose not to index them, so they stay
+// online for visitors but are noindex and out of the sitemap. Real guides keep being indexed.
+const THIN_POST = /-zip-\d{5}$|-near-i-\d+-in-|-for-homes-near-|-along-|pollen-season/;
 // Calls to action inside the article: one right under the intro (first screen) and one every few sections,
 // with different wording each time, so a reader never has to scroll back up to ask for a price.
 const MID_CTA = [
@@ -506,7 +518,9 @@ function buildPosts() {
     const faqs = p.faqs || [];
     const rel = relatedPosts({ city, svc, exclude: p.slug });
     const words = plain(p.html).split(/\s+/).length;
+    const thin = THIN_POST.test(p.slug);
     write(`blog/${p.slug}.html`, layout({
+      robots: thin ? 'noindex, follow' : '',
       title: `${p.title} | Perfect Services`, description: p.description, canonical: postUrl(p), image: p.image, current: 'blog', type: 'article',
       jsonld: [{ '@type': 'BlogPosting', headline: p.title, description: p.description, image: `${D}/images/${p.image}`, datePublished: p.date, dateModified: p.updated || p.date, author: { '@type': 'Organization', name: 'Perfect Services' }, publisher: BUSINESS, keywords: p.keywords || '', articleSection: p.category, wordCount: words, mainEntityOfPage: `${D}${postUrl(p)}`, ...(city ? { about: { '@type': 'City', name: city.full } } : {}) }, crumbsLD(items), ...(faqs.length ? [faqLD(faqs)] : [])],
       body: `<div class="post-head"><div class="wrap">${crumbs(items)}<span class="tag">${esc(p.category)}${city ? ` · ${esc(city.name)}` : ''}</span><h1>${esc(p.h1 || p.title)}</h1><p class="post-dek">${esc(p.description)}</p><div class="post-meta"><img src="/images/logo.png" alt=""><span><strong>Perfect Services Team</strong><br><time datetime="${p.date}">${new Date(`${p.date}T12:00:00`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</time> · ${esc(p.readTime)}</span></div></div></div>
@@ -521,7 +535,7 @@ ${faqs.length ? faqHTML(faqs) : ''}${faqMore(p.service)}
 ${city && svc ? `<div class="side-box"><h3>${esc(svc.short)} in ${esc(city.name)}</h3><p style="font-size:.93rem;color:var(--muted);margin-bottom:12px">${esc(svc.summary)}</p><a class="blue-link" href="${cityServiceUrl(city, svc)}">See ${esc(svc.short.toLowerCase())} in ${esc(city.name)} →</a></div>` : ''}
 <div class="side-box side-cta"><h3>Need it done for you?</h3><p>We visit${city ? ` your ${esc(city.name)} home` : ' your home'} and build your cleaning plan. Free estimate, no commitment.</p><a class="btn btn-blue" href="${city && svc ? `${cityServiceUrl(city, svc)}#book` : '/#estimate'}">Schedule my free visit</a><a class="side-phone" href="tel:${site.phone.replace(/-/g, '')}">or call ${site.phoneDisplay}</a></div></aside></div>
 <section class="related"><div class="wrap"><h2>Keep reading</h2><div class="post-grid">${rel.map(postCard).join('')}</div></div></section>`,
-    }), { priority: 0.6, lastmod: p.updated || p.date });
+    }), { priority: 0.6, lastmod: p.updated || p.date, sitemap: !thin });
   });
   // legacy posts are already HTML; add them to the sitemap
   posts.filter((p) => p.legacy).forEach((p) => urls.push({ loc: `${D}${postUrl(p)}`, priority: 0.6, lastmod: p.date }));
@@ -673,6 +687,7 @@ function buildSitemap() {
   const seen = new Set();
   const body = urls.filter((u) => (seen.has(u.loc) ? false : seen.add(u.loc)))
     .map((u) => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod><priority>${u.priority.toFixed(1)}</priority></url>`).join('\n');
+  fs.writeFileSync(LASTMOD_FILE, `${JSON.stringify(LASTMOD)}\n`);
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`);
   fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /thank-you.html\nDisallow: /thank-you\nDisallow: /data/\nDisallow: /scripts/\nDisallow: /content/\nDisallow: /functions/\n\nSitemap: ${D}/sitemap.xml\n`);
   return seen.size;
