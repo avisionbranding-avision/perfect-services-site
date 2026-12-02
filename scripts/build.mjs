@@ -115,7 +115,7 @@ function layout({ title, description, canonical, image = 'open-floor-plan-greer.
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-${robots ? `<meta name="robots" content="${robots}">` : `<link rel="canonical" href="${D}${canonical}">`}
+${robots ? `<meta name="robots" content="${robots}">` : `<meta name="robots" content="max-image-preview:large">\n<link rel="canonical" href="${D}${canonical}">`}
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:image" content="${D}/images/${image}">
@@ -143,7 +143,7 @@ ${body}
 </main>
 <footer><div class="wrap">
   <div><img src="/images/logo.png" alt="Perfect Services" loading="lazy"><p>Brazilian-style house cleaning, maid service and commercial cleaning in Greer, South Carolina, and ${cities.length} surrounding communities.</p>
-  <ul style="margin-top:16px"><li><a href="tel:${site.phone.replace(/-/g, '')}">${site.phoneDisplay}</a></li><li><a href="sms:${site.sms}">${site.smsDisplay} (text)</a></li><li><a href="mailto:${site.email}">${site.email}</a></li><li>${site.baseCity}, ${site.baseState} ${site.baseZip}</li></ul></div>
+  <ul style="margin-top:16px"><li><a href="tel:${site.phone.replace(/-/g, '')}">${site.phoneDisplay}</a></li><li><a href="sms:${site.sms}">${site.smsDisplay} (text)</a></li><li><a href="mailto:${site.email}">${site.email}</a></li><li>${site.baseCity}, ${site.baseState} ${site.baseZip}</li><li>Open every day, 9 AM to 6 PM</li></ul></div>
   ${footerServices()}
   <div class="f-guides"><h3>Areas we serve</h3><ul>${cities.slice(0, 12).map((c) => `<li><a href="${cityUrl(c)}">House cleaning ${esc(c.full)}</a></li>`).join('')}<li><a href="/areas/">All ${cities.length} areas</a></li></ul></div>
   <p class="copy">© ${TODAY.slice(0, 4)} Perfect Services. House cleaning in Greer, SC and the Upstate. <a href="${site.instagram}" target="_blank" rel="noopener">Instagram @perfectservices</a></p>
