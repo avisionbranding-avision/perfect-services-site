@@ -22,14 +22,38 @@ const list = (arr) => (arr.length < 2 ? arr.join('') : `${arr.slice(0, -1).join(
 const trim = (s, n) => (s.length <= n ? s : `${s.slice(0, n - 1).replace(/\s+\S*$/, '')}…`);
 // Page titles: never cut mid-word with "…" (Google shows ~60 characters). Titles are "Main | Tagline | Brand":
 // keep the whole title if it fits, else drop the middle segments, else keep only the main part.
-const TITLE_MAX = 65;
+const TITLE_MAX = 60;
 const fitTitle = (t) => {
   const segs = String(t).replace(/…$/, '').split(' | ').map((s) => s.trim()).filter(Boolean);
-  if (segs.join(' | ').length <= TITLE_MAX) return segs.join(' | ');
-  if (segs.length > 1 && `${segs[0]} | ${segs[segs.length - 1]}`.length <= TITLE_MAX) return `${segs[0]} | ${segs[segs.length - 1]}`;
+  const tries = [segs, segs.slice(0, -1), segs.length > 2 ? [segs[0], segs[1]] : null, [segs[0], segs[segs.length - 1]], [segs[0]]];
+  for (const t2 of tries) if (t2 && t2.length && t2.join(' | ').length <= TITLE_MAX) return t2.join(' | ');
   return segs[0];
 };
-const fitDesc = (d) => trim(String(d).replace(/\s+/g, ' ').trim(), 160);
+// Descriptions: Google shows ~155 characters. Never cut a sentence with "…": drop whole trailing sentences instead.
+const DESC_MAX = 155;
+const fitDescParts = (...parts) => {
+  const ps = parts.flat().filter(Boolean);
+  // 4 parts = [hook, detail, call to action, short call to action]: keep the hook and a call to action, drop the detail first.
+  const tries = ps.length === 4 ? [[0, 1, 2], [0, 2], [0, 1, 3], [0, 3], [0]] : ps.map((_, i) => ps.slice(0, ps.length - i).map((__, k) => k));
+  for (const t of tries) { const d = t.map((k) => ps[k]).join(' '); if (d.length <= DESC_MAX) return d; }
+  return trim(ps[0], DESC_MAX);
+};
+const fitDesc = (d) => { const t = String(d).replace(/\s+/g, ' ').trim(); if (t.length <= DESC_MAX) return t; const sents = t.match(/[^.!?]+[.!?]+/g) || [t]; return fitDescParts(sents.map((x) => x.trim())); };
+const STARS = '5★ Google reviews';
+// One short, concrete line per service for search snippets (what the client gets, in plain words).
+const PITCH = {
+  'house-cleaning': 'Weekly or biweekly maid service, every corner hand-wiped.',
+  'deep-cleaning': 'Baseboards, grout, vents and appliances, top to bottom.',
+  'move-in-move-out-cleaning': 'Inside cabinets, fridge and oven, ready for your deposit.',
+  'post-construction-cleaning': 'Fine dust and residue removed, ready to move in.',
+  'commercial-office-cleaning': 'Offices and stores cleaned around your business hours.',
+  'brazilian-house-cleaning': 'The hands-on Brazilian method: every surface by hand.',
+  'airbnb-vacation-rental-cleaning': 'Fast, consistent turnovers between guests.',
+  'apartment-condo-cleaning': 'Apartments, condos and townhomes cleaned in detail.',
+  'one-time-cleaning': 'One clean, no contract: before guests or after a party.',
+  'eco-friendly-green-cleaning': 'Low-odor, pet- and kid-friendly products on request.',
+};
+const TEL = site.phoneDisplay;
 
 // Forms: on Cloudflare Pages (CF_PAGES is set during its build) they post to /api/lead (functions/api/lead.js);
 // anywhere else they stay Netlify Forms. The same repository deploys correctly on both during the move.
@@ -267,8 +291,8 @@ function buildServices() {
     const faqs = svc.faqs.map(([q, a]) => [fill(q), fill(a)]);
     const rel = relatedPosts({ svc });
     write(`services/${svc.slug}/index.html`, layout({
-      title: `${svc.name} in Greer, SC & the Upstate | Perfect Services`,
-      description: trim(`${svc.summary} Serving Greer and ${cities.length - 1} nearby cities. Free estimate: ${site.phoneDisplay}.`, 158),
+      title: `${svc.name} Greer, SC | Free In-Home Estimate | Perfect Services`,
+      description: fitDescParts(`${svc.short} in Greer, SC, ${STARS}.`, PITCH[svc.slug], `Free in-home estimate: ${TEL}.`, `Free estimate, no commitment.`),
       canonical: serviceUrl(svc), image: svc.images[0], current: 'services',
       jsonld: [{ '@type': 'Service', name: svc.name, serviceType: svc.name, description: svc.summary, provider: BUSINESS, areaServed: cities.map((c) => ({ '@type': 'City', name: c.full })), url: `${D}${serviceUrl(svc)}` }, crumbsLD(items2), faqLD(faqs)],
       body: `<section class="page-hero"><div class="wrap">${crumbs(items2)}<span class="tag">${esc(svc.category)}</span><h1>${esc(svc.name)} in Greer and the Upstate</h1><p class="sub">${esc(svc.summary)}</p><div class="hero-actions"><a class="btn btn-white" href="/#estimate">Get my free estimate</a><a class="btn btn-ghost" href="tel:${site.phone.replace(/-/g, '')}">${PHONE_SVG} ${site.phoneDisplay}</a></div></div></section>
@@ -306,8 +330,8 @@ function buildAreas() {
     const rel = relatedPosts({ city });
     const imgs = shuffle(services.flatMap((s) => s.images.slice(0, 2)).filter((v, i, a) => a.indexOf(v) === i), seed).slice(0, 4);
     write(`areas/${city.slug}/index.html`, layout({
-      title: `House Cleaning ${city.full} | Maid Service & Deep Cleaning | Perfect Services`,
-      description: trim(`Brazilian-style house cleaning in ${city.full}: maid service, deep cleaning, move-out, Airbnb, post-construction and office cleaning. Free estimate: ${site.phoneDisplay}.`, 158),
+      title: `House Cleaning ${city.full} | Free Estimate, 5★ Reviews | Perfect Services`,
+      description: fitDescParts(`House cleaning in ${city.full}, ${STARS}.`, `We hand-wipe every corner and bring all supplies.`, `Free in-home estimate: call or text ${TEL}.`, `Free in-home estimate, no commitment.`),
       canonical: cityUrl(city), image: imgs[0], current: 'areas',
       jsonld: [{ '@type': 'Service', name: `House cleaning in ${city.full}`, serviceType: 'House cleaning', provider: BUSINESS, areaServed: { '@type': 'City', name: city.full }, url: `${D}${cityUrl(city)}` }, crumbsLD(items2), faqLD(faqs)],
       body: `<section class="page-hero"><div class="wrap">${crumbs(items2)}<span class="tag">${city.isBase ? 'Our home base' : `${city.distRound} miles from Greer`}</span><h1>House cleaning in ${esc(city.full)}</h1><p class="sub">Brazilian-style house cleaning, maid service and commercial cleaning for homes and businesses in ${esc(city.name)}. Every corner, every visit.</p><ul class="facts"><li>${esc(city.county)}</li><li>ZIP ${esc(city.zips.join(', '))}</li><li>Free in-home estimate</li></ul><div class="hero-actions"><a class="btn btn-white" href="/#estimate">Get my free estimate</a></div></div></section>
@@ -402,8 +426,8 @@ function buildCityService(city, svc) {
   const others = services.filter((s) => s.slug !== svc.slug);
   const titleKw = titleCase(svc.keywords[0]);
   write(`areas/${city.slug}/${svc.slug}/index.html`, layout({
-    title: `${titleKw} ${city.full} | ${pick(['Free Estimate', 'Brazilian Detail', 'Local Greer Team', '5-Star Service'], seed)} | Perfect Services`,
-    description: trim(`${svc.name} in ${city.full} (${city.zips[0]}): ${svc.summary.charAt(0).toLowerCase()}${svc.summary.slice(1)} Free estimate: ${site.phoneDisplay}.`, 158),
+    title: `${titleKw} ${city.full} | ${pick(['Free In-Home Estimate', '5★ Google Reviews', 'Brazilian Detail, 5★'], seed)} | Perfect Services`,
+    description: fitDescParts(`${svc.short} in ${city.full}, ${STARS}.`, PITCH[svc.slug], `Free in-home estimate: ${TEL}.`, `Free estimate, no commitment.`),
     canonical: cityServiceUrl(city, svc), image: imgs[0], current: 'areas',
     jsonld: [{ '@type': 'Service', name: `${svc.name} in ${city.full}`, serviceType: svc.name, description: svc.summary, provider: BUSINESS, areaServed: { '@type': 'City', name: city.full }, url: `${D}${cityServiceUrl(city, svc)}` }, crumbsLD(items), faqLD(faqs)],
     body: `<section class="page-hero"><div class="wrap">${crumbs(items)}<span class="tag">${esc(svc.category)} · ${esc(city.name)}</span><h1>${esc(h1)}</h1><p class="sub">${esc(svc.summary)} Serving ${esc(city.name)} and ${esc(city.county)} from our base in Greer.</p><ul class="facts"><li>ZIP ${esc(city.zips.join(', '))}</li><li>${city.isBase ? 'Local Greer team' : `${city.distRound} mi from Greer`}</li><li>Free in-home estimate</li></ul><div class="hero-actions"><a class="btn btn-white" href="#book">Get my free estimate</a><a class="btn btn-ghost" href="tel:${site.phone.replace(/-/g, '')}">${PHONE_SVG} ${site.phoneDisplay}</a></div></div></section>
