@@ -353,7 +353,7 @@ function buildAreas() {
 <section class="lp"><div class="wrap cols"><div class="prose"><p>${esc(localParagraph(city, null, seed))}</p><p>${esc(pick(services[0].intro, seed))}</p><h2>Cleaning services in ${esc(city.name)}</h2><p>Choose the service that fits your home or business. Each one has its own checklist, price factors and answers for ${esc(city.name)} clients.</p></div>
 <aside class="side-facts"><h3>${esc(city.full)} service area</h3>${cityFacts(city)}<div class="map-box"><iframe title="Map of ${esc(city.full)}" loading="lazy" src="https://maps.google.com/maps?q=${encodeURIComponent(city.full)}&z=12&output=embed"></iframe></div><a class="btn btn-blue" href="/#estimate">Get my free estimate</a></aside></div>
 <div class="wrap"><div class="cards">${services.map((s) => svcCard(s, cityServiceUrl(city, s), city)).join('')}</div></div></section>
-<section class="lp alt"><div class="wrap"><h2>Homes we clean around ${esc(city.name)}</h2>${gallery(imgs, null, city, seed)}</div></section>
+${isCore(city) ? `${teamBlock(city, seed)}\n` : ''}<section class="lp alt"><div class="wrap"><h2>Homes we clean around ${esc(city.name)}</h2>${gallery(imgs, null, city, seed)}</div></section>
 <section class="lp"><div class="wrap prose">${faqHTML(faqs, `House cleaning FAQ: ${city.full}`)}${faqMore()}</div></section>
 <section class="lp alt"><div class="wrap"><h2>Nearby areas we serve</h2>${cityLinks(nearby(city, 9), cityUrl, (c) => `House cleaning ${esc(c.full)}`)}</div></section>
 <section class="related"><div class="wrap"><h2>Cleaning guides for ${esc(city.name)}</h2><div class="post-grid">${rel.map(postCard).join('')}</div><p style="margin-top:24px"><a class="blue-link" href="${cityBlogUrl(city)}">See the ${esc(city.name)} cleaning blog →</a></p></div></section>
@@ -397,6 +397,19 @@ function intentBlocks(city, svc, seed) {
 <p>It depends on the same factors as the price. A recurring visit in a maintained home is the quickest, while a first-time ${esc(s)} or a home that has not been cleaned in a while takes longer. When we send your price, we also tell you how long the team expects to be at your ${n} home, so you can plan your day.</p>
 <h2>Need ${esc(s)} this week in ${n}?</h2>
 <p>Our team is based in Greer${city.isBase ? '' : `, about ${city.drive} minutes from ${n}`}. Text or call to schedule your free in-home estimate, and we tell you the next available cleaning date for your ${city.zips[0]} address.</p>`;
+}
+function teamBlock(city, seed) {
+  const revs = rotate(REVIEWS, seed + 1, 2);
+  return `<section class="lp" id="team"><div class="wrap cols"><div class="prose">
+<h2>Who cleans your ${esc(city.name)} home</h2>
+<p>Perfect Services is Regiani and Tony, a Brazilian cleaning team based in Greer, SC. You talk to the team directly, in person, not to a call center.</p>
+<p>${city.isBase ? 'Greer is home, so we are usually just minutes away.' : `We drive about ${city.drive} minutes from Greer to ${esc(city.name)} and schedule visits there every week.`} Before the first cleaning, we walk through the rooms with you and write down what matters most in your home.</p>
+<h3>What clients say on Google</h3>
+${revs.map((r) => `<blockquote class="rv-q"><p>“${esc(r.text)}”</p><cite>${esc(r.who)} · ★★★★★ Google review</cite></blockquote>`).join('')}
+<p style="margin-top:16px"><a class="blue-link" href="${site.googleBusinessProfile}" target="_blank" rel="noopener">See all our reviews on Google →</a></p>
+</div>
+<figure class="team-local"><img src="/images/perfect-services-team.jpg" alt="Regiani and Tony, the Perfect Services cleaning team that serves ${esc(city.full)}" width="768" height="1024" loading="lazy"><figcaption><strong>Regiani and Tony.</strong> Local, Brazilian and in your home in person.</figcaption></figure>
+</div></section>`;
 }
 function bookingBlock(city, svc, seed) {
   const opts = services.map((x) => `<option${x.slug === svc.slug ? ' selected' : ''}>${esc(x.name)}</option>`).join('');
