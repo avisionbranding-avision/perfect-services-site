@@ -460,12 +460,37 @@ ${faqHTML(faqs, `${svc.short} FAQ: ${city.full}`)}${faqMore(svc.slug)}</div></se
 }
 
 // ---------- blog ----------
+// Calls to action inside the article: one right under the intro (first screen) and one every few sections,
+// with different wording each time, so a reader never has to scroll back up to ask for a price.
+const MID_CTA = [
+  (w, s) => [`Want this done for you${w}?`, `Our Greer team handles ${s} with the Brazilian detail-first method. Free in-home estimate, no commitment.`, 'Get my free estimate'],
+  (w, s, place) => [`What would it cost for your ${place}${w}?`, 'We visit, look at the rooms and give you an exact price before any work starts. It takes one minute to ask.', 'See my price'],
+  (w) => [`Booking this week${w}?`, `Call or text and we tell you the next open day. 5★ on Google, and we bring all the supplies.`, 'Check the next opening'],
+];
+function midCta(city, svc, k) {
+  const w = city ? ` in ${esc(city.name)}` : '';
+  const sLow = svc ? esc(svc.short.toLowerCase()) : 'house cleaning';
+  const place = svc && svc.slug === 'commercial-office-cleaning' ? 'office' : 'home';
+  const [h, p, b] = MID_CTA[k % MID_CTA.length](w, sLow, place);
+  const href = city && svc ? `${cityServiceUrl(city, svc)}#book` : '/#estimate';
+  return `<aside class="mid-cta"><div><p class="mc-h">${h}</p><p>${p}</p></div><div class="mc-actions"><a class="btn btn-blue" href="${href}">${b}</a><a class="mc-tel" href="tel:${site.phone.replace(/-/g, '')}">or call ${site.phoneDisplay}</a></div></aside>`;
+}
+function withMidCtas(html, city, svc, seed) {
+  let n = 0; let k = seed % MID_CTA.length;
+  // Before the 2nd, 4th, 7th... <h2>: never stacked next to the end-of-article CTA.
+  const total = (html.match(/<h2[\s>]/g) || []).length;
+  return html.replace(/<h2[\s>]/g, (m) => {
+    n += 1;
+    const put = (n === 2 || (n >= 4 && (n - 4) % 3 === 0)) && n < total;
+    return put ? `${midCta(city, svc, k++)}\n${m}` : m;
+  });
+}
 function buildPosts() {
   posts.filter((p) => !p.legacy).forEach((p) => {
     const city = cityBySlug[p.city];
     const svc = serviceBySlug[p.service];
     const ids = [];
-    const html = autoLink(String(p.html), { city, svc }).replace(/<h2(\s[^>]*)?>(.*?)<\/h2>/g, (m, attrs = '', inner) => {
+    const html = withMidCtas(autoLink(String(p.html), { city, svc }), city, svc, hash(p.slug)).replace(/<h2(\s[^>]*)?>(.*?)<\/h2>/g, (m, attrs = '', inner) => {
       const idm = /id="([^"]+)"/.exec(attrs);
       const id = idm ? idm[1] : slugify(plain(inner)).slice(0, 50);
       ids.push([id, plain(inner)]);

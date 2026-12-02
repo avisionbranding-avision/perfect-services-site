@@ -201,3 +201,11 @@ footer a:hover{color:var(--cyan)}
 .post-card.noimg{padding:24px 24px 0}
 .post-card.noimg .pc-cat{position:static;align-self:flex-start}
 .post-card.noimg .pc-body{padding:14px 0 24px}
+
+/* Article calls to action (inside the text) */
+.mid-cta{border:2px solid var(--blue);background:#F2F8FD;border-radius:18px;padding:22px 24px;margin:36px 0;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.mid-cta p{margin:0;color:var(--muted)}
+.mid-cta .mc-h{font-family:Montserrat,sans-serif;font-weight:800;font-size:1.15rem;color:var(--blue-deep);margin-bottom:6px}
+.mid-cta .mc-actions{display:flex;flex-direction:column;align-items:center;gap:6px}
+.mid-cta .mc-tel{font-size:.9rem;color:var(--blue);font-weight:600}
+@media (max-width:680px){.mid-cta{padding:18px}.mid-cta .mc-actions,.mid-cta .btn{width:100%}}
