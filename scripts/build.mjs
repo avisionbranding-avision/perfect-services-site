@@ -223,7 +223,7 @@ const faqHTML = (faqs, heading = 'Frequently asked questions') => `<section clas
 
 function cta(city) {
   const where = city ? ` in ${esc(city.full)}` : '';
-  return `<div class="inline-cta"><div><h2>Get a free estimate${where}</h2><p>Brazilian-style cleaning from a local Greer team. We visit, see the space and give you an exact price, with no commitment.</p></div><div class="ic-actions"><a class="btn btn-white" href="/#estimate">Get my free estimate</a><a class="btn btn-ghost" href="tel:${site.phone.replace(/-/g, '')}">${PHONE_SVG} Call ${site.phoneDisplay}</a></div></div>`;
+  return `<div class="inline-cta"><div><h2>Get your free estimate${where}</h2><p>We visit your home, walk through every room with you and build a cleaning plan made for it. Free estimate, free visit, no commitment.</p></div><div class="ic-actions"><a class="btn btn-white" href="/#estimate">Schedule my free estimate visit</a><a class="btn btn-ghost" href="tel:${site.phone.replace(/-/g, '')}">${PHONE_SVG} Call ${site.phoneDisplay}</a></div></div>`;
 }
 function gallery(images, svc, city, seed) {
   return `<div class="pics">${images.map((img, i) => {
@@ -388,22 +388,23 @@ function bookingBlock(city, svc, seed) {
   const revs = rotate(REVIEWS, seed, 2);
   return `<section class="lp alt" id="book"><div class="wrap cols"><div class="prose">
 <h2>Book ${esc(svc.short.toLowerCase())} in ${esc(city.name)} in 3 steps</h2>
-<ol class="steps"><li><span><strong>Request your free estimate.</strong> Use the form, call ${site.phoneDisplay} or text ${site.smsDisplay}.</span></li><li><span><strong>We visit your home.</strong> A quick walkthrough to see the space, then an exact price, with no commitment.</span></li><li><span><strong>Pick your cleaning day.</strong> We confirm the date and time that work for you.</span></li></ol>
+<ol class="steps"><li><span><strong>Send the form (1 minute).</strong> Or call ${site.phoneDisplay} / text ${site.smsDisplay}.</span></li><li><span><strong>We visit your home, free.</strong> We walk through the rooms with you, note what matters most to you and build your cleaning plan.</span></li><li><span><strong>You get your free estimate.</strong> Made for your home, with no commitment. Pick your cleaning day only if you like the plan.</span></li></ol>
+<h3 style="margin-top:28px">What you get from the free visit</h3><ul class="chk"><li>A room-by-room cleaning plan for your ${esc(city.name)} ${svc.slug === 'commercial-office-cleaning' ? 'space' : 'home'}</li><li>Your free estimate, made for your home</li><li>How long the team will be at your home</li><li>An honest tip: regular, deep or one-time, whatever your home really needs</li></ul>
 <h2 style="margin-top:32px">What clients say</h2>
 ${revs.map((r) => `<blockquote class="rv-q"><p>“${esc(r.text)}”</p><cite>${esc(r.who)} · ★★★★★ Google review</cite></blockquote>`).join('')}
 </div>
 ${formTag('quote quote-local', 'estimate-local')}
 <input type="hidden" name="form-name" value="estimate-local"><input type="hidden" name="page" value="${esc(svc.name)} – ${esc(city.full)}">
 <p class="hidden"><label>Leave this empty <input name="company"></label></p>
-<h3>Get your ${esc(city.name)} price</h3><p>Takes about one minute. No commitment.</p>
+<h3>Schedule your free estimate visit</h3><p>${esc(city.name)} · takes 1 minute · no commitment</p>
 <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" autocomplete="name" required></div>
 <div class="field"><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" required></div>
 <div class="field"><label for="q-zip">ZIP code</label><input id="q-zip" name="zip" inputmode="numeric" autocomplete="postal-code" value="${esc(city.zips[0])}" required></div>
 <div class="field"><label for="q-service">Type of cleaning</label><select id="q-service" name="service">${opts}</select></div>
 <div class="field"><label for="q-msg">Bedrooms, bathrooms, best day (optional)</label><textarea id="q-msg" name="message" rows="3"></textarea></div>
 <label class="consent"><input type="checkbox" name="consent" required>I agree that Perfect Services may call or text me about this estimate. Message and data rates may apply. Reply STOP to opt out.</label>
-<button class="btn btn-blue" type="submit">Get my free estimate</button>
-<p class="after">We call or text you to schedule your free in-home estimate.</p>
+<button class="btn btn-blue" type="submit">Schedule my free estimate visit</button>
+<p class="after">Next: we call or text you to pick a visit time that works for you. No pressure.</p>
 </form></div></section>`;
 }
 
@@ -425,7 +426,12 @@ function buildCityService(city, svc) {
   const audience = pick(['homeowners', 'families', 'clients', 'residents'], seed);
   const others = services.filter((s) => s.slug !== svc.slug);
   const titleKw = titleCase(svc.keywords[0]);
+  // Saramin-style consolidation: only the core cities keep an indexable page per service. Elsewhere the page
+  // stays for visitors (it has the form) but is noindex and out of the sitemap, so Google sees one official
+  // page per service instead of dozens of near-identical copies.
+  const core = !site.coreCities || site.coreCities.includes(city.slug);
   write(`areas/${city.slug}/${svc.slug}/index.html`, layout({
+    robots: core ? '' : 'noindex, follow',
     title: `${titleKw} ${city.full} | ${pick(['Free In-Home Estimate', '5★ Google Reviews', 'Brazilian Detail, 5★'], seed)} | Perfect Services`,
     description: fitDescParts(`${svc.short} in ${city.full}, ${STARS}.`, PITCH[svc.slug], `Free in-home estimate: ${TEL}.`, `Free estimate, no commitment.`),
     canonical: cityServiceUrl(city, svc), image: imgs[0], current: 'areas',
@@ -440,7 +446,7 @@ function buildCityService(city, svc) {
 <h2>Why ${esc(city.name)} ${audience} choose Perfect Services</h2><ul>
 <li><strong>Brazilian detail-first method.</strong> Every surface is hand-wiped, including the edges, corners and baseboards a rushed clean skips.</li>
 <li><strong>${city.isBase ? 'Based right here in Greer.' : `A local team ${city.distRound} miles away.`}</strong> ${city.isBase ? 'We are your neighbors, not a call center.' : `We drive to ${esc(city.name)} from Greer every week, roughly ${city.drive} minutes away.`}</li>
-<li><strong>Free in-home estimate.</strong> We visit, see the space and give you an exact price before any work starts, with no commitment.</li>
+<li><strong>Free in-home estimate.</strong> We visit, see the space and give you a free estimate made for it, with no commitment.</li>
 <li><strong>Built for ${esc(svc.idealFor[seed % svc.idealFor.length].charAt(0).toLowerCase() + svc.idealFor[seed % svc.idealFor.length].slice(1))}.</strong> ${esc(svc.name)} is planned around how you actually use your space.</li>
 </ul></div>
 <aside class="side-facts"><h3>${esc(svc.short)} in ${esc(city.full)}</h3>${cityFacts(city)}<a class="btn btn-blue" href="#book">Get my ${esc(city.name)} price</a><a class="side-phone" style="color:var(--blue)" href="tel:${site.phone.replace(/-/g, '')}">or call ${site.phoneDisplay}</a></aside></div></section>
@@ -456,16 +462,16 @@ ${faqHTML(faqs, `${svc.short} FAQ: ${city.full}`)}${faqMore(svc.slug)}</div></se
 <section class="lp alt"><div class="wrap"><h2>More cleaning services in ${esc(city.name)}</h2><ul class="links">${others.map((s) => `<li><a href="${cityServiceUrl(city, s)}">${esc(s.name)}<small>${esc(city.full)}</small></a></li>`).join('')}<li><a href="${cityUrl(city)}">All services in ${esc(city.name)}<small>${esc(city.county)}</small></a></li></ul>
 <h2 style="margin-top:48px">${esc(svc.short)} near ${esc(city.name)}</h2>${cityLinks(nearby(city, 6), (c) => cityServiceUrl(c, svc), (c) => `${esc(svc.short)} ${esc(c.full)}`)}</div></section>
 <section class="related"><div class="wrap"><h2>${esc(svc.short)} guides for ${esc(city.name)}</h2><div class="post-grid">${rel.map(postCard).join('')}</div><p style="margin-top:24px"><a class="blue-link" href="${cityBlogUrl(city)}">More from the ${esc(city.name)} cleaning blog →</a></p></div></section>`,
-  }), { priority: city.dist < 15 ? 0.7 : 0.6 });
+  }), { priority: city.dist < 15 ? 0.7 : 0.6, sitemap: core });
 }
 
 // ---------- blog ----------
 // Calls to action inside the article: one right under the intro (first screen) and one every few sections,
 // with different wording each time, so a reader never has to scroll back up to ask for a price.
 const MID_CTA = [
-  (w, s) => [`Want this done for you${w}?`, `Our Greer team handles ${s} with the Brazilian detail-first method. Free in-home estimate, no commitment.`, 'Get my free estimate'],
-  (w, s, place) => [`What would it cost for your ${place}${w}?`, 'We visit, look at the rooms and give you an exact price before any work starts. It takes one minute to ask.', 'See my price'],
-  (w) => [`Booking this week${w}?`, `Call or text and we tell you the next open day. 5★ on Google, and we bring all the supplies.`, 'Check the next opening'],
+  (w, s) => [`Want this done for you${w}?`, `We come to your place, see the rooms and build a ${s} plan around them. Free estimate, no commitment.`, 'Schedule my free visit'],
+  (w, s, place) => [`Every ${place} is different${w}`, `That is why we visit first. We see your ${place}, listen to what matters to you and give you a free estimate made for it.`, 'Get my free estimate'],
+  (w) => [`Booking this week${w}?`, `Call or text and we set up your free estimate visit. 5★ on Google, and we bring all the supplies.`, 'Pick my visit time'],
 ];
 function midCta(city, svc, k) {
   const w = city ? ` in ${esc(city.name)}` : '';
@@ -513,7 +519,7 @@ ${faqs.length ? faqHTML(faqs) : ''}${faqMore(p.service)}
 </article>
 <aside class="post-side">${ids.length ? `<div class="side-box toc"><h3>In this article</h3><ol>${ids.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('')}${faqs.length ? '<li><a href="#faq">FAQ</a></li>' : ''}</ol></div>` : ''}
 ${city && svc ? `<div class="side-box"><h3>${esc(svc.short)} in ${esc(city.name)}</h3><p style="font-size:.93rem;color:var(--muted);margin-bottom:12px">${esc(svc.summary)}</p><a class="blue-link" href="${cityServiceUrl(city, svc)}">See ${esc(svc.short.toLowerCase())} in ${esc(city.name)} →</a></div>` : ''}
-<div class="side-box side-cta"><h3>Need it done for you?</h3><p>Get a free cleaning estimate${city ? ` in ${esc(city.full)}` : ''}. Takes 1 minute.</p><a class="btn btn-blue" href="/#estimate">Get my free estimate</a><a class="side-phone" href="tel:${site.phone.replace(/-/g, '')}">or call ${site.phoneDisplay}</a></div></aside></div>
+<div class="side-box side-cta"><h3>Need it done for you?</h3><p>We visit${city ? ` your ${esc(city.name)} home` : ' your home'} and build your cleaning plan. Free estimate, no commitment.</p><a class="btn btn-blue" href="${city && svc ? `${cityServiceUrl(city, svc)}#book` : '/#estimate'}">Schedule my free visit</a><a class="side-phone" href="tel:${site.phone.replace(/-/g, '')}">or call ${site.phoneDisplay}</a></div></aside></div>
 <section class="related"><div class="wrap"><h2>Keep reading</h2><div class="post-grid">${rel.map(postCard).join('')}</div></div></section>`,
     }), { priority: 0.6, lastmod: p.updated || p.date });
   });

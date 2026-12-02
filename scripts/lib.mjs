@@ -224,6 +224,7 @@ export function topicQueue() {
   for (let a = 0; a < maxAngles; a++) {
     for (let k = 0; k < services.length; k++) cities.forEach((city, ci) => {
       if (site.greerDailyPerService && city.isBase) return; // the base city has its own daily queue
+      if (site.coreCities && !site.coreCities.includes(city.slug)) return; // articles only for the core cities
       [rotate(services, ci + a)[k]].forEach((svc) => {
         const ang = svc.angles[a];
         if (!ang) return;

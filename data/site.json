@@ -15,13 +15,21 @@
   "gtm": "GTM-WTM3FM9G",
   "googleBusinessProfile": "https://share.google/we1NiMp6n1ipAOppy",
   "includeNorthCarolina": true,
-  "dailyPosts": 12,
+  "dailyPosts": 2,
   "runsPerDay": 1,
-  "greerDailyPerService": 2,
+  "greerDailyPerService": 0,
   "gbpDailyPosts": 3,
   "gbpStart": "2026-11-09",
   "paused": false,
   "launchDate": "2026-11-09",
   "citiesAtLaunch": 43,
-  "citiesPerDay": 12
+  "citiesPerDay": 12,
+  "coreCities": [
+    "greer-sc",
+    "greenville-sc",
+    "spartanburg-sc",
+    "simpsonville-sc",
+    "taylors-sc",
+    "mauldin-sc"
+  ]
 }
