@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T06:45:00Z",
+  "updatedAt": "2026-12-02T09:50:00Z",
   "kit": [
     {
       "label": "Business name (igual ao Google)",
@@ -83,7 +83,7 @@
       "match": "bing.com",
       "status": "pending",
       "url": null,
-      "checkedAt": "2026-12-02T00:45:00Z"
+      "checkedAt": "2026-12-02T09:50:00Z"
     },
     {
       "id": "yelp",
@@ -160,7 +160,7 @@
       "match": "facebook.com",
       "status": "pending",
       "url": null,
-      "checkedAt": "2026-12-01T21:45:00Z"
+      "checkedAt": "2026-12-02T09:50:00Z"
     },
     {
       "id": "bbb",
@@ -193,7 +193,7 @@
       "match": "greerchamber.com",
       "status": "pending",
       "url": null,
-      "checkedAt": "2026-12-01T21:45:00Z"
+      "checkedAt": "2026-12-02T09:50:00Z"
     }
   ]
 }
