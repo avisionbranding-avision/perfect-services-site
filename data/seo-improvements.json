@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-02T09:50:00Z",
-  "now": "Revisei as buscas de 6 cidades (Cowpens, Greer, Duncan, Lyman, Spartanburg, Chesnee): só diretórios e franquias no topo; rotina diária continua parada desde 28/11; nenhuma melhoria automática aberta para aplicar.",
+  "updatedAt": "2026-12-02T12:50:00Z",
+  "now": "Revisei títulos, descrições, links e tamanho dos 638 artigos e as dicas de 6 cidades; 2 títulos longos encurtados; rotina diária voltou em 02/12.",
   "items": [
     {
       "id": "seo-rotina-diaria-2026-12-01",
       "title": "Rotina diária parada desde 28/11: retomar a publicação",
       "area": "tecnico",
       "owner": "voce",
-      "status": "aberta",
+      "status": "feita",
       "priority": 1,
       "page": "https://perfectservicespaintingcleaning.com/blog/",
       "why": "Nenhum artigo foi publicado em 29/11, 30/11 e 01/12 (último commit 'Daily articles' em 28/11); o site fica sem conteúdo novo e os posts do Google Meu Negócio também pararam.",
       "action": "Verificar o agendamento da rotina diária (10:00 UTC) e rodá-la manualmente para recuperar os dias perdidos.",
       "foundAt": "2026-12-01",
-      "doneAt": null,
-      "result": null
+      "doneAt": "2026-12-02",
+      "result": "Rotina diária retomou em 02/12 (32 artigos publicados)."
     },
     {
       "id": "seo-diretorios",
@@ -1261,6 +1261,34 @@
       "foundAt": "2026-11-28",
       "doneAt": "2026-11-28",
       "result": "3 títulos encurtados; entram no ar às 7h"
+    },
+    {
+      "id": "seo-titulo-powdersville-2026-12-02",
+      "title": "Encurtar título do artigo sobre limpeza profunda em Powdersville",
+      "area": "conteudo",
+      "owner": "auto",
+      "status": "feita",
+      "priority": 3,
+      "page": "https://perfectservicespaintingcleaning.com/blog/deep-cleaning-vs-regular-cleaning-in-powdersville-what-is-the-difference",
+      "why": "Título tinha 75 caracteres e seria cortado no Google.",
+      "action": "Reduzir para menos de 60 caracteres.",
+      "foundAt": "2026-12-02",
+      "doneAt": "2026-12-02",
+      "result": "Título agora com 50 caracteres (entra no ar às 7h)."
+    },
+    {
+      "id": "seo-titulo-boiling-springs-2026-12-02",
+      "title": "Encurtar título do guia de limpeza brasileira em Boiling Springs",
+      "area": "conteudo",
+      "owner": "auto",
+      "status": "feita",
+      "priority": 3,
+      "page": "https://perfectservicespaintingcleaning.com/blog/what-is-brazilian-house-cleaning-a-guide-for-boiling-springs-homeowners",
+      "why": "Título tinha 72 caracteres e seria cortado no Google.",
+      "action": "Reduzir para menos de 60 caracteres.",
+      "foundAt": "2026-12-02",
+      "doneAt": "2026-12-02",
+      "result": "Título agora com 55 caracteres (entra no ar às 7h)."
     }
   ]
 }

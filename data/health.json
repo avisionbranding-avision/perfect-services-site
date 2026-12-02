@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-02T09:50:00Z",
-  "overall": "error",
+  "checkedAt": "2026-12-02T12:50:00Z",
+  "overall": "warning",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "1137 páginas geradas"
+      "detail": "1169 páginas geradas"
     },
     {
       "id": "links",
@@ -23,26 +23,26 @@
     {
       "id": "daily_run",
       "label": "Rotina diária",
-      "status": "error",
-      "detail": "Rotina diária parada: último \"Daily articles\" foi em 28/11. Nenhum artigo em 29/11, 30/11 e 01/12"
+      "status": "ok",
+      "detail": "Rotina diária rodou hoje às 10:06 UTC (32 artigos)"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
-      "status": "warning",
-      "detail": "0 artigos de 01/12 e dos 3 dias anteriores; esperado 32 por dia"
+      "status": "ok",
+      "detail": "32 artigos de hoje, igual ao esperado"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
-      "status": "warning",
-      "detail": "Sem posts do Google Meu Negócio desde 28/11 (hoje, 01/12, não foi gerado)"
+      "status": "ok",
+      "detail": "3 posts do Google Meu Negócio de hoje (02/12)"
     },
     {
       "id": "greer_queue",
       "label": "Temas de Greer",
       "status": "warning",
-      "detail": "Temas de Greer acabando: 4 dias restantes. Pedir novos ângulos"
+      "detail": "Temas de Greer acabando: 3 dias restantes. Pedir novos ângulos"
     },
     {
       "id": "cities",
@@ -60,7 +60,7 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "1137 páginas no sitemap, igual ao esperado"
+      "detail": "1169 páginas no sitemap, igual ao esperado"
     },
     {
       "id": "gtm",
@@ -75,8 +75,15 @@
       "detail": "Formulários enviam para /api/lead no build do Cloudflare"
     }
   ],
-  "fixes": [],
+  "fixes": [
+    "2 títulos de artigos encurtados (Powdersville e Boiling Springs); entram no ar às 7h"
+  ],
   "history": [
+    {
+      "at": "2026-12-02T12:50:00Z",
+      "overall": "warning",
+      "summary": "Rotina diária voltou; site sem erros; só resta aviso de temas de Greer (3 dias); 6 cidades e 3 diretórios verificados"
+    },
     {
       "at": "2026-12-02T09:50:00Z",
       "overall": "error",
@@ -371,11 +378,6 @@
       "at": "2026-11-22T12:45:00Z",
       "overall": "ok",
       "summary": "Tudo certo; 4 melhorias SEO em artigos"
-    },
-    {
-      "at": "2026-11-22T09:45:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
     }
   ]
 }
