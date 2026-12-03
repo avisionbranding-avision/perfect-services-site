@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-02T21:40:00Z",
-  "overall": "warning",
+  "checkedAt": "2026-12-03T00:45:00Z",
+  "overall": "ok",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "1169 páginas geradas"
+      "detail": "747 URLs geradas"
     },
     {
       "id": "links",
       "label": "Links internos",
       "status": "ok",
-      "detail": "Nenhum link quebrado"
+      "detail": "Nenhum link quebrado (1171 páginas verificadas)"
     },
     {
       "id": "posts_json",
@@ -24,25 +24,25 @@
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Rotina diária rodou hoje às 10:06 UTC (32 artigos)"
+      "detail": "Rotina diária de ontem rodou às 10:06 UTC (32 artigos)"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "32 artigos de hoje, igual ao esperado"
+      "detail": "Antes da rotina de hoje (10:00 UTC); artigos de ontem completos"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "ok",
-      "detail": "3 posts do Google Meu Negócio de hoje (02/12)"
+      "detail": "Posts do Google Meu Negócio de ontem existem (02/12); os de hoje saem às 10:00 UTC"
     },
     {
       "id": "greer_queue",
       "label": "Temas de Greer",
-      "status": "warning",
-      "detail": "Temas de Greer acabando: 3 dias restantes. Pedir novos ângulos"
+      "status": "ok",
+      "detail": "Greer agora segue o ritmo de 2 artigos por dia; sem fila a esgotar"
     },
     {
       "id": "cities",
@@ -60,23 +60,28 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "1169 páginas no sitemap, igual ao esperado"
+      "detail": "Sitemap com 747 URLs, igual ao esperado"
     },
     {
       "id": "gtm",
       "label": "Google Tag Manager",
       "status": "ok",
-      "detail": "Google Tag Manager presente na home e nos artigos"
+      "detail": "Código do Tag Manager presente na home e no artigo mais novo"
     },
     {
       "id": "lead_form",
       "label": "Formulário de contato",
       "status": "ok",
-      "detail": "Formulários enviam para /api/lead no build do Cloudflare"
+      "detail": "Formulários enviam para /api/lead"
     }
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-03T00:45:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo; 6 cidades e 3 diretórios verificados"
+    },
     {
       "at": "2026-12-02T21:40:00Z",
       "overall": "warning",
@@ -369,11 +374,6 @@
     },
     {
       "at": "2026-11-23T00:45:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-11-22T21:50:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
     }
