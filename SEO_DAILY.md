@@ -40,7 +40,18 @@ developers.google.com/search, support.google.com/business, web.dev).
    - Pages report: indexed, not indexed, and each reason with its count. Note any new reason.
    - Experience / Enhancements: any new error in breadcrumbs, local business or video.
    - Look for queries with many impressions and position 8-20 (the "almost page 1" list). These are the best targets.
-2. **Leads.** If GA4 is reachable, count `generate_lead`, `click_call`, `click_sms`, `click_estimate` by page for yesterday.
+2. **Leads (Google Analytics 4).** Account "Perfect Services" (406098503), property "Perfect Services - Site"
+   (551745887), web stream G-1WQD85MDY5, opened with the same Google account in Chrome
+   (`https://analytics.google.com/analytics/web/#/a406098503p551745887/`). The site sends GA4 directly with gtag
+   (no Tag Manager) and `js/track.js` sends `generate_lead` (form sent), `click_call`, `click_sms`, `click_estimate`
+   and `click_email`, each with `page_city`, `page_service` and `page_type`.
+   - Reports > Engagement > Events: yesterday's count of each lead event.
+   - Reports > Engagement > Landing page, filtered to Session default channel group = Organic Search: sessions and
+     lead events per landing page (this is where SEO turns into estimates).
+   - Until they are starred: in Admin > Data display > Events, mark `generate_lead`, `click_call` and `click_sms` as
+     key events (star) as soon as they appear in the list, then note it in `registros`.
+   - Never trigger real lead events yourself (no test form submissions, no tel/sms clicks) and avoid loading the site
+     in the Chrome that has GA4 except when a check needs it, so the numbers stay real.
 3. **Critical questions.** Answer every question below in writing, with numbers, before choosing an action.
 4. **Choose the meta do dia** and at most 3 actions. Prefer, in this order:
    1. a new indexing or crawling problem (Saramin step 1);
