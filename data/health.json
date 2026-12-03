@@ -1,18 +1,18 @@
 {
- "checkedAt": "2026-12-03T09:50:00Z",
+ "checkedAt": "2026-12-03T12:55:00Z",
  "overall": "ok",
  "checks": [
   {
    "id": "build",
    "label": "Geração do site",
    "status": "ok",
-   "detail": "747 URLs geradas"
+   "detail": "749 URLs geradas"
   },
   {
    "id": "links",
    "label": "Links internos",
    "status": "ok",
-   "detail": "Nenhum link quebrado (1171 páginas verificadas)"
+   "detail": "Nenhum link quebrado"
   },
   {
    "id": "posts_json",
@@ -24,19 +24,19 @@
    "id": "daily_run",
    "label": "Rotina diária",
    "status": "ok",
-   "detail": "Rotina diária de ontem rodou às 10:06 UTC (32 artigos); a de hoje roda às 10:00 UTC"
+   "detail": "Rotina diária de hoje rodou às 10:03 UTC (2 artigos)"
   },
   {
    "id": "daily_count",
    "label": "Quantidade de artigos",
    "status": "ok",
-   "detail": "Antes da rotina de hoje (10:00 UTC); artigos de ontem completos"
+   "detail": "2 artigos de hoje publicados"
   },
   {
    "id": "gbp_posts",
    "label": "Posts do Google Meu Negócio",
    "status": "ok",
-   "detail": "Posts do Google Meu Negócio de ontem existem (02/12); os de hoje saem às 10:00 UTC"
+   "detail": "Posts do Google Meu Negócio de hoje existem (03/12)"
   },
   {
    "id": "greer_queue",
@@ -60,7 +60,7 @@
    "id": "sitemap",
    "label": "Sitemap",
    "status": "ok",
-   "detail": "Sitemap com 747 URLs, igual ao esperado"
+   "detail": "Sitemap com 749 URLs (igual ao esperado)"
   },
   {
    "id": "gtm",
@@ -77,6 +77,11 @@
  ],
  "fixes": [],
  "history": [
+  {
+   "at": "2026-12-03T12:55:00Z",
+   "overall": "ok",
+   "summary": "Tudo certo"
+  },
   {
    "at": "2026-12-03T09:50:00Z",
    "overall": "ok",
@@ -371,11 +376,6 @@
    "at": "2026-11-23T12:45:00Z",
    "overall": "ok",
    "summary": "Tudo certo; 3 títulos encurtados"
-  },
-  {
-   "at": "2026-11-23T09:45:00Z",
-   "overall": "ok",
-   "summary": "Tudo certo"
   }
  ]
 }
