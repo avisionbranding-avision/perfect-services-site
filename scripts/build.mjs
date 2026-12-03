@@ -439,6 +439,20 @@ ${formTag('quote quote-local', 'estimate-local')}
 </form></div></section>`;
 }
 
+// Room-by-room checklist (same items as services.json, grouped by room), like the top-ranked local pages.
+const ROOMS = [
+  ['Kitchen', /kitchen|appliance|stovetop|oven|fridge|refrigerator|microwave|range hood|backsplash|cabinet|dishes|break room/i],
+  ['Bathrooms', /bath|toilet|shower|tub|vanity|restroom|grout/i],
+  ['Bedrooms and closets', /\bbeds?\b|bedroom|closet|linens/i],
+];
+function roomChecklist(items) {
+  const groups = ROOMS.map(([name]) => [name, []]);
+  const rest = [];
+  items.forEach((x) => { const k = ROOMS.findIndex(([, re]) => re.test(x)); (k >= 0 ? groups[k][1] : rest).push(x); });
+  const all = [...groups, ['Whole home', rest]].filter(([, list]) => list.length);
+  if (all.length < 2) return `<ul class="chk">${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  return all.map(([name, list]) => `<h3>${esc(name)}</h3><ul class="chk">${list.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`).join('');
+}
 function buildCityService(city, svc) {
   const seed = hash(`${city.slug}|${svc.slug}`);
   const kw = rotate(svc.keywords, seed);
@@ -474,7 +488,7 @@ function buildCityService(city, svc) {
 <p>${esc(localParagraph(city, svc, seed >> 3))}</p>
 <p>${esc(svc.short)} in ${esc(city.name)} is done by Regiani and Tony, the Brazilian team behind Perfect Services, ${city.isBase ? 'based right here in Greer' : `based about ${city.drive} minutes away in Greer`}. Every visit follows a written checklist, and the free in-home estimate is where we plan it with you.</p>
 <p>${pairParagraph(city, svc, seed)}</p>
-<h2>What our ${esc(svc.short.toLowerCase())} in ${esc(city.name)} includes</h2><ul class="chk">${shuffle(svc.includes, seed).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+<h2>What our ${esc(svc.short.toLowerCase())} in ${esc(city.name)} includes</h2>${isCore(city) ? roomChecklist(svc.includes) : `<ul class="chk">${shuffle(svc.includes, seed).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`}
 <h2>Why ${esc(city.name)} ${audience} choose Perfect Services</h2><ul>
 <li><strong>Brazilian detail-first method.</strong> Every surface is hand-wiped, including the edges, corners and baseboards a rushed clean skips.</li>
 <li><strong>${city.isBase ? 'Based right here in Greer.' : `A local team ${city.distRound} miles away.`}</strong> ${city.isBase ? 'We are your neighbors, not a call center.' : `We drive to ${esc(city.name)} from Greer every week, roughly ${city.drive} minutes away.`}</li>

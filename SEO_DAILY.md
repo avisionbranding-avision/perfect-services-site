@@ -140,6 +140,29 @@ problem in an earlier layer blocks everything after it, so fix the earliest brok
 > Save every new principle you learned from an official Google page to `seo_conhecimento`, and today's results to
 > `seo_diario`.
 
+## Weekly: local competitor teardown (every Wednesday, or when asked)
+
+Adapted from every-app/seo-party-skills (reverse-engineer-seo, competitor-strategy), without paid data.
+1. In Chrome, open `https://www.google.com/search?q=house+cleaning+<city>+sc&hl=en&gl=us` for one core city per week
+   (rotate Greer, Greenville, Spartanburg, Simpsonville, Taylors, Mauldin). Check the location line shows that city.
+2. Record the map pack (name, rating, review count, years in business) and organic results (domain, type: competitor,
+   franchise, directory, Facebook group), and where Perfect Services appears.
+3. Open the top competitor pages: title, H1, H2 outline, word count, trust signals, booking flow.
+4. Apply at most one honest change per week from the gaps (no claims Bruno has not confirmed). Log it in `seo_diario`.
+
+Baseline (2026-12-03):
+- "house cleaning greenville sc": map pack Spotless Magic World 4.9 (211), Greenville House Cleaning 4.8 (133),
+  Castle Keepers 4.8 (338). Organic #1 greenvillehousecleaning.com ("House Cleaning Services in Greenville, SC";
+  bonded & insured, background checks, 24 h guarantee). Also on page 1: Facebook "All Things Greenville", MaidPro,
+  Yelp, Busy Beez, Molly Maid, Care.com, Nextdoor.
+- "house cleaning greer sc": map pack The Charmed Nest 4.9 (67), Greer Family Cleaning 5.0 (20), Elo's 4.9 (122).
+  Perfect Services not in the top 10. Also on page 1: Care.com, Molly Maid, Yelp, Facebook "Greer Residents", MaidPro.
+- Perfect Services: 14 Google reviews (5.0); not on Yelp, Nextdoor or Care.com.
+- Applied: title/H1 "House Cleaning Services in <City>, SC" on the 6 core house cleaning pages; "Locally owned in
+  Greer" and "We bring all supplies" in the hero; room-by-room checklist on core city-service pages.
+- Waiting on Bruno: confirm insured / bonded / background checks before mentioning them; reviews to 25+;
+  Yelp, Nextdoor, Care.com listings; Facebook page hours ("Always open" vs 9 AM to 6 PM on the site).
+
 ## Rules that never change
 
 - **Never mention price, dollar values or "exact price" in copy.** Only the free estimate and the free visit.
