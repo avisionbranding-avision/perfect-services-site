@@ -471,7 +471,7 @@ function buildCityService(city, svc) {
 <section class="lp"><div class="wrap cols"><div class="prose">
 <p>${esc(pick(svc.intro, seed))}</p>
 <p>${esc(localParagraph(city, svc, seed >> 3))}</p>
-<p>Whether you search for ${esc(kw[1])}, ${esc(kw[2])} or ${esc(kw[3])} in ${esc(city.name)}, you get the same thing from Perfect Services: a written checklist, a local team and your cleaning plan after a free in-home estimate.</p>
+<p>${esc(svc.short)} in ${esc(city.name)} is done by Regiani and Tony, the Brazilian team behind Perfect Services, ${city.isBase ? 'based right here in Greer' : `based about ${city.drive} minutes away in Greer`}. Every visit follows a written checklist, and the free in-home estimate is where we plan it with you.</p>
 <p>${pairParagraph(city, svc, seed)}</p>
 <h2>What our ${esc(svc.short.toLowerCase())} in ${esc(city.name)} includes</h2><ul class="chk">${shuffle(svc.includes, seed).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
 <h2>Why ${esc(city.name)} ${audience} choose Perfect Services</h2><ul>
@@ -678,7 +678,7 @@ function patchExisting() {
   let index = fs.readFileSync(ipath, 'utf8');
   index = fixNav(index);
   index = index.replace(/<div class="svc-body"><h3>(.*?)<\/h3><p>(.*?)<\/p><a href="[^"]*">[^<]*<\/a><\/div>/g, (m, h, p) => (svcMap[h] ? `<div class="svc-body"><h3>${h}</h3><p>${p}</p><a href="${serviceUrl(serviceBySlug[svcMap[h]])}">See ${h.toLowerCase()} →</a></div>` : m));
-  index = index.replace(/<ul class="city-list">[\s\S]*?<\/ul>(\s*<a class="btn btn-blue" href="#estimate")/, `<ul class="city-list">${cities.slice(0, 12).map((c) => `<li><a href="${cityUrl(c)}" style="text-decoration:none">${esc(c.name)}<small>${c.isBase ? esc(c.zips.join(', ')) : `${c.distRound} mi · ${esc(c.st)}`}</small></a></li>`).join('')}<li><a href="/areas/" style="text-decoration:none;color:var(--blue)">${cities.length > 12 ? `+ ${cities.length - 12} more areas` : 'All areas we serve'}<small>See the full list</small></a></li></ul>$1`);
+  index = index.replace(/<ul class="city-list">[\s\S]*?<\/ul>(?:\s*<p class="core-links">[\s\S]*?<\/p>)?(\s*<a class="btn btn-blue" href="#estimate")/, `<ul class="city-list">${cities.slice(0, 12).map((c) => `<li><a href="${cityUrl(c)}" style="text-decoration:none">${esc(c.name)}<small>${c.isBase ? esc(c.zips.join(', ')) : `${c.distRound} mi · ${esc(c.st)}`}</small></a></li>`).join('')}<li><a href="/areas/" style="text-decoration:none;color:var(--blue)">${cities.length > 12 ? `+ ${cities.length - 12} more areas` : 'All areas we serve'}<small>See the full list</small></a></li></ul>\n      <p class="core-links" style="margin-top:18px">House cleaning near you: ${cities.filter(isCore).map((c) => `<a class="blue-link" href="${cityServiceUrl(c, services[0])}">house cleaning in ${esc(c.full)}</a>`).join(', ')}.</p>$1`);
   index = index.replace(/"areaServed":\[[\s\S]*?\],\n/, `"areaServed":${JSON.stringify(cities.map((c) => ({ '@type': 'City', name: c.full })))},\n`);
   // Link every directory profile the monitor has found (same business, same details everywhere)
   try {
