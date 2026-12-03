@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T00:33:19.805Z",
+ "generatedAt": "2026-12-03T10:03:15.400Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 747,
+  "urls": 749,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": 109,
   "fixedPagesTotal": 531,
-  "posts": 638,
+  "posts": 640,
   "legacyPosts": 10,
-  "queueRemaining": 370,
+  "queueRemaining": 368,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -38,7 +38,7 @@
    "miles": 4,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 6
+   "posts": 7
   },
   {
    "name": "Duncan",
@@ -128,7 +128,7 @@
    "miles": 11,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 6
+   "posts": 7
   },
   {
    "name": "Mauldin",
@@ -453,6 +453,22 @@
  ],
  "recentPosts": [
   {
+   "title": "Airbnb turnover cleaning checklist for Greenville hosts",
+   "slug": "airbnb-turnover-cleaning-checklist-for-greenville-hosts",
+   "url": "https://perfectservicespaintingcleaning.com/blog/airbnb-turnover-cleaning-checklist-for-greenville-hosts",
+   "city": "Greenville, SC",
+   "service": "Airbnb cleaning",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Apartment cleaning checklist for Taylors renters",
+   "slug": "apartment-cleaning-checklist-for-taylors-renters",
+   "url": "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-checklist-for-taylors-renters",
+   "city": "Taylors, SC",
+   "service": "Apartment cleaning",
+   "date": "2026-12-03"
+  },
+  {
    "title": "A guide to eco-friendly house cleaning in Fountain Inn",
    "slug": "a-guide-to-eco-friendly-house-cleaning-in-fountain-inn",
    "url": "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-fountain-inn",
@@ -754,22 +770,6 @@
    "url": "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-for-homes-near-i-85-in-greer",
    "city": "Greer, SC",
    "service": "Apartment cleaning",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Apartment cleaning in Greer ZIP 29651: a step-by-step prep plan",
-   "slug": "apartment-cleaning-in-greer-zip-29651",
-   "url": "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-in-greer-zip-29651",
-   "city": "Greer, SC",
-   "service": "Apartment cleaning",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Brazilian cleaning for homes near I-85 in Greer",
-   "slug": "brazilian-cleaning-for-homes-near-i-85-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/brazilian-cleaning-for-homes-near-i-85-in-greer",
-   "city": "Greer, SC",
-   "service": "Brazilian cleaning",
    "date": "2026-11-28"
   }
  ],
@@ -1273,6 +1273,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/airbnb-turnover-cleaning-checklist-for-greenville-hosts",
+  "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-checklist-for-taylors-renters",
   "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-fountain-inn",
   "https://perfectservicespaintingcleaning.com/blog/airbnb-turnover-cleaning-checklist-for-marietta-hosts",
   "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-checklist-for-landrum-renters",
@@ -1524,14 +1526,14 @@
  ],
  "nextTopics": [
   {
-   "title": "Apartment cleaning checklist for Taylors renters",
-   "city": "Taylors, SC",
+   "title": "Apartment cleaning checklist for Mauldin renters",
+   "city": "Mauldin, SC",
    "service": "Apartment & Condo Cleaning"
   },
   {
-   "title": "Airbnb turnover cleaning checklist for Greenville hosts",
-   "city": "Greenville, SC",
-   "service": "Airbnb & Vacation Rental Cleaning"
+   "title": "Deep cleaning vs. regular cleaning in Simpsonville: what is the difference?",
+   "city": "Simpsonville, SC",
+   "service": "Deep Cleaning"
   }
  ]
 }
