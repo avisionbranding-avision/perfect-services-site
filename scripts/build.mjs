@@ -453,7 +453,8 @@ function buildCityService(city, svc) {
   const faqs = [...intentFaqs.slice(0, 2), ...shuffle([...svc.faqs.map(([q, a]) => [fill(q, city), fill(a, city)]), ...cityFaqs(city, svc).slice(0, 3), ...intentFaqs.slice(2)], seed)];
   const rel = relatedPosts({ city, svc });
   const imgs = rotate(svc.images, seed, 4);
-  const h1 = pick([`${svc.name} in ${city.full}`, `${titleCase(svc.keywords[0])} in ${city.full}`, `${svc.name} for ${city.name} homes`], seed);
+  const coreHouse = isCore(city) && svc.slug === 'house-cleaning';
+  const h1 = coreHouse ? `House Cleaning Services in ${city.full}` : pick([`${svc.name} in ${city.full}`, `${titleCase(svc.keywords[0])} in ${city.full}`, `${svc.name} for ${city.name} homes`], seed);
   const audience = pick(['homeowners', 'families', 'clients', 'residents'], seed);
   const others = services.filter((s) => s.slug !== svc.slug);
   const titleKw = titleCase(svc.keywords[0]);
@@ -463,11 +464,11 @@ function buildCityService(city, svc) {
   const core = !site.coreCities || site.coreCities.includes(city.slug);
   write(`areas/${city.slug}/${svc.slug}/index.html`, layout({
     robots: core ? '' : 'noindex, follow',
-    title: `${titleKw} ${city.full} | ${pick(['Free In-Home Estimate', '5★ Google Reviews', 'Brazilian Detail, 5★'], seed)} | Perfect Services`,
+    title: coreHouse ? `House Cleaning Services in ${city.full} | Free Estimate, 5★` : `${titleKw} ${city.full} | ${pick(['Free In-Home Estimate', '5★ Google Reviews', 'Brazilian Detail, 5★'], seed)} | Perfect Services`,
     description: fitDescParts(`${svc.short} in ${city.full}, ${STARS}.`, PITCH[svc.slug], `Free in-home estimate: ${TEL}.`, `Free estimate, no commitment.`),
     canonical: cityServiceUrl(city, svc), image: imgs[0], current: 'areas',
     jsonld: [{ '@type': 'Service', name: `${svc.name} in ${city.full}`, serviceType: svc.name, description: svc.summary, provider: BUSINESS, areaServed: { '@type': 'City', name: city.full }, url: `${D}${cityServiceUrl(city, svc)}` }, crumbsLD(items), faqLD(faqs)],
-    body: `<section class="page-hero"><div class="wrap">${crumbs(items)}<span class="tag">${esc(svc.category)} · ${esc(city.name)}</span><h1>${esc(h1)}</h1><p class="sub">${esc(svc.summary)} Serving ${esc(city.name)} and ${esc(city.county)} from our base in Greer.</p><ul class="facts"><li>ZIP ${esc(city.zips.join(', '))}</li><li>${city.isBase ? 'Local Greer team' : `${city.distRound} mi from Greer`}</li><li>Free in-home estimate</li></ul><div class="hero-actions"><a class="btn btn-white" href="#book">Get my free estimate</a><a class="btn btn-ghost" href="tel:${site.phone.replace(/-/g, '')}">${PHONE_SVG} ${site.phoneDisplay}</a></div></div></section>
+    body: `<section class="page-hero"><div class="wrap">${crumbs(items)}<span class="tag">${esc(svc.category)} · ${esc(city.name)}</span><h1>${esc(h1)}</h1><p class="sub">${esc(svc.summary)} Serving ${esc(city.name)} and ${esc(city.county)} from our base in Greer.</p><ul class="facts"><li>ZIP ${esc(city.zips.join(', '))}</li><li>${city.isBase ? 'Local Greer team' : `${city.distRound} mi from Greer`}</li><li>Free in-home estimate</li>${isCore(city) ? '<li>Locally owned in Greer</li><li>We bring all supplies</li>' : ''}</ul><div class="hero-actions"><a class="btn btn-white" href="#book">Get my free estimate</a><a class="btn btn-ghost" href="tel:${site.phone.replace(/-/g, '')}">${PHONE_SVG} ${site.phoneDisplay}</a></div></div></section>
 <section class="lp"><div class="wrap cols"><div class="prose">
 <p>${esc(pick(svc.intro, seed))}</p>
 <p>${esc(localParagraph(city, svc, seed >> 3))}</p>
