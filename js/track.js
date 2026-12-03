@@ -18,7 +18,8 @@
     for (var k in extra) p[k] = extra[k];
     window.dataLayer = window.dataLayer || [];
     // Direct GA4 tag (old pages): gtag() exists. Otherwise GTM reads the dataLayer push.
-    if (typeof window.gtag === 'function' && !window.google_tag_manager) window.gtag('event', name, p);
+    // Direct GA4 tag (G-1WQD85MDY5, no Tag Manager container since 2026-12-02): send through gtag().
+    if (typeof window.gtag === 'function') window.gtag('event', name, p);
     else { p.event = name; window.dataLayer.push(p); }
   }
   document.addEventListener('click', function (e) {
