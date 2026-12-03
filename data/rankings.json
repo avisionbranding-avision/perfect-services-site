@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T12:55:00Z",
+ "updatedAt": "2026-12-03T15:45:00Z",
  "method": "Busca na web (aproximada, não é o Google oficial)",
  "cities": {
   "greer-sc": {
@@ -326,19 +326,19 @@
   "wellford-sc": {
    "city": "Wellford, SC",
    "query": "house cleaning Wellford SC",
-   "checkedAt": "2026-12-02T18:45:00Z",
+   "checkedAt": "2026-12-03T15:45:00Z",
    "ourPosition": null,
    "ourUrl": null,
    "top": [
     {
      "pos": 1,
      "domain": "angi.com",
-     "title": "Angi: house cleaning Wellford, SC"
+     "title": "Angi: house cleaning Wellford"
     },
     {
      "pos": 2,
      "domain": "care.com",
-     "title": "Care.com: house cleaning Wellford"
+     "title": "Care.com: house cleaning Wellford, SC"
     },
     {
      "pos": 3,
@@ -358,7 +358,7 @@
     {
      "pos": 6,
      "domain": "homeadvisor.com",
-     "title": "HomeAdvisor: range hood clean Wellford"
+     "title": "HomeAdvisor: Range Hood Clean Wellford"
     },
     {
      "pos": 7,
@@ -368,22 +368,21 @@
     {
      "pos": 8,
      "domain": "homeadvisor.com",
-     "title": "HomeAdvisor: one-time cleaning Wellford"
-    }
-   ],
-   "competitors": [
-    {
-     "pos": 5,
-     "domain": "homeadvisor.com",
-     "name": "Upstate SK Cleaning Service (4,4 com 95 avaliações no HomeAdvisor)"
+     "title": "HomeAdvisor: Cleaning one time service Wellford"
     },
     {
-     "pos": 5,
+     "pos": 9,
      "domain": "homeadvisor.com",
-     "name": "Top Notch Cleaning Solutions (5,0 com 27 avaliações)"
+     "title": "HomeAdvisor: Cleaning Maid Services Wellford"
+    },
+    {
+     "pos": 10,
+     "domain": "homeguide.com",
+     "title": "HomeGuide: Susvea's Naked Cleaning"
     }
    ],
-   "tip": "Concorrentes locais aparecem com nota e número de avaliações nos diretórios; mostrar a nota do Google e um bloco de FAQ com preços na página de Wellford.",
+   "competitors": [],
+   "tip": "Só diretórios no topo (Angi, Care.com, HomeAdvisor, HomeGuide). Mostrar nota do Google, preço inicial e FAQ na página de Wellford e citar Spartanburg e Duncan como vizinhas.",
    "error": null
   },
   "startex-sc": {
@@ -742,7 +741,7 @@
   "mauldin-sc": {
    "city": "Mauldin, SC",
    "query": "house cleaning Mauldin SC",
-   "checkedAt": "2026-12-02T18:45:00Z",
+   "checkedAt": "2026-12-03T15:45:00Z",
    "ourPosition": null,
    "ourUrl": null,
    "top": [
@@ -754,17 +753,17 @@
     {
      "pos": 2,
      "domain": "homeadvisor.com",
-     "title": "HomeAdvisor: one-time cleaning Mauldin"
+     "title": "HomeAdvisor: Cleaning one time service Mauldin"
     },
     {
      "pos": 3,
-     "domain": "angi.com",
-     "title": "Angi: house cleaning Mauldin"
+     "domain": "match.angi.com",
+     "title": "Angi: Compare Quotes from House Cleaning Services"
     },
     {
      "pos": 4,
      "domain": "thumbtack.com",
-     "title": "Thumbtack: house cleaning Mauldin"
+     "title": "Thumbtack: 13 house cleaners in Mauldin"
     },
     {
      "pos": 5,
@@ -778,34 +777,33 @@
     },
     {
      "pos": 7,
+     "domain": "homeadvisor.com",
+     "title": "HomeAdvisor: house cleaning Mauldin"
+    },
+    {
+     "pos": 8,
+     "domain": "care.com",
+     "title": "Care.com: housekeeping Mauldin p2"
+    },
+    {
+     "pos": 9,
      "domain": "bbb.org",
      "title": "BBB: cleaning services Mauldin"
     },
     {
-     "pos": 8,
-     "domain": "homeadvisor.com",
-     "title": "HomeAdvisor: house cleaning Mauldin"
+     "pos": 10,
+     "domain": "care.com",
+     "title": "Care.com: housekeepers Mauldin"
     }
    ],
-   "competitors": [
-    {
-     "pos": 8,
-     "domain": "homeadvisor.com",
-     "name": "SC Professional Cleaning (4,8 com 45 avaliações no HomeAdvisor)"
-    },
-    {
-     "pos": 7,
-     "domain": "bbb.org",
-     "name": "Trusted Professional Cleaners LLC (BBB A+)"
-    }
-   ],
-   "tip": "Thumbtack, Angi e HomeAdvisor dominam o topo com avaliações; completar nosso perfil nesses diretórios e destacar na página de Mauldin avaliações e selos de confiança.",
+   "competitors": [],
+   "tip": "Só diretórios (Care.com, HomeAdvisor, Angi, Thumbtack, BBB). Destacar na página de Mauldin avaliações do Google, preço inicial e orçamento grátis, que os diretórios mostram só por profissional.",
    "error": null
   },
   "travelers-rest-sc": {
    "city": "Travelers Rest, SC",
    "query": "house cleaning Travelers Rest SC",
-   "checkedAt": "2026-12-02T18:45:00Z",
+   "checkedAt": "2026-12-03T15:45:00Z",
    "ourPosition": null,
    "ourUrl": null,
    "top": [
@@ -817,58 +815,57 @@
     {
      "pos": 2,
      "domain": "bbb.org",
-     "title": "BBB: house cleaning Travelers Rest"
+     "title": "BBB: House Cleaning Travelers Rest"
     },
     {
      "pos": 3,
      "domain": "care.com",
-     "title": "Care.com: housekeeping Travelers Rest"
+     "title": "Care.com: housekeeping Travelers Rest p2"
     },
     {
      "pos": 4,
      "domain": "care.com",
-     "title": "Care.com: housekeeping page 2"
+     "title": "Care.com: housekeeping Travelers Rest"
     },
     {
      "pos": 5,
      "domain": "care.com",
-     "title": "Care.com: cleaning lady page 2"
+     "title": "Care.com: cleaning lady Travelers Rest p2"
     },
     {
      "pos": 6,
      "domain": "bbb.org",
-     "title": "BBB: cleaning services Travelers Rest"
+     "title": "BBB: Cleaning Services Travelers Rest"
     },
     {
      "pos": 7,
      "domain": "care.com",
-     "title": "Care.com: cleaning lady page 3"
+     "title": "Care.com: cleaning lady Travelers Rest p3"
     },
     {
      "pos": 8,
      "domain": "homeadvisor.com",
-     "title": "HomeAdvisor: range hood clean"
-    }
-   ],
-   "competitors": [
-    {
-     "pos": 13,
-     "domain": "care.com",
-     "name": "Patty's Housekeeping"
+     "title": "HomeAdvisor: Range Hood Clean Travelers Rest"
     },
     {
-     "pos": 18,
+     "pos": 9,
      "domain": "care.com",
-     "name": "Cantrell Painting and Cleaning Services, LLC"
+     "title": "Care.com: housekeepers Travelers Rest"
+    },
+    {
+     "pos": 10,
+     "domain": "angi.com",
+     "title": "Angi: cleaning Travelers Rest"
     }
    ],
-   "tip": "Pouca concorrência com site próprio: o topo é Care.com e BBB. Oportunidade de ranquear com uma página de Travelers Rest com serviços, preço inicial e perguntas frequentes.",
+   "competitors": [],
+   "tip": "Só diretórios no topo (Care.com, BBB, Angi, HomeAdvisor). Reforçar a página de Travelers Rest com preço inicial, avaliações e menção a Greenville e Greer.",
    "error": null
   },
   "campobello-sc": {
    "city": "Campobello, SC",
    "query": "house cleaning Campobello SC",
-   "checkedAt": "2026-12-02T18:45:00Z",
+   "checkedAt": "2026-12-03T15:45:00Z",
    "ourPosition": null,
    "ourUrl": null,
    "top": [
@@ -885,7 +882,7 @@
     {
      "pos": 3,
      "domain": "homeadvisor.com",
-     "title": "HomeAdvisor: one-time cleaning Campobello"
+     "title": "HomeAdvisor: Cleaning one time service Campobello"
     },
     {
      "pos": 4,
@@ -905,55 +902,54 @@
     {
      "pos": 7,
      "domain": "homeadvisor.com",
-     "title": "HomeAdvisor: house cleaning Campobello"
+     "title": "HomeAdvisor: House Cleaning Campobello"
     },
     {
      "pos": 8,
      "domain": "care.com",
      "title": "Care.com: housekeepers Campobello"
-    }
-   ],
-   "competitors": [
-    {
-     "pos": 11,
-     "domain": "thumbtack.com",
-     "name": "Jackie Cleaning Service"
     },
     {
-     "pos": 3,
-     "domain": "homeadvisor.com",
-     "name": "Palmetto Cleaning Pro (5,0 com 4 avaliações)"
+     "pos": 9,
+     "domain": "angi.com",
+     "title": "Angi: cleaning Campobello"
+    },
+    {
+     "pos": 10,
+     "domain": "thumbtack.com",
+     "title": "Thumbtack: Jackie cleaning service"
     }
    ],
-   "tip": "Só diretórios e autônomos no topo; reforçar na página de Campobello a proximidade com Greer, o orçamento grátis e avaliações reais.",
+   "competitors": [],
+   "tip": "Só diretórios no topo (Care.com, Angi, HomeAdvisor, Thumbtack). Mostrar preço inicial, FAQ e a distância curta até Greer na página de Campobello.",
    "error": null
   },
   "moore-sc": {
    "city": "Moore, SC",
    "query": "house cleaning Moore SC",
-   "checkedAt": "2026-12-02T18:45:00Z",
+   "checkedAt": "2026-12-03T15:45:00Z",
    "ourPosition": null,
    "ourUrl": null,
    "top": [
     {
      "pos": 1,
      "domain": "angi.com",
-     "title": "Angi: house cleaning Moore, SC"
+     "title": "Angi: house cleaning Moore"
     },
     {
      "pos": 2,
      "domain": "care.com",
-     "title": "Care.com: house cleaning Moore"
+     "title": "Care.com: house cleaning Moore, SC"
     },
     {
      "pos": 3,
-     "domain": "angi.com",
-     "title": "Angi: house cleaning quotes Moore"
+     "domain": "match.angi.com",
+     "title": "Angi: Compare Quotes from House Cleaning Services"
     },
     {
      "pos": 4,
-     "domain": "angi.com",
-     "title": "Angi: maid service Moore"
+     "domain": "match.angi.com",
+     "title": "Angi: Compare Quotes Maid Service Moore"
     },
     {
      "pos": 5,
@@ -973,17 +969,21 @@
     {
      "pos": 8,
      "domain": "care.com",
-     "title": "Care.com: housekeeping Moore page 3"
-    }
-   ],
-   "competitors": [
+     "title": "Care.com: housekeeping Moore p3"
+    },
     {
-     "pos": 5,
+     "pos": 9,
      "domain": "homeadvisor.com",
-     "name": "Palmetto Cleaning Pro"
+     "title": "HomeAdvisor: Range Hood Clean Moore"
+    },
+    {
+     "pos": 10,
+     "domain": "care.com",
+     "title": "Care.com: housekeepers Moore"
     }
    ],
-   "tip": "Resultados dominados por diretórios, sem empresa local forte; uma página de Moore com serviços, preço inicial e link para pedir orçamento pode competir.",
+   "competitors": [],
+   "tip": "Só diretórios no topo (Angi, Care.com, HomeAdvisor, BBB). Reforçar a página de Moore com preço inicial, nota do Google e FAQ.",
    "error": null
   },
   "simpsonville-sc": {
@@ -1713,7 +1713,7 @@
   "woodruff-sc": {
    "city": "Woodruff, SC",
    "query": "house cleaning Woodruff SC",
-   "checkedAt": "2026-12-02T15:45:00Z",
+   "checkedAt": "2026-12-03T15:45:00Z",
    "ourPosition": null,
    "ourUrl": null,
    "top": [
@@ -1750,26 +1750,26 @@
     {
      "pos": 7,
      "domain": "care.com",
-     "title": "Care.com: housekeeping Woodruff"
-    },
-    {
-     "pos": 8,
-     "domain": "care.com",
      "title": "Care.com: housekeeping Woodruff p3"
     },
     {
-     "pos": 9,
+     "pos": 8,
      "domain": "angi.com",
      "title": "Angi: cleaning Woodruff"
     },
     {
-     "pos": 10,
+     "pos": 9,
      "domain": "homeadvisor.com",
      "title": "HomeAdvisor: Maid Service Woodruff"
+    },
+    {
+     "pos": 10,
+     "domain": "bbb.org",
+     "title": "BBB: Post Construction Cleaning Woodruff"
     }
    ],
    "competitors": [],
-   "tip": "Só diretórios no topo (Care.com, Angi, HomeAdvisor), sem empresa local própria. Reforçar a página de Woodruff com preço inicial, avaliações e FAQ para entrar acima dos diretórios.",
+   "tip": "Só diretórios no topo (Care.com, Angi, HomeAdvisor, BBB); nenhuma empresa local própria. Reforçar a página de Woodruff com preço inicial, avaliações e FAQ para entrar acima dos diretórios.",
    "error": null
   },
   "powdersville-sc": {
