@@ -100,10 +100,13 @@ const PHONE_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 // Google Analytics 4 + lead tracking (calls, texts, estimate form). Marker comment keeps patching idempotent.
 // Google Tag Manager (GTM) loads GA4 and the lead events; js/track.js pushes them to the dataLayer.
 // Without site.gtm it falls back to the direct GA4 tag.
-const ANALYTICS = site.gtm ? `<!--ps-ga4--><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${site.gtm}');</script>
-<script src="/js/track.js?v=20261202" defer></script><!--/ps-ga4-->` : site.ga4 ? `<!--ps-ga4--><script async src="https://www.googletagmanager.com/gtag/js?id=${site.ga4}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${site.ga4}');</script>
-<script src="/js/track.js?v=20261202" defer></script><!--/ps-ga4-->` : '';const withAnalytics = (html) => {
+// Analytics: Google Tag Manager (agency container, loads the agency GA4) and, in parallel, the Perfect Services GA4
+// property loaded directly with gtag. js/track.js sends every lead event to both.
+const GTAG = site.ga4 ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${site.ga4}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${site.ga4}');</script>` : '';
+const GTM = site.gtm ? `<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${site.gtm}');</script>` : '';
+const ANALYTICS = (GTAG || GTM) ? `<!--ps-ga4-->${GTAG}${GTM}
+<script src="/js/track.js?v=20261202b" defer></script><!--/ps-ga4-->` : '';const withAnalytics = (html) => {
   const clean = html.replace(/<!--ps-ga4-->[\s\S]*?<!--\/ps-ga4-->\s*/, '');
   return ANALYTICS ? clean.replace('</head>', `${ANALYTICS}\n</head>`) : clean;
 };

@@ -17,10 +17,9 @@
     p.link_location = 'none'; p.form_name = 'none'; p.requested_service = 'none';
     for (var k in extra) p[k] = extra[k];
     window.dataLayer = window.dataLayer || [];
-    // Direct GA4 tag (old pages): gtag() exists. Otherwise GTM reads the dataLayer push.
-    // Direct GA4 tag (G-1WQD85MDY5, no Tag Manager container since 2026-12-02): send through gtag().
-    if (typeof window.gtag === 'function') window.gtag('event', name, p);
-    else { p.event = name; window.dataLayer.push(p); }
+    // Dual measurement since 2026-12-02: gtag() for the Perfect Services GA4, dataLayer event for the agency Tag Manager.
+    if (typeof window.gtag === 'function') window.gtag('event', name, p); // Perfect Services GA4 (G-1WQD85MDY5)
+    var q = {}; for (var k2 in p) q[k2] = p[k2]; q.event = name; window.dataLayer.push(q); // agency Tag Manager
   }
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
