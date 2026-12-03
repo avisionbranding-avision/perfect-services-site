@@ -11,8 +11,8 @@
   "baseState": "SC",
   "baseZip": "29651",
   "instagram": "https://www.instagram.com/perfectservices/",
-  "ga4": "G-NBGQ3ZCS3N",
-  "gtm": "GTM-WTM3FM9G",
+  "ga4": "G-1WQD85MDY5",
+  "gtm": "",
   "googleBusinessProfile": "https://share.google/we1NiMp6n1ipAOppy",
   "includeNorthCarolina": true,
   "dailyPosts": 2,
@@ -31,5 +31,8 @@
     "simpsonville-sc",
     "taylors-sc",
     "mauldin-sc"
-  ]
+  ],
+  "ga4_old": "G-NBGQ3ZCS3N",
+  "gtm_old": "GTM-WTM3FM9G",
+  "ga4_note": "GA4 G-1WQD85MDY5 = conta Perfect Services (gf115958@gmail.com, admin). GTM e G-NBGQ3ZCS3N antigos sem acesso; desativados em 2026-12-02."
 }
