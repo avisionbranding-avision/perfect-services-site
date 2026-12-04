@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T09:50:00Z",
-  "now": "Revisei artigos com poucos links internos e as dicas de 6 cidades (Chesnee, Wade Hampton, Startex, Inman, Greenville, Pelzer); 3 melhorias aplicadas.",
+  "updatedAt": "2026-12-04T12:55:00Z",
+  "now": "Revisei os artigos de dezembro e as dicas de 6 cidades (Hendersonville, Wellford, Mauldin, Travelers Rest, Campobello, Moore); 1 título encurtado em artigo de Simpsonville.",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -1303,6 +1303,20 @@
       "foundAt": "2026-12-02",
       "doneAt": "2026-12-02",
       "result": "Título agora com 55 caracteres (entra no ar às 7h)."
+    },
+    {
+      "id": "seo-titulo-simpsonville-2026-12-04",
+      "title": "Encurtar o título do artigo de limpeza profunda vs. regular em Simpsonville",
+      "area": "conteudo",
+      "owner": "auto",
+      "status": "feita",
+      "priority": 4,
+      "page": "https://perfectservicespaintingcleaning.com/blog/deep-cleaning-vs-regular-cleaning-in-simpsonville-what-is-the-difference.html",
+      "why": "O título tinha 75 caracteres e seria cortado no Google.",
+      "action": "Reduzir o título para menos de 65 caracteres.",
+      "foundAt": "2026-12-04",
+      "doneAt": "2026-12-04",
+      "result": "Título agora com 57 caracteres."
     }
   ]
 }

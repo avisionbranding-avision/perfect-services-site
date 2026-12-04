@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-04T09:50:00Z",
+  "checkedAt": "2026-12-04T12:55:00Z",
   "overall": "ok",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "749 URLs geradas"
+      "detail": "751 URLs geradas"
     },
     {
       "id": "links",
@@ -24,19 +24,19 @@
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Rotina diária de ontem rodou às 10:03 UTC (2 artigos)"
+      "detail": "Rotina diária de hoje rodou às 10:02 UTC (2 artigos)"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "2 artigos de ontem publicados; a rotina de hoje roda às 10:00 UTC"
+      "detail": "2 artigos de hoje publicados"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "ok",
-      "detail": "Posts do Google Meu Negócio de ontem existem (03/12)"
+      "detail": "Posts do Google Meu Negócio de hoje existem (04/12)"
     },
     {
       "id": "greer_queue",
@@ -60,7 +60,7 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "Sitemap com 749 URLs (igual ao esperado)"
+      "detail": "Sitemap com 751 URLs (igual ao esperado)"
     },
     {
       "id": "gtm",
@@ -76,9 +76,14 @@
     }
   ],
   "fixes": [
-    "Adicionado segundo link interno (para a página de Greer) em 3 artigos de Greer ZIP 29650"
+    "Título de artigo de Simpsonville encurtado para menos de 65 caracteres (vai ao ar no próximo deploy das 7h)"
   ],
   "history": [
+    {
+      "at": "2026-12-04T12:55:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo; 1 título ajustado"
+    },
     {
       "at": "2026-12-04T09:50:00Z",
       "overall": "ok",
@@ -373,11 +378,6 @@
       "at": "2026-11-24T12:50:00Z",
       "overall": "ok",
       "summary": "Tudo certo; 3 títulos encurtados, 6 cidades e 3 diretórios verificados"
-    },
-    {
-      "at": "2026-11-24T09:45:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo; 3 títulos encurtados"
     }
   ]
 }
