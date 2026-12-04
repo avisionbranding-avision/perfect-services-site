@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:45:00Z",
+  "updatedAt": "2026-12-04T18:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -1249,261 +1249,192 @@
     "roebuck-sc": {
       "city": "Roebuck, SC",
       "query": "house cleaning Roebuck SC",
-      "checkedAt": "2026-12-03T21:45:00Z",
+      "checkedAt": "2026-12-04T18:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Roebuck"
+          "title": "Care.com house cleaning Roebuck"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi – Roebuck house cleaning"
+          "title": "Compare Quotes House Cleaning Services (Angi)"
         },
         {
           "pos": 3,
-          "domain": "match.angi.com",
-          "title": "Angi – compare quotes Roebuck"
+          "domain": "angi.com",
+          "title": "Angi house cleaning Roebuck"
         },
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – house cleaning Roebuck"
+          "title": "HomeAdvisor house cleaning Roebuck"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi – Roebuck cleaning"
+          "title": "Angi cleaning Roebuck"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com – cleaning lady Roebuck"
-        },
-        {
-          "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com – cleaning lady Roebuck page 2"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com – move-out cleaning Roebuck"
-        },
-        {
-          "pos": 9,
-          "domain": "bbb.org",
-          "title": "BBB – Roebuck janitor"
-        },
-        {
-          "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – window cleaning Roebuck"
+          "title": "Care.com cleaning lady Roebuck"
         }
       ],
       "competitors": [
         {
-          "pos": 4,
+          "pos": 3,
           "domain": "angi.com",
-          "name": "First Class Cleaners LLC"
+          "name": "First Class Cleaners LLC (perfil no Angi)"
         }
       ],
-      "tip": "O topo é de diretórios e o Angi mostra empresa local com nota 4,7; destacar na página de Roebuck avaliações e o orçamento grátis.",
+      "tip": "Topo dominado por Angi, Care.com e HomeAdvisor; a única empresa local vista foi First Class Cleaners no Angi. Mostrar nota, preço inicial e orçamento grátis na página de Roebuck.",
       "error": null
     },
     "boiling-springs-sc": {
       "city": "Boiling Springs, SC",
       "query": "house cleaning Boiling Springs SC",
-      "checkedAt": "2026-12-03T21:45:00Z",
+      "checkedAt": "2026-12-04T18:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Boiling Springs"
+          "title": "Care.com house cleaning Boiling Springs"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Boiling Springs p2"
+          "title": "Care.com housekeeping Boiling Springs"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Boiling Springs"
+          "title": "Care.com housekeeping Boiling Springs"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com – cleaning lady Boiling Springs"
+          "title": "Care.com cleaning lady Boiling Springs"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Boiling Springs p3"
+          "title": "Care.com housekeepers Boiling Springs"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com – housekeepers Boiling Springs"
-        },
-        {
-          "pos": 7,
           "domain": "thumbtack.com",
-          "title": "Thumbtack – Carolina Cleaning & Staging Service"
-        },
-        {
-          "pos": 8,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – range hood clean Boiling Springs"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com – cost of house cleaning Boiling Springs"
-        },
-        {
-          "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – one-time cleaning Boiling Springs"
+          "title": "Carolina Cleaning & Staging Service (Thumbtack)"
         }
       ],
       "competitors": [
         {
-          "pos": 7,
+          "pos": 6,
           "domain": "thumbtack.com",
           "name": "Carolina Cleaning & Staging Service"
+        },
+        {
+          "pos": 14,
+          "domain": "homeadvisor.com",
+          "name": "S&D Cleaning / Upstate SK Cleaning Service"
         }
       ],
-      "tip": "Care.com domina e mostra preço médio por hora; mostrar na página de Boiling Springs a faixa de preço por tipo de limpeza e o selo de equipe verificada.",
+      "tip": "Care.com ocupa as primeiras posições; empresas locais só aparecem em Thumbtack/HomeAdvisor. Colocar preço inicial, nota e FAQ na página de Boiling Springs para competir.",
       "error": null
     },
     "marietta-sc": {
       "city": "Marietta, SC",
       "query": "house cleaning Marietta SC",
-      "checkedAt": "2026-12-03T21:45:00Z",
+      "checkedAt": "2026-12-04T18:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi – Marietta house cleaning"
+          "title": "Angi house cleaning Marietta"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Marietta"
+          "title": "Care.com house cleaning Marietta"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – house cleaning Marietta"
+          "title": "HomeAdvisor house cleaning Marietta"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Marietta p2"
+          "title": "Care.com housekeeping Marietta"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Marietta"
+          "title": "Care.com housekeeping Marietta"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com – cleaning lady Marietta"
-        },
-        {
-          "pos": 7,
-          "domain": "angi.com",
-          "title": "Angi – Marietta cleaning"
-        },
-        {
-          "pos": 8,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – range hood clean Marietta"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com – cleaning lady Marietta p2"
-        },
-        {
-          "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com – move-out cleaning Marietta"
+          "title": "Care.com cleaning lady Marietta"
         }
       ],
-      "competitors": [],
-      "tip": "Resultados misturam Marietta, GA e SC; deixar claro 'Marietta, SC (Greenville County)' no título e no texto da página.",
+      "competitors": [
+        {
+          "pos": 16,
+          "domain": "care.com",
+          "name": "FabFam Cleaners, LLC"
+        }
+      ],
+      "tip": "Resultados misturam Marietta, SC e Marietta, GA (Merry Maids, Cleaning Authority); deixar claro 'Marietta, South Carolina' e a distância de Greer na página.",
       "error": null
     },
     "landrum-sc": {
       "city": "Landrum, SC",
       "query": "house cleaning Landrum SC",
-      "checkedAt": "2026-12-03T21:45:00Z",
+      "checkedAt": "2026-12-04T18:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Landrum"
+          "title": "Care.com house cleaning Landrum"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi – Landrum house cleaning"
+          "title": "Angi house cleaning Landrum"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com – housekeepers Landrum"
+          "title": "Care.com housekeepers Landrum"
         },
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – house cleaning Landrum"
+          "title": "HomeAdvisor house cleaning Landrum"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – one-time cleaning Landrum"
+          "title": "HomeAdvisor cleaning one time Landrum"
         },
         {
           "pos": 6,
-          "domain": "match.angi.com",
-          "title": "Angi – compare quotes Landrum"
-        },
-        {
-          "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com – cleaning lady Landrum"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com – housekeepers Landrum p0"
-        },
-        {
-          "pos": 9,
           "domain": "angi.com",
-          "title": "Angi – Landrum cleaning"
-        },
-        {
-          "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – House Cleaning Landrum"
+          "title": "Compare Quotes House Cleaning (Angi)"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios no topo; página de Landrum deve mostrar serviços, preço inicial e orçamento grátis logo no início.",
+      "tip": "Só diretórios no topo, sem empresa local identificada; destacar na página de Landrum preço inicial, orçamento grátis e que atendemos a cidade a partir de Greer.",
       "error": null
     },
     "spartanburg-sc": {
@@ -1587,74 +1518,54 @@
     "fountain-inn-sc": {
       "city": "Fountain Inn, SC",
       "query": "house cleaning Fountain Inn SC",
-      "checkedAt": "2026-12-03T21:45:00Z",
+      "checkedAt": "2026-12-04T18:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Fountain Inn"
+          "title": "Care.com house cleaning Fountain Inn"
         },
         {
           "pos": 2,
           "domain": "bbb.org",
-          "title": "BBB – house cleaning Fountain Inn"
+          "title": "BBB house cleaning Fountain Inn"
         },
         {
           "pos": 3,
-          "domain": "match.angi.com",
-          "title": "Angi – compare quotes Fountain Inn"
+          "domain": "angi.com",
+          "title": "Compare Quotes House Cleaning (Angi)"
         },
         {
           "pos": 4,
-          "domain": "match.angi.com",
-          "title": "Angi – maid service Fountain Inn"
+          "domain": "angi.com",
+          "title": "Compare Quotes Cleaning Services (Angi)"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – range hood clean Fountain Inn"
+          "title": "HomeAdvisor range hood clean"
         },
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB – cleaning services Fountain Inn"
-        },
-        {
-          "pos": 7,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – house cleaning Fountain Inn"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com – housekeepers Fountain Inn"
-        },
-        {
-          "pos": 9,
-          "domain": "angi.com",
-          "title": "Angi – Fountain Inn cleaning"
-        },
-        {
-          "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – House Cleaning Fountain Inn"
+          "title": "BBB cleaning services Fountain Inn"
         }
       ],
       "competitors": [
         {
-          "pos": 99,
-          "domain": "care.com",
-          "name": "Maddie & Sly Cleaning Services"
+          "pos": 2,
+          "domain": "bbb.org",
+          "name": "Welcome Home Professional Cleaning, LLC"
         },
         {
-          "pos": 99,
-          "domain": "care.com",
-          "name": "The Dust Fairy LLC"
+          "pos": 2,
+          "domain": "bbb.org",
+          "name": "MaidPro Greenville (franquia)"
         }
       ],
-      "tip": "Diretórios e BBB no topo; um perfil no BBB ajudaria em Fountain Inn, e a página precisa de FAQ com preços e frequência.",
+      "tip": "Diretórios e BBB dominam; MaidPro Greenville e Welcome Home Professional Cleaning aparecem. Mostrar na página de Fountain Inn preço inicial, avaliações e diferenciais de empresa local.",
       "error": null
     },
     "woodruff-sc": {
@@ -2528,53 +2439,43 @@
     "pacolet-sc": {
       "city": "Pacolet, SC",
       "query": "house cleaning Pacolet SC",
-      "checkedAt": "2026-12-03T18:50:00Z",
+      "checkedAt": "2026-12-04T18:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning in Pacolet, SC"
+          "title": "Care.com house cleaning Pacolet"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: house cleaning in Pacolet, SC"
+          "title": "Angi house cleaning Pacolet"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com: housekeepers in Pacolet, SC"
+          "title": "Care.com housekeepers Pacolet"
         },
         {
           "pos": 4,
           "domain": "angi.com",
-          "title": "Angi: cleaning in Pacolet, SC"
+          "title": "Angi cleaning Pacolet"
         },
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "BBB: janitor in Pacolet, SC"
+          "title": "BBB janitor Pacolet"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com: housekeeping in Pacolet, SC"
-        },
-        {
-          "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com: cleaning ladies in Pacolet, SC"
-        },
-        {
-          "pos": 8,
-          "domain": "bbb.org",
-          "title": "BBB: maid service in Pacolet, SC"
+          "title": "Care.com housekeeping Pacolet"
         }
       ],
       "competitors": [],
-      "tip": "O topo é todo de diretórios (Care.com, Angi com nota 4,5 e 96 avaliações, BBB). Mostrar na página de Pacolet avaliações e uma faixa de preço para se diferenciar dos diretórios.",
+      "tip": "Só diretórios (Care.com, Angi, BBB) aparecem e nenhuma empresa local de limpeza foi vista; reforçar a página de Pacolet com preço inicial, área atendida (a partir de Greer) e FAQ local.",
       "error": null
     },
     "pickens-sc": {
