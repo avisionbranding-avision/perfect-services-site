@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T00:45:00Z",
+  "updatedAt": "2026-12-04T03:39:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
       "city": "Greer, SC",
       "query": "house cleaning Greer SC",
-      "checkedAt": "2026-12-03T06:50:00Z",
+      "checkedAt": "2026-12-04T03:39:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -51,13 +51,13 @@
         },
         {
           "pos": 9,
-          "domain": "match.angi.com",
-          "title": "Angi – maid service Greer"
+          "domain": "bbb.org",
+          "title": "BBB – maid service Greer"
         },
         {
           "pos": 10,
-          "domain": "bbb.org",
-          "title": "BBB – maid service Greer"
+          "domain": "match.angi.com",
+          "title": "Angi – cleaning services Greer"
         }
       ],
       "competitors": [
@@ -140,7 +140,7 @@
     "duncan-sc": {
       "city": "Duncan, SC",
       "query": "house cleaning Duncan SC",
-      "checkedAt": "2026-12-03T06:50:00Z",
+      "checkedAt": "2026-12-04T03:39:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -152,12 +152,12 @@
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi – house cleaning Duncan"
+          "title": "Angi – Duncan house cleaning"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – Duncan"
+          "title": "HomeAdvisor – Duncan house cleaning"
         },
         {
           "pos": 4,
@@ -177,7 +177,7 @@
         {
           "pos": 7,
           "domain": "angi.com",
-          "title": "Angi – cleaning Duncan"
+          "title": "Angi – Duncan cleaning"
         },
         {
           "pos": 8,
@@ -187,29 +187,29 @@
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com – housekeeping page 2"
+          "title": "Care.com – housekeeping Duncan page 2"
         },
         {
           "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com – housekeepers Duncan"
+          "domain": "match.angi.com",
+          "title": "Angi – maid service Duncan"
         }
       ],
       "competitors": [],
-      "tip": "Topo 100% diretórios, com preço por hora (Care.com cita cerca de US$ 23/h). Na página de Duncan, mostrar bloco de FAQ, faixa de atendimento (5 milhas de Greer) e nota do Google.",
+      "tip": "Só diretórios no topo; o HomeAdvisor mostra empresa com 4,9 e 105 avaliações. Na página de Duncan, destacar orçamento grátis, preço inicial e perguntas frequentes.",
       "error": null
     },
     "lyman-sc": {
       "city": "Lyman, SC",
       "query": "house cleaning Lyman SC",
-      "checkedAt": "2026-12-03T06:50:00Z",
+      "checkedAt": "2026-12-04T03:39:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi – house cleaning Lyman"
+          "title": "Angi – Lyman house cleaning"
         },
         {
           "pos": 2,
@@ -248,17 +248,17 @@
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com – housekeepers Lyman"
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor – house cleaning Lyman"
         },
         {
           "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – house cleaning Lyman"
+          "domain": "care.com",
+          "title": "Care.com – housekeepers Lyman"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios no topo (Angi, Care.com, BBB). Na página de Lyman, citar Lyman no título e na primeira frase, e mostrar avaliações e o telefone para competir com os perfis genéricos.",
+      "tip": "Nenhuma empresa local no topo, só diretórios. Aproveitar na página de Lyman: preço inicial, área atendida e perguntas frequentes.",
       "error": null
     },
     "wade-hampton-sc": {
@@ -1485,7 +1485,7 @@
     "spartanburg-sc": {
       "city": "Spartanburg, SC",
       "query": "house cleaning Spartanburg SC",
-      "checkedAt": "2026-12-03T06:50:00Z",
+      "checkedAt": "2026-12-04T03:39:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1517,17 +1517,17 @@
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com – housekeeping page 3"
+          "title": "Care.com – housekeeping Spartanburg page 3"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Spartanburg"
+          "title": "Care.com – housekeeping Spartanburg page 2"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com – housekeeping page 2"
+          "title": "Care.com – housekeeping Spartanburg"
         },
         {
           "pos": 9,
@@ -1542,12 +1542,22 @@
       ],
       "competitors": [
         {
+          "pos": 3,
+          "domain": "thumbtack.com",
+          "name": "Refreshly LLC"
+        },
+        {
           "pos": 4,
           "domain": "thecleaningauthority.com",
-          "name": "The Cleaning Authority (East Greenville)"
+          "name": "The Cleaning Authority"
+        },
+        {
+          "pos": 9,
+          "domain": "thumbtack.com",
+          "name": "A MoM's Touch Cleaning Service"
         }
       ],
-      "tip": "A Cleaning Authority aparece duas vezes com agenda recorrente. Na página de Spartanburg, destacar limpeza recorrente, nota do Google e a proximidade de Greer.",
+      "tip": "A Cleaning Authority tem página própria com agenda recorrente e telefone. Na página de Spartanburg, mostrar limpeza recorrente, orçamento grátis e a distância a partir de Greer.",
       "error": null
     },
     "fountain-inn-sc": {
@@ -2088,7 +2098,7 @@
     "easley-sc": {
       "city": "Easley, SC",
       "query": "house cleaning Easley SC",
-      "checkedAt": "2026-12-03T06:50:00Z",
+      "checkedAt": "2026-12-04T03:39:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2105,12 +2115,12 @@
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi – house cleaning Easley"
+          "title": "Angi – Easley house cleaning"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com – page 2"
+          "title": "Care.com – house cleaning Easley page 2"
         },
         {
           "pos": 5,
@@ -2125,17 +2135,17 @@
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com – housekeepers page 3"
+          "title": "Care.com – housekeeping Easley page 2"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com – housekeeping page 2"
+          "title": "Care.com – housekeepers Easley"
         },
         {
           "pos": 9,
           "domain": "thumbtack.com",
-          "title": "Thumbtack – house cleaners Easley"
+          "title": "Thumbtack – 10 house cleaners Easley"
         },
         {
           "pos": 10,
@@ -2144,7 +2154,7 @@
         }
       ],
       "competitors": [],
-      "tip": "Topo só de diretórios (Care.com, BBB, Angi, Thumbtack, HomeAdvisor) com preço por hora e notas. Na página de Easley, destacar nota do Google, preço inicial e FAQ para se diferenciar dos perfis genéricos.",
+      "tip": "O Thumbtack destaca 52 profissionais 5 estrelas. Na página de Easley, mostrar a nota do Google, o preço inicial e o orçamento grátis.",
       "error": null
     },
     "gray-court-sc": {
@@ -2644,74 +2654,69 @@
     "liberty-sc": {
       "city": "Liberty, SC",
       "query": "house cleaning Liberty SC",
-      "checkedAt": "2026-12-03T03:55:00Z",
+      "checkedAt": "2026-12-04T03:39:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com — housekeeping Liberty SC"
+          "title": "Care.com – housekeeping Liberty"
         },
         {
           "pos": 2,
           "domain": "thumbtack.com",
-          "title": "Thumbtack — CrystalClear Cleaning Co"
+          "title": "Thumbtack – CrystalClear Cleaning Co."
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "BBB — maid service Liberty SC"
+          "title": "BBB – maid service Liberty"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com — cleaning lady Liberty SC"
+          "title": "Care.com – housekeeping Liberty page 3"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com — housekeepers Liberty SC"
+          "title": "Care.com – cleaning lady Liberty"
         },
         {
           "pos": 6,
-          "domain": "angi.com",
-          "title": "Angi — cleaning Liberty SC"
+          "domain": "care.com",
+          "title": "Care.com – housekeepers Liberty"
         },
         {
           "pos": 7,
-          "domain": "bbb.org",
-          "title": "BBB — cleaning services"
+          "domain": "angi.com",
+          "title": "Angi – Liberty cleaning"
         },
         {
           "pos": 8,
           "domain": "bbb.org",
-          "title": "BBB — commercial cleaning services"
+          "title": "BBB – cleaning services Liberty"
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com — laundry services"
+          "domain": "bbb.org",
+          "title": "BBB – commercial cleaning Liberty"
         },
         {
           "pos": 10,
-          "domain": "servpro.com",
-          "title": "SERVPRO of Liberty"
+          "domain": "care.com",
+          "title": "Care.com – housekeepers Liberty page 2"
         }
       ],
       "competitors": [
         {
           "pos": 2,
           "domain": "thumbtack.com",
-          "name": "CrystalClear Cleaning Co"
-        },
-        {
-          "pos": 10,
-          "domain": "servpro.com",
-          "name": "SERVPRO (restauração)"
+          "name": "CrystalClear Cleaning Co."
         }
       ],
-      "tip": "Os resultados são só diretórios (Care.com, Angi, BBB) e nenhuma empresa local forte; reforçar a página de Liberty com serviços, FAQ e cadastro em Care.com/Thumbtack/BBB.",
+      "tip": "Só diretórios e um perfil no Thumbtack aparecem. Na página de Liberty, mostrar o preço inicial, o seguro e o orçamento grátis para ocupar o espaço que os diretórios deixam.",
       "error": null
     },
     "hendersonville-nc": {
