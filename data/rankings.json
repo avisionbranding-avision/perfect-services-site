@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:45:00Z",
+  "updatedAt": "2026-12-04T00:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -1688,7 +1688,7 @@
     "powdersville-sc": {
       "city": "Powdersville, SC",
       "query": "house cleaning Powdersville SC",
-      "checkedAt": "2026-12-03T03:55:00Z",
+      "checkedAt": "2026-12-04T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1710,12 +1710,12 @@
         {
           "pos": 4,
           "domain": "bbb.org",
-          "title": "BBB — house cleaning Easley"
+          "title": "house cleaning"
         },
         {
           "pos": 5,
           "domain": "maids.com",
-          "title": "Maids.com — South Carolina"
+          "title": "House Cleaning Services in South Carolina"
         },
         {
           "pos": 6,
@@ -1725,29 +1725,29 @@
         {
           "pos": 7,
           "domain": "bbb.org",
-          "title": "BBB — house cleaning Pelzer"
+          "title": "House Cleaning (Pelzer)"
         },
         {
           "pos": 8,
           "domain": "maids.com",
-          "title": "Maids.com — SC cleaning"
+          "title": "House Cleaning Services in South Carolina"
         },
         {
           "pos": 9,
           "domain": "bbb.org",
-          "title": "BBB — house cleaning Clemson"
+          "title": "House Cleaning (Clemson)"
         },
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "BBB — house cleaning Pickens"
+          "title": "House Cleaning (Pickens)"
         }
       ],
       "competitors": [
         {
           "pos": 1,
           "domain": "homeguide.com",
-          "name": "JL's Cleaning Service (HomeGuide)"
+          "name": "JL's Cleaning Service"
         },
         {
           "pos": 2,
@@ -1760,153 +1760,137 @@
           "name": "SNP 365 Cleaners"
         }
       ],
-      "tip": "Quem aparece são pequenas empresas em diretórios, sem reviews; um perfil no HomeGuide e a página de Powdersville com 'atendemos Powdersville' e FAQ podem competir.",
+      "tip": "Só diretórios e autônomos citam Powdersville. Destacar Powdersville no título e no primeiro parágrafo da página, com preço inicial e atendimento a 30 minutos de Greer, para competir com esses perfis.",
       "error": null
     },
     "tryon-nc": {
       "city": "Tryon, NC",
       "query": "house cleaning Tryon NC",
-      "checkedAt": "2026-12-03T03:55:00Z",
+      "checkedAt": "2026-12-04T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi — house cleaning Tryon NC"
+          "title": "house cleaning"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com — housekeepers Tryon"
+          "title": "Housekeepers Tryon NC"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi — cleaning Tryon"
+          "title": "cleaning"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com — housekeepers p2"
+          "title": "Housekeepers Tryon NC page 2"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com — cleaning lady Tryon"
+          "title": "Cleaning lady Tryon NC"
         },
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB — maid service Tryon"
+          "title": "maid service"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com — housekeepers p3"
+          "title": "Housekeepers Tryon NC"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com — cleaning lady p2"
+          "title": "Housekeepers Tryon NC page 3"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com — move-out cleaning"
+          "title": "Cleaning lady Tryon NC page 2"
         },
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "BBB — cleaning services Tryon"
+          "title": "Cleaning services Tryon"
         }
       ],
-      "competitors": [
-        {
-          "pos": 1,
-          "domain": "angi.com",
-          "name": "Firefly Cleaning and Carpet Specialists (Angi)"
-        },
-        {
-          "pos": 6,
-          "domain": "bbb.org",
-          "name": "Royalty Cleaning Services (BBB)"
-        },
-        {
-          "pos": 10,
-          "domain": "bbb.org",
-          "name": "Miracle Working Clean LLC"
-        }
-      ],
-      "tip": "Só diretórios dominam; poucas empresas locais. Destacar na página de Tryon serviços, área atendida de NC e pedir orçamento, e cadastrar a empresa no Angi.",
+      "competitors": [],
+      "tip": "Só diretórios (Angi, Care.com, BBB) no topo; nenhuma empresa com site próprio. Página de Tryon com área atendida, seguro, orçamento grátis e perguntas frequentes pode se destacar.",
       "error": null
     },
     "piedmont-sc": {
       "city": "Piedmont, SC",
       "query": "house cleaning Piedmont SC",
-      "checkedAt": "2026-12-03T03:55:00Z",
+      "checkedAt": "2026-12-04T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com — house cleaning Piedmont"
+          "title": "House cleaning Piedmont SC"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi — compare quotes"
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi — house cleaning Piedmont"
+          "title": "house cleaning"
         },
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor — house cleaning"
+          "title": "house cleaning Piedmont SC"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi — maid service"
+          "title": "Compare Quotes from Cleaning Services"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com — housekeeping"
+          "title": "Housekeeping Piedmont SC"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com — cleaning lady"
+          "title": "Cleaning lady Piedmont SC"
         },
         {
           "pos": 8,
           "domain": "angi.com",
-          "title": "Angi — cleaning"
+          "title": "cleaning"
         },
         {
           "pos": 9,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor — maid service"
+          "title": "Maid Service"
         },
         {
           "pos": 10,
-          "domain": "thebuildermarket.com",
-          "title": "The Builder Market — cleaning Piedmont"
+          "domain": "thumbtack.com",
+          "title": "Over the Moon Residential Solutions"
         }
       ],
       "competitors": [
         {
-          "pos": 1,
-          "domain": "care.com",
-          "name": "C & C Pro Cleaning (Care.com)"
+          "pos": 10,
+          "domain": "thumbtack.com",
+          "name": "Over the Moon Residential Solutions"
         }
       ],
-      "tip": "Resultados são todos diretórios; a página de Piedmont deve citar Greenville County, FAQ de preços e link para pedir orçamento, e o perfil no Angi/HomeAdvisor ajuda.",
+      "tip": "Só diretórios dominam; nenhuma empresa local com site próprio no topo. Reforçar a página de Piedmont com preço inicial, FAQ e nota do Google.",
       "error": null
     },
     "pauline-sc": {
@@ -1974,29 +1958,29 @@
     "saluda-nc": {
       "city": "Saluda, NC",
       "query": "house cleaning Saluda NC",
-      "checkedAt": "2026-12-03T03:55:00Z",
+      "checkedAt": "2026-12-04T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com — house cleaning Saluda"
+          "title": "House cleaning Saluda NC"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi — house cleaning Saluda NC"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com — housekeepers p3"
+          "title": "Housekeepers Saluda NC page 3"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com — housekeeping"
+          "title": "Housekeeping Saluda NC"
         },
         {
           "pos": 5,
@@ -2005,106 +1989,100 @@
         },
         {
           "pos": 6,
-          "domain": "angi.com",
-          "title": "Angi — compare quotes Mill Spring"
+          "domain": "homeadvisor.com",
+          "title": "house cleaning Saluda NC"
         },
         {
           "pos": 7,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor — house cleaning"
+          "domain": "angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor — house cleaning Saluda"
+          "title": "House Cleaning"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com — cleaning lady"
+          "title": "Cleaning lady Saluda NC"
         },
         {
           "pos": 10,
-          "domain": "angi.com",
-          "title": "Angi — cleaning"
+          "domain": "care.com",
+          "title": "Housekeeping Saluda NC page 2"
         }
       ],
       "competitors": [
         {
           "pos": 5,
           "domain": "maidpro.com",
-          "name": "MaidPro (Hendersonville)"
+          "name": "MaidPro (escritório em Hendersonville)"
         }
       ],
-      "tip": "A única empresa com página própria é a MaidPro (franquia de Hendersonville); a página de Saluda pode destacar atendimento local e garantia de satisfação.",
+      "tip": "Só a franquia MaidPro aparece com site próprio, entre diretórios. Na página de Saluda, destacar atendimento local, seguro e orçamento grátis, que a franquia não mostra no resultado.",
       "error": null
     },
     "columbus-nc": {
       "city": "Columbus, NC",
       "query": "house cleaning Columbus NC",
-      "checkedAt": "2026-12-03T03:55:00Z",
+      "checkedAt": "2026-12-04T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com — house cleaning Columbus NC"
+          "title": "columbus nc"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi — house cleaning Columbus NC"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com — housekeeping"
+          "title": "Housekeeping Columbus NC"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com — housekeeping p2"
+          "title": "Housekeeping Columbus NC page 2"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com — cleaning lady"
+          "title": "Cleaning lady Columbus NC"
         },
         {
           "pos": 6,
-          "domain": "angi.com",
-          "title": "Angi — cleaning Columbus NC"
+          "domain": "care.com",
+          "title": "Housekeepers Columbus NC page 3"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com — housekeepers"
+          "domain": "angi.com",
+          "title": "cleaning"
         },
         {
           "pos": 8,
-          "domain": "angi.com",
-          "title": "Angi — Helping Hands Cleaning & More"
+          "domain": "care.com",
+          "title": "Housekeepers Columbus NC"
         },
         {
           "pos": 9,
           "domain": "angi.com",
-          "title": "Angi — house cleaning Columbia NC"
+          "title": "Helping Hands Cleaning & More (Columbus, SC)"
         },
         {
           "pos": 10,
           "domain": "angi.com",
-          "title": "Angi — garage cleaning"
+          "title": "house cleaning (Columbia, NC)"
         }
       ],
-      "competitors": [
-        {
-          "pos": 2,
-          "domain": "angi.com",
-          "name": "Firefly Cleaning and Carpet Specialists (Angi)"
-        }
-      ],
-      "tip": "Os resultados são diretórios e uma franquia de outra Columbus; reforçar na página que atendemos Columbus, NC (Polk County) e listar serviços e FAQ.",
+      "competitors": [],
+      "tip": "Resultado fraco e misturado com outras cidades chamadas Columbus. Deixar claro 'Columbus, North Carolina' no título e no texto da página, com área atendida e preço inicial.",
       "error": null
     },
     "easley-sc": {
@@ -2598,74 +2576,69 @@
     "pickens-sc": {
       "city": "Pickens, SC",
       "query": "house cleaning Pickens SC",
-      "checkedAt": "2026-12-03T00:45:00Z",
+      "checkedAt": "2026-12-04T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": ""
+          "domain": "angi.com",
+          "title": "house cleaning"
         },
         {
           "pos": 2,
-          "domain": "angi.com",
-          "title": ""
+          "domain": "care.com",
+          "title": "House cleaning Pickens SC"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": ""
+          "title": "Find Trusted House Cleaning Services in Pickens, SC"
         },
         {
           "pos": 4,
           "domain": "thumbtack.com",
-          "title": ""
+          "title": "Southern Cleaning Services Upstate LLC"
         },
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": ""
+          "title": "House Cleaning in Pickens"
         },
         {
           "pos": 6,
           "domain": "walmart.com",
-          "title": ""
+          "title": "House Cleaning Services at Pickens Supercenter"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": ""
+          "title": "Housekeeping Pickens SC"
         },
         {
           "pos": 8,
-          "domain": "homeadvisor.com",
-          "title": ""
+          "domain": "care.com",
+          "title": "Cleaning lady Pickens SC"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": ""
+          "title": "Housekeeping Pickens SC page 2"
         },
         {
           "pos": 10,
-          "domain": "servpro.com",
-          "title": ""
+          "domain": "homeadvisor.com",
+          "title": "house cleaning Pickens SC"
         }
       ],
       "competitors": [
         {
           "pos": 4,
           "domain": "thumbtack.com",
-          "name": "Southern Cleaning Services Upstate"
-        },
-        {
-          "pos": 5,
-          "domain": "thumbtack.com",
-          "name": "Breathe Easy Cleaning Co."
+          "name": "Southern Cleaning Services Upstate LLC"
         }
       ],
-      "tip": "Só diretórios e autônomos aparecem; nenhuma empresa local com site próprio. Página de Pickens com preço inicial, FAQ e avaliações reais pode entrar no top 10.",
+      "tip": "Só diretórios e um autônomo no Thumbtack aparecem; nenhuma empresa local com site próprio. Página de Pickens com preço inicial, FAQ e avaliações reais pode entrar no top 10.",
       "error": null
     },
     "liberty-sc": {
