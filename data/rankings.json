@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:45:00Z",
+  "updatedAt": "2026-12-04T09:50:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -244,24 +244,24 @@
     "wade-hampton-sc": {
       "city": "Wade Hampton, SC",
       "query": "house cleaning Wade Hampton SC",
-      "checkedAt": "2026-12-03T12:55:00Z",
+      "checkedAt": "2026-12-04T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Hampton (outra cidade)"
+          "title": "house cleaning (Angi, Hampton SC)"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com: housekeeping services South Carolina"
+          "title": "South Carolina Housekeeping Services"
         },
         {
           "pos": 3,
           "domain": "bark.com",
-          "title": "Bark: cleaners Hampton SC"
+          "title": "Cleaners in Hampton SC"
         },
         {
           "pos": 4,
@@ -281,7 +281,7 @@
         {
           "pos": 7,
           "domain": "homeaglow.com",
-          "title": "Deep Cleaning Services in Hampton, SC"
+          "title": "Deep Cleaning Hampton SC"
         },
         {
           "pos": 8,
@@ -296,11 +296,17 @@
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning Clemson"
+          "title": "House Cleaning (Clemson)"
         }
       ],
-      "competitors": [],
-      "tip": "A busca confunde Wade Hampton com Hampton, SC (outra cidade): quase não há resultado local. Citar 'Wade Hampton, Greenville County' no título e no texto da página e ligar à página de Greenville para ganhar a busca local.",
+      "competitors": [
+        {
+          "pos": 1,
+          "domain": "homeadvisor.com",
+          "name": "SC Professional Cleaning"
+        }
+      ],
+      "tip": "A busca confunde Wade Hampton com Hampton, SC (outra cidade). Deixar claro na página 'Wade Hampton, Greenville County, perto de Greer/Taylors' no título e no primeiro parágrafo.",
       "error": null
     },
     "wellford-sc": {
@@ -368,63 +374,63 @@
     "startex-sc": {
       "city": "Startex, SC",
       "query": "house cleaning Startex SC",
-      "checkedAt": "2026-12-03T12:55:00Z",
+      "checkedAt": "2026-12-04T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Startex"
+          "title": "house cleaning (Angi, Startex)"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Startex"
+          "title": "Cleaning lady Startex"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Startex"
+          "title": "House cleaning Startex"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Startex"
+          "title": "Cleaning lady Startex"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi: Startex cleaning"
+          "title": "Cleaning Startex"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Startex page 2"
+          "title": "Housekeepers Startex p2"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Startex page 2"
+          "title": "Cleaning lady Startex p2"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Startex page 3"
+          "title": "Housekeepers Startex p3"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Startex page 3"
+          "title": "Cleaning lady Startex p3"
         },
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "BBB: janitor Startex"
+          "title": "Janitor Startex"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios no topo, sem concorrente local com site. Destacar na página de Startex a proximidade (perto de Greer e da I-85), preço inicial e FAQ para disputar o topo.",
+      "tip": "Só diretórios aparecem para Startex; nenhum concorrente com site próprio. Ligar a página de Startex a Wellford, Duncan e Lyman e mostrar a garantia e o orçamento grátis.",
       "error": null
     },
     "reidville-sc": {
@@ -540,14 +546,14 @@
     "inman-sc": {
       "city": "Inman, SC",
       "query": "house cleaning Inman SC",
-      "checkedAt": "2026-12-03T12:55:00Z",
+      "checkedAt": "2026-12-04T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Inman"
+          "title": "House Cleaning in Inman, SC"
         },
         {
           "pos": 2,
@@ -557,17 +563,17 @@
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Inman"
+          "title": "house cleaning (Angi, Inman)"
         },
         {
           "pos": 4,
           "domain": "angi.com",
-          "title": "Angi: Inman cleaning"
+          "title": "Cleaning Inman"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Inman"
+          "title": "Housekeeping Inman"
         },
         {
           "pos": 6,
@@ -577,22 +583,22 @@
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Inman"
+          "title": "Housekeepers Inman"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Inman page 3"
+          "title": "Housekeeping Inman p3"
         },
         {
           "pos": 9,
           "domain": "bbb.org",
-          "title": "BBB: maid service Inman"
+          "title": "Maid service Inman"
         },
         {
           "pos": 10,
           "domain": "angi.com",
-          "title": "Angi: Compare quotes Maid Service Inman"
+          "title": "Maid Service Inman"
         }
       ],
       "competitors": [
@@ -600,57 +606,52 @@
           "pos": 1,
           "domain": "maidpro.com",
           "name": "MaidPro Inman, SC"
-        },
-        {
-          "pos": 2,
-          "domain": "angi.com",
-          "name": "Williams Family Solutions LLC"
         }
       ],
-      "tip": "MaidPro Inman aparece com nota 4,8 e 161 avaliações; os demais são perfis pequenos. Na página de Inman, destacar atendimento local, preço inicial e as avaliações 5 estrelas do Google.",
+      "tip": "MaidPro Inman mostra nota 4,8 com 161 avaliações na página. Mostrar avaliações reais do Google na página de Inman e destacar o atendimento local.",
       "error": null
     },
     "greenville-sc": {
       "city": "Greenville, SC",
       "query": "house cleaning Greenville SC",
-      "checkedAt": "2026-12-03T12:55:00Z",
+      "checkedAt": "2026-12-04T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Greenville"
+          "title": "House Cleaning in Greenville, SC"
         },
         {
           "pos": 2,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Greenville"
+          "title": "House cleaning Greenville"
         },
         {
           "pos": 3,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: 12 maids Greenville"
+          "title": "House cleaners Greenville"
         },
         {
           "pos": 4,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning Greenville"
+          "title": "House Cleaning Greenville"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Greenville"
+          "title": "House cleaning Greenville"
         },
         {
           "pos": 6,
           "domain": "thecleaningauthority.com",
-          "title": "The Cleaning Authority: East Greenville"
+          "title": "The Cleaning Authority - House Cleaning"
         },
         {
           "pos": 7,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: 15 house cleaners Greenville"
+          "title": "House cleaners Greenville p2"
         },
         {
           "pos": 8,
@@ -660,19 +661,19 @@
         {
           "pos": 9,
           "domain": "angi.com",
-          "title": "Angi: A Little House Cleaning Service"
+          "title": "A Little House Cleaning Service"
         },
         {
           "pos": 10,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: House Cleaning Greenville"
+          "title": "House Cleaning Greenville"
         }
       ],
       "competitors": [
         {
           "pos": 1,
           "domain": "thecleaningauthority.com",
-          "name": "The Cleaning Authority - East Greenville"
+          "name": "The Cleaning Authority"
         },
         {
           "pos": 2,
@@ -685,7 +686,7 @@
           "name": "Merry Maids Greenville County"
         }
       ],
-      "tip": "Franquias destacam planos semanais/quinzenais/mensais, limpeza ecológica e nota (MaidPro Greer 4,8 com 161 avaliações). Na página de Greenville, mostrar os planos de recorrência, a opção ecológica e as avaliações do Google.",
+      "tip": "Franquias (Cleaning Authority, MaidPro, Merry Maids) ocupam o topo com limpeza ecológica e frequência semanal. Destacar na página de Greenville a limpeza ecológica, planos recorrentes e orçamento grátis.",
       "error": null
     },
     "mauldin-sc": {
@@ -2147,63 +2148,69 @@
     "pelzer-sc": {
       "city": "Pelzer, SC",
       "query": "house cleaning Pelzer SC",
-      "checkedAt": "2026-12-03T12:55:00Z",
+      "checkedAt": "2026-12-04T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Pelzer"
+          "title": "House Cleaning in Pelzer, SC"
         },
         {
           "pos": 2,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning Pelzer (accredited)"
+          "title": "House Cleaning (accredited) Pelzer"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Pelzer"
+          "title": "house cleaning (Angi, Pelzer)"
         },
         {
           "pos": 4,
           "domain": "angi.com",
-          "title": "Angi: Compare quotes House Cleaning Pelzer"
+          "title": "Cleaning Maid Services Pelzer"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi: Maid Service Pelzer"
+          "title": "Maid Service Pelzer"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Pelzer"
+          "title": "Housekeepers Pelzer"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Pelzer page 2"
+          "title": "Cleaning lady Pelzer p2"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Pelzer page 3"
+          "title": "Housekeepers Pelzer p3"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Pelzer"
+          "title": "Cleaning lady Pelzer"
         },
         {
           "pos": 10,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Pelzer"
+          "title": "House cleaning Pelzer"
         }
       ],
-      "competitors": [],
-      "tip": "O topo é só de diretórios e não há empresa local forte com site próprio: boa chance de entrar. Reforçar a página de Pelzer com bairros atendidos, preço inicial e FAQ, e concluir os perfis em Angi e Care.com.",
+      "competitors": [
+        {
+          "pos": 1,
+          "domain": "homeadvisor.com",
+          "name": "SC Professional Cleaning"
+        }
+      ],
+      "tip": "Resultados dominados por diretórios; poucos sites de empresas. Mostrar na página de Pelzer o raio de atendimento a partir de Greer e um FAQ de preços para ganhar espaço.",
       "error": null
     },
     "cowpens-sc": {
@@ -2262,7 +2269,7 @@
     "chesnee-sc": {
       "city": "Chesnee, SC",
       "query": "house cleaning Chesnee SC",
-      "checkedAt": "2026-12-03T09:50:00Z",
+      "checkedAt": "2026-12-04T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2314,11 +2321,11 @@
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "House managers Chesnee"
+          "title": "House cleaning Pacolet"
         }
       ],
       "competitors": [],
-      "tip": "Só Angi, Care.com e BBB aparecem; nenhuma empresa local com site próprio. Página de Chesnee com serviços, FAQ e telefone claros pode chegar à página 1 rápido; reforçar 'Chesnee' no título e no primeiro parágrafo.",
+      "tip": "Só diretórios (Angi e Care.com) aparecem em Chesnee; nenhuma empresa local com site próprio. Reforçar a página de Chesnee com serviços, bairros atendidos e FAQ para ser a primeira empresa de verdade no resultado.",
       "error": null
     },
     "flat-rock-nc": {

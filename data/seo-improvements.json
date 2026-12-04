@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-04T06:45:00Z",
-  "now": "Conferi saúde do site, 640 artigos e as dicas de 6 cidades (Cowpens, Taylors, Reidville, Five Forks, Pauline, Gray Court); nenhuma correção necessária.",
+  "updatedAt": "2026-12-04T09:50:00Z",
+  "now": "Revisei artigos com poucos links internos e as dicas de 6 cidades (Chesnee, Wade Hampton, Startex, Inman, Greenville, Pelzer); 3 melhorias aplicadas.",
   "items": [
+    {
+      "id": "seo-links-greer-zip-2026-12-04",
+      "title": "Segundo link interno em 3 artigos de Greer ZIP 29650",
+      "area": "conteudo",
+      "owner": "auto",
+      "status": "feita",
+      "priority": 3,
+      "page": "https://perfectservicespaintingcleaning.com/areas/greer-sc/",
+      "why": "3 artigos de Greer ZIP 29650 tinham só 1 link interno.",
+      "action": "Adicionar link para a página da cidade de Greer.",
+      "foundAt": "2026-12-04",
+      "doneAt": "2026-12-04",
+      "result": "Link para /areas/greer-sc/ adicionado em office, brazilian e post-construction (vai ao ar às 7h)."
+    },
     {
       "id": "seo-rotina-diaria-2026-12-01",
       "title": "Rotina diária parada desde 28/11: retomar a publicação",
