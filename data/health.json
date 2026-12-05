@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T00:45:00Z",
+  "checkedAt": "2026-12-05T03:45:00Z",
   "overall": "ok",
   "checks": [
     {
@@ -30,13 +30,13 @@
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "2 artigos de hoje publicados"
+      "detail": "2 artigos de ontem (04/12) publicados; próxima rodada às 7h de São Paulo"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "ok",
-      "detail": "Posts do Google Meu Negócio de hoje existem (04/12)"
+      "detail": "Posts do Google Meu Negócio de ontem existem (04/12); os de hoje saem após as 12h UTC"
     },
     {
       "id": "greer_queue",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-05T03:45:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-05T00:45:00Z",
       "overall": "ok",
@@ -371,11 +376,6 @@
       "at": "2026-11-25T03:45:00Z",
       "overall": "ok",
       "summary": "Tudo certo; 2 títulos encurtados"
-    },
-    {
-      "at": "2026-11-25T00:45:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
     }
   ]
 }
