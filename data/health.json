@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-05T09:45:00Z",
+  "checkedAt": "2026-12-05T12:55:00Z",
   "overall": "ok",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "751 páginas geradas"
+      "detail": "753 páginas geradas"
     },
     {
       "id": "links",
@@ -24,19 +24,19 @@
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Artigos de ontem publicados; próxima rodada às 7h de São Paulo"
+      "detail": "Artigos de hoje (05/12) publicados às 10:02 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "2 artigos de ontem (04/12) publicados; próxima rodada às 7h de São Paulo"
+      "detail": "2 artigos de hoje (05/12) publicados"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "ok",
-      "detail": "Posts do Google Meu Negócio de ontem existem (04/12); os de hoje saem após as 12h UTC"
+      "detail": "3 posts do Google Meu Negócio de hoje existem"
     },
     {
       "id": "greer_queue",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-05T12:55:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-05T09:45:00Z",
       "overall": "ok",
@@ -371,11 +376,6 @@
       "at": "2026-11-25T12:50:00Z",
       "overall": "ok",
       "summary": "Tudo certo; 1 título ajustado"
-    },
-    {
-      "at": "2026-11-25T09:45:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo; 1 descrição ajustada"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:45:00Z",
+  "updatedAt": "2026-12-05T12:55:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -849,7 +849,7 @@
     "moore-sc": {
       "city": "Moore, SC",
       "query": "house cleaning Moore SC",
-      "checkedAt": "2026-12-04T12:55:00Z",
+      "checkedAt": "2026-12-05T12:55:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -886,50 +886,29 @@
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Moore"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping Moore page 3"
-        },
-        {
-          "pos": 9,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Range Hood Clean Moore"
-        },
-        {
-          "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers Moore"
+          "title": "Care.com: housekeeping Moore SC"
         }
       ],
-      "competitors": [
-        {
-          "pos": 5,
-          "domain": "homeadvisor.com",
-          "name": "Palmetto Cleaning Pro (listado no HomeAdvisor)"
-        }
-      ],
-      "tip": "Nenhuma empresa local com site própria no topo; a página de Moore pode competir mostrando nota do Google, preço inicial e distância curta de Greer e Spartanburg.",
+      "competitors": [],
+      "tip": "Só diretórios no topo (Angi, Care.com, HomeAdvisor, BBB); destacar na página de Moore a nota 5,0 do Google, o atendimento a 15 minutos de Greer e o orçamento grátis.",
       "error": null
     },
     "simpsonville-sc": {
       "city": "Simpsonville, SC",
       "query": "house cleaning Simpsonville SC",
-      "checkedAt": "2026-12-04T15:45:00Z",
+      "checkedAt": "2026-12-05T12:55:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Simpsonville"
+          "title": "Care.com: house cleaning Simpsonville, SC"
         },
         {
           "pos": 2,
           "domain": "match.angi.com",
-          "title": "Angi: Compare Quotes House Cleaning Simpsonville"
+          "title": "Angi: House Cleaning Services Simpsonville"
         },
         {
           "pos": 3,
@@ -959,50 +938,50 @@
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Cleaning One-Time Simpsonville"
+          "title": "HomeAdvisor: one-time cleaning Simpsonville"
         },
         {
           "pos": 9,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: Purely Cleaning Solutions"
-        },
-        {
-          "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Simpsonville"
+          "title": "Purely Cleaning Solutions"
         }
       ],
       "competitors": [
         {
           "pos": 3,
           "domain": "maidpro.com",
-          "name": "MaidPro Simpsonville"
+          "name": "MaidPro"
+        },
+        {
+          "pos": 9,
+          "domain": "thumbtack.com",
+          "name": "Purely Cleaning Solutions"
         }
       ],
-      "tip": "Só a MaidPro (franquia) tem site próprio no topo; destacar na página de Simpsonville o dono local, avaliações e a estimativa grátis para disputar com a franquia.",
+      "tip": "A franquia MaidPro tem página própria de Simpsonville no topo; reforçar a página da cidade com serviços, perguntas frequentes e avaliações do Google para competir.",
       "error": null
     },
     "berea-sc": {
       "city": "Berea, SC",
       "query": "house cleaning Berea SC",
-      "checkedAt": "2026-12-04T15:45:00Z",
+      "checkedAt": "2026-12-05T12:55:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "aaarousse.com",
-          "title": "Hoarding cleanup AAA Rousse Berea SC"
+          "title": "Hoarding cleanup by AAA Rousse"
         },
         {
           "pos": 2,
           "domain": "nannylane.com",
-          "title": "Nanny Lane: housekeeper-nanny Berea"
+          "title": "Nanny Lane: housekeeper nanny Berea"
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning SC"
+          "title": "BBB: House Cleaning (SC)"
         },
         {
           "pos": 4,
@@ -1012,104 +991,69 @@
         {
           "pos": 5,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: SC Preferred Cleaners"
+          "title": "SC Preferred Cleaners"
         },
         {
           "pos": 6,
           "domain": "homeaglow.com",
-          "title": "Homeaglow: House Cleaning Gaston SC"
-        },
-        {
-          "pos": 7,
-          "domain": "maids.com",
-          "title": "Maids.com: House Cleaning South Carolina"
-        },
-        {
-          "pos": 8,
-          "domain": "angi.com",
-          "title": "Angi: A Little House Cleaning Service"
-        },
-        {
-          "pos": 9,
-          "domain": "thumbtack.com",
-          "title": "Thumbtack: Peerless Maids"
-        },
-        {
-          "pos": 10,
-          "domain": "thumbtack.com",
-          "title": "Thumbtack: Care2Clean South Carolina"
+          "title": "House Cleaning Services in Gaston, SC"
         }
       ],
       "competitors": [],
-      "tip": "Quase não há resultado específico de Berea; uma página de Berea com serviços, bairros vizinhos de Greenville e estimativa grátis pode ranquear com pouca concorrência.",
+      "tip": "A busca quase não tem resultados locais de Berea; boa chance de aparecer, então manter a página de Berea com texto próprio, bairros atendidos e o mapa de Greenville/Greer.",
       "error": null
     },
     "parker-sc": {
       "city": "Parker, SC",
       "query": "house cleaning Parker SC",
-      "checkedAt": "2026-12-04T15:45:00Z",
+      "checkedAt": "2026-12-05T12:55:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Parker's Cleaning"
+          "title": "Parker's Cleaning"
         },
         {
           "pos": 2,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: cleaning services"
+          "title": "Cleaning services"
         },
         {
           "pos": 3,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: Sparkling Touch of SC"
+          "title": "Sparkling Touch of SC LLC"
         },
         {
           "pos": 4,
           "domain": "maids.com",
-          "title": "Maids.com: House Cleaning South Carolina"
+          "title": "House Cleaning Services in South Carolina"
         },
         {
           "pos": 5,
           "domain": "match.angi.com",
-          "title": "Angi: Cleaning Maid Services"
+          "title": "House Cleaning State Park SC"
         },
         {
           "pos": 6,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Parker"
+          "title": "house cleaning Parker (SD)"
         },
         {
           "pos": 7,
-          "domain": "thumbtack.com",
-          "title": "Thumbtack: Parker Cleaning Solutions"
-        },
-        {
-          "pos": 8,
-          "domain": "thumbtack.com",
-          "title": "Thumbtack: SC cleaning services"
-        },
-        {
-          "pos": 9,
           "domain": "servpro.com",
-          "title": "SERVPRO of Parker"
-        },
-        {
-          "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com: Housekeeping Services SC"
+          "title": "Parker Cleanup and Restoration"
         }
       ],
       "competitors": [],
-      "tip": "Resultados fracos e pouco locais; reforçar a página de Parker com o nome do bairro, serviços e o atendimento a partir de Greer/Greenville.",
+      "tip": "Resultados fracos e de outras cidades; criar na página de Parker texto específico (CEP 29652, ruas e bairros) e links dos artigos para a página para ganhar a busca local.",
       "error": null
     },
     "gantt-sc": {
       "city": "Gantt, SC",
       "query": "house cleaning Gantt SC",
-      "checkedAt": "2026-12-04T15:45:00Z",
+      "checkedAt": "2026-12-05T12:55:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1121,51 +1065,26 @@
         {
           "pos": 2,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: Canton Cleaning Company"
+          "title": "Canton Cleaning Company"
         },
         {
           "pos": 3,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: SC cleaning services"
+          "title": "Sc cleaning services"
         },
         {
           "pos": 4,
-          "domain": "thumbtack.com",
-          "title": "Thumbtack: NJSC Services"
+          "domain": "maids.com",
+          "title": "House Cleaning Services in South Carolina"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Care.com: Housekeeping Services SC"
-        },
-        {
-          "pos": 6,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Gaston"
-        },
-        {
-          "pos": 7,
-          "domain": "maids.com",
-          "title": "Maids.com: House Cleaning South Carolina"
-        },
-        {
-          "pos": 8,
-          "domain": "angi.com",
-          "title": "Angi: cleaning Gresham"
-        },
-        {
-          "pos": 9,
-          "domain": "thumbtack.com",
-          "title": "Thumbtack: SC Preferred Cleaners"
-        },
-        {
-          "pos": 10,
-          "domain": "angi.com",
-          "title": "Angi: cleaning Gable"
+          "title": "Angi: Galivants Ferry cleaning"
         }
       ],
       "competitors": [],
-      "tip": "Nenhuma empresa local de Gantt aparece; uma página de Gantt bem escrita, com serviços e estimativa grátis, tem boa chance de entrar no topo.",
+      "tip": "Não há resultado local de Gantt, só listas genéricas; uma página de Gantt com bairros, vias de acesso e orçamento grátis tem espaço para chegar ao topo.",
       "error": null
     },
     "roebuck-sc": {
@@ -2409,7 +2328,7 @@
     "hendersonville-nc": {
       "city": "Hendersonville, NC",
       "query": "house cleaning Hendersonville NC",
-      "checkedAt": "2026-12-04T12:55:00Z",
+      "checkedAt": "2026-12-05T12:55:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2441,7 +2360,7 @@
         {
           "pos": 6,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: House Cleaning Hendersonville"
+          "title": "HomeAdvisor: House Cleaning"
         },
         {
           "pos": 7,
@@ -2451,7 +2370,7 @@
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Cleaning one time service"
+          "title": "HomeAdvisor: one time cleaning"
         },
         {
           "pos": 9,
@@ -2476,17 +2395,12 @@
           "name": "G&A Cleaning Solutions, LLC"
         },
         {
-          "pos": 11,
-          "domain": "match.angi.com",
-          "name": "Simply Refreshing Cleaning Service"
-        },
-        {
           "pos": 15,
           "domain": "mollymaid.com",
           "name": "Molly Maid"
         }
       ],
-      "tip": "Só diretórios e as franquias Merry Maids e Molly Maid aparecem; destacar na página de Hendersonville o orçamento grátis, o seguro e as avaliações do Google, que as franquias não mostram.",
+      "tip": "Franquias (Merry Maids, Molly Maid) aparecem com página local; deixar claro na página de Hendersonville que atendemos a região com orçamento grátis e mostrar as avaliações do Google.",
       "error": null
     }
   }
