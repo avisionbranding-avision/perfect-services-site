@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-04T21:50:00Z",
+  "updatedAt": "2026-12-05T00:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
       "city": "Greer, SC",
       "query": "house cleaning Greer SC",
-      "checkedAt": "2026-12-04T03:39:00Z",
+      "checkedAt": "2026-12-05T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Greer"
+          "title": "House Cleaning Greer SC"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com – Greer page 2"
+          "title": "Greer SC house cleaning page 2"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi – house cleaning Greer"
+          "title": "house cleaning"
         },
         {
           "pos": 4,
-          "domain": "match.angi.com",
-          "title": "Angi – compare quotes Greer"
+          "domain": "angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 5,
@@ -36,43 +36,48 @@
         },
         {
           "pos": 6,
-          "domain": "angi.com",
-          "title": "Angi – An Artistic Touch Cleaning"
+          "domain": "thecleaningauthority.com",
+          "title": "house cleaning"
         },
         {
           "pos": 7,
-          "domain": "thecleaningauthority.com",
-          "title": "The Cleaning Authority – Greer house cleaning"
+          "domain": "angi.com",
+          "title": "An Artistic Touch Cleaning Service, LLC"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com – cleaning lady Greer"
+          "title": "Cleaning lady Greer SC"
         },
         {
           "pos": 9,
-          "domain": "bbb.org",
-          "title": "BBB – maid service Greer"
+          "domain": "angi.com",
+          "title": "Compare Quotes from Cleaning Services"
         },
         {
           "pos": 10,
-          "domain": "match.angi.com",
-          "title": "Angi – cleaning services Greer"
+          "domain": "bbb.org",
+          "title": "maid service"
         }
       ],
       "competitors": [
         {
           "pos": 5,
           "domain": "maidpro.com",
-          "name": "MaidPro Greer"
+          "name": "MaidPro Greer, SC (4.8 estrelas, 161 avaliações segundo a busca)"
         },
         {
-          "pos": 7,
+          "pos": 6,
           "domain": "thecleaningauthority.com",
           "name": "The Cleaning Authority"
+        },
+        {
+          "pos": 12,
+          "domain": "thumbtack.com",
+          "name": "Angel Grove Cleaning LLC"
         }
       ],
-      "tip": "MaidPro mostra 4,8 com 161 avaliações e a Cleaning Authority destaca agenda recorrente. Na página de Greer, mostrar a nota do Google, a opção de limpeza recorrente e a área atendida.",
+      "tip": "A MaidPro aparece com nota e número de avaliações; destacar na página de Greer as avaliações 5 estrelas do Google e um bloco de preços/FAQ para disputar o topo.",
       "error": null
     },
     "taylors-sc": {
@@ -120,125 +125,131 @@
     "duncan-sc": {
       "city": "Duncan, SC",
       "query": "house cleaning Duncan SC",
-      "checkedAt": "2026-12-04T03:39:00Z",
+      "checkedAt": "2026-12-05T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Duncan"
+          "title": "House cleaning Duncan SC"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi – Duncan house cleaning"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – Duncan house cleaning"
+          "title": "Serving Duncan, SC and surrounding areas"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Duncan"
+          "title": "Housekeeping Duncan SC"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – maid service Duncan"
+          "title": "Compare Quotes from Cleaning Services"
         },
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB – maid service Duncan"
+          "title": "maid service"
         },
         {
           "pos": 7,
           "domain": "angi.com",
-          "title": "Angi – Duncan cleaning"
+          "title": "cleaning"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com – cleaning lady Duncan"
+          "title": "Cleaning lady Duncan SC"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Duncan page 2"
+          "title": "Housekeeping Duncan SC page 2"
         },
         {
           "pos": 10,
-          "domain": "match.angi.com",
-          "title": "Angi – maid service Duncan"
+          "domain": "care.com",
+          "title": "Housekeepers Duncan SC"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios no topo; o HomeAdvisor mostra empresa com 4,9 e 105 avaliações. Na página de Duncan, destacar orçamento grátis, preço inicial e perguntas frequentes.",
+      "competitors": [
+        {
+          "pos": 13,
+          "domain": "thumbtack.com",
+          "name": "To Have & To Hold Cleaners"
+        }
+      ],
+      "tip": "Nenhuma empresa própria no topo, só diretórios: a página de Duncan pode ganhar com FAQ, faixa de preço e menção a bairros próximos de Duncan e da I-85.",
       "error": null
     },
     "lyman-sc": {
       "city": "Lyman, SC",
       "query": "house cleaning Lyman SC",
-      "checkedAt": "2026-12-04T03:39:00Z",
+      "checkedAt": "2026-12-05T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi – Lyman house cleaning"
+          "title": "house cleaning"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Lyman"
+          "title": "House cleaning Lyman SC"
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "BBB – house cleaning Lyman"
+          "title": "house cleaning"
         },
         {
           "pos": 4,
-          "domain": "match.angi.com",
-          "title": "Angi – compare quotes Lyman"
+          "domain": "angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 5,
-          "domain": "match.angi.com",
-          "title": "Angi – maid service Lyman"
+          "domain": "angi.com",
+          "title": "Compare Quotes from Cleaning Services"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Lyman"
+          "title": "Housekeeping Lyman SC"
         },
         {
           "pos": 7,
           "domain": "bbb.org",
-          "title": "BBB – maid service Lyman"
+          "title": "maid service"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com – cleaning lady Lyman"
+          "title": "Cleaning lady Lyman SC"
         },
         {
           "pos": 9,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – house cleaning Lyman"
+          "domain": "care.com",
+          "title": "Housekeepers Lyman SC"
         },
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Care.com – housekeepers Lyman"
+          "title": "Cleaning lady Lyman SC page 2"
         }
       ],
       "competitors": [],
-      "tip": "Nenhuma empresa local no topo, só diretórios. Aproveitar na página de Lyman: preço inicial, área atendida e perguntas frequentes.",
+      "tip": "Só diretórios no topo e nenhuma empresa local com site forte: uma página de Lyman com FAQ, preços e avaliações reais tem boa chance de entrar entre os primeiros.",
       "error": null
     },
     "wade-hampton-sc": {
@@ -1440,79 +1451,74 @@
     "spartanburg-sc": {
       "city": "Spartanburg, SC",
       "query": "house cleaning Spartanburg SC",
-      "checkedAt": "2026-12-04T03:39:00Z",
+      "checkedAt": "2026-12-05T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Spartanburg"
+          "title": "House cleaning Spartanburg SC"
         },
         {
           "pos": 2,
-          "domain": "match.angi.com",
-          "title": "Angi – maid service Spartanburg"
+          "domain": "angi.com",
+          "title": "Compare Quotes from Cleaning Services"
         },
         {
           "pos": 3,
           "domain": "thumbtack.com",
-          "title": "Thumbtack – Refreshly LLC"
+          "title": "Refreshly LLC"
         },
         {
           "pos": 4,
           "domain": "thecleaningauthority.com",
-          "title": "The Cleaning Authority – Spartanburg"
+          "title": "The Cleaning Authority Spartanburg"
         },
         {
           "pos": 5,
           "domain": "thecleaningauthority.com",
-          "title": "The Cleaning Authority – Spartanburg County"
+          "title": "house cleaning"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Spartanburg page 3"
+          "title": "Housekeeping Spartanburg SC page 3"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Spartanburg page 2"
+          "title": "Housekeeping Spartanburg SC"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Spartanburg"
+          "title": "Housekeeping Spartanburg SC page 2"
         },
         {
           "pos": 9,
           "domain": "thumbtack.com",
-          "title": "Thumbtack – A MoM's Touch Cleaning Service"
+          "title": "A MoM's Touch Cleaning Service"
         },
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Care.com – housekeepers Spartanburg"
+          "title": "Housekeepers Spartanburg SC"
         }
       ],
       "competitors": [
         {
+          "pos": 4,
+          "domain": "thecleaningauthority.com",
+          "name": "The Cleaning Authority (Spartanburg)"
+        },
+        {
           "pos": 3,
           "domain": "thumbtack.com",
           "name": "Refreshly LLC"
-        },
-        {
-          "pos": 4,
-          "domain": "thecleaningauthority.com",
-          "name": "The Cleaning Authority"
-        },
-        {
-          "pos": 9,
-          "domain": "thumbtack.com",
-          "name": "A MoM's Touch Cleaning Service"
         }
       ],
-      "tip": "A Cleaning Authority tem página própria com agenda recorrente e telefone. Na página de Spartanburg, mostrar limpeza recorrente, orçamento grátis e a distância a partir de Greer.",
+      "tip": "A The Cleaning Authority tem página própria para Spartanburg; reforçar a nossa com serviços específicos (limpeza profunda, mudança) e avaliações do Google.",
       "error": null
     },
     "fountain-inn-sc": {
@@ -1892,63 +1898,69 @@
     "easley-sc": {
       "city": "Easley, SC",
       "query": "house cleaning Easley SC",
-      "checkedAt": "2026-12-04T03:39:00Z",
+      "checkedAt": "2026-12-05T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Easley"
+          "title": "House cleaning Easley SC"
         },
         {
           "pos": 2,
           "domain": "bbb.org",
-          "title": "BBB – house cleaning Easley"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi – Easley house cleaning"
+          "title": "house cleaning"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Easley page 2"
+          "title": "House cleaning Easley SC page 2"
         },
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "BBB – maid service Easley"
+          "title": "maid service"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Easley"
+          "title": "Housekeeping Easley SC"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Easley page 2"
+          "title": "Housekeepers Easley SC page 3"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com – housekeepers Easley"
+          "title": "Housekeeping Easley SC page 2"
         },
         {
           "pos": 9,
           "domain": "thumbtack.com",
-          "title": "Thumbtack – 10 house cleaners Easley"
+          "title": "Check out 10 house cleaners in your area"
         },
         {
           "pos": 10,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – house cleaning Easley"
+          "title": "house cleaning Easley SC"
         }
       ],
-      "competitors": [],
-      "tip": "O Thumbtack destaca 52 profissionais 5 estrelas. Na página de Easley, mostrar a nota do Google, o preço inicial e o orçamento grátis.",
+      "competitors": [
+        {
+          "pos": 0,
+          "domain": "homeadvisor.com",
+          "name": "SC Professional Cleaning (4.8 estrelas, 45 avaliações segundo a busca)"
+        }
+      ],
+      "tip": "Nenhuma empresa própria no topo, só diretórios: a página de Easley pode destacar avaliações, preço por hora e FAQ para competir.",
       "error": null
     },
     "gray-court-sc": {
@@ -2325,7 +2337,7 @@
     "pickens-sc": {
       "city": "Pickens, SC",
       "query": "house cleaning Pickens SC",
-      "checkedAt": "2026-12-04T00:45:00Z",
+      "checkedAt": "2026-12-05T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2337,7 +2349,7 @@
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "House cleaning Pickens SC"
+          "title": "House Cleaning Pickens SC"
         },
         {
           "pos": 3,
@@ -2352,7 +2364,7 @@
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "House Cleaning in Pickens"
+          "title": "House Cleaning Pickens SC (BBB)"
         },
         {
           "pos": 6,
@@ -2366,18 +2378,18 @@
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Cleaning lady Pickens SC"
+          "domain": "homeadvisor.com",
+          "title": "House cleaning Pickens SC"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Housekeeping Pickens SC page 2"
+          "title": "Housekeeping services Pickens SC"
         },
         {
           "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "house cleaning Pickens SC"
+          "domain": "thumbtack.com",
+          "title": "Breathe Easy Cleaning Co"
         }
       ],
       "competitors": [
@@ -2385,9 +2397,19 @@
           "pos": 4,
           "domain": "thumbtack.com",
           "name": "Southern Cleaning Services Upstate LLC"
+        },
+        {
+          "pos": 10,
+          "domain": "thumbtack.com",
+          "name": "Breathe Easy Cleaning Co"
+        },
+        {
+          "pos": 15,
+          "domain": "servpro.com",
+          "name": "SERVPRO of Pickens County"
         }
       ],
-      "tip": "Só diretórios e um autônomo no Thumbtack aparecem; nenhuma empresa local com site próprio. Página de Pickens com preço inicial, FAQ e avaliações reais pode entrar no top 10.",
+      "tip": "Só diretórios aparecem no topo, sem empresa própria forte: a página de Pickens pode subir mostrando preço por hora (Care.com cita faixa de $16 a $45/h), FAQ e avaliações do Google.",
       "error": null
     },
     "liberty-sc": {
