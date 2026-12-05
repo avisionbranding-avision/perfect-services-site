@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T18:50:00Z",
+  "updatedAt": "2026-12-05T21:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
       "city": "Greer, SC",
       "query": "house cleaning Greer SC",
-      "checkedAt": "2026-12-05T00:45:00Z",
+      "checkedAt": "2026-12-05T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -47,37 +47,32 @@
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Cleaning lady Greer SC"
+          "title": "Care.com cleaning lady"
         },
         {
           "pos": 9,
-          "domain": "angi.com",
-          "title": "Compare Quotes from Cleaning Services"
+          "domain": "bbb.org",
+          "title": "maid service"
         },
         {
           "pos": 10,
-          "domain": "bbb.org",
-          "title": "maid service"
+          "domain": "angi.com",
+          "title": "Compare Quotes from Cleaning Services"
         }
       ],
       "competitors": [
         {
           "pos": 5,
           "domain": "maidpro.com",
-          "name": "MaidPro Greer, SC (4.8 estrelas, 161 avaliações segundo a busca)"
+          "name": "MaidPro Greer"
         },
         {
           "pos": 6,
           "domain": "thecleaningauthority.com",
           "name": "The Cleaning Authority"
-        },
-        {
-          "pos": 12,
-          "domain": "thumbtack.com",
-          "name": "Angel Grove Cleaning LLC"
         }
       ],
-      "tip": "A MaidPro aparece com nota e número de avaliações; destacar na página de Greer as avaliações 5 estrelas do Google e um bloco de preços/FAQ para disputar o topo.",
+      "tip": "MaidPro e The Cleaning Authority aparecem com nota e avaliações; destacar as avaliações do Google (5,0) e o telefone local na página de Greer.",
       "error": null
     },
     "taylors-sc": {
@@ -145,7 +140,7 @@
     "duncan-sc": {
       "city": "Duncan, SC",
       "query": "house cleaning Duncan SC",
-      "checkedAt": "2026-12-05T00:45:00Z",
+      "checkedAt": "2026-12-05T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -167,7 +162,7 @@
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Housekeeping Duncan SC"
+          "title": "Care.com housekeeping"
         },
         {
           "pos": 5,
@@ -187,33 +182,27 @@
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Cleaning lady Duncan SC"
+          "title": "Care.com cleaning lady"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Housekeeping Duncan SC page 2"
+          "title": "Care.com housekeeping page 2"
         },
         {
           "pos": 10,
-          "domain": "care.com",
-          "title": "Housekeepers Duncan SC"
+          "domain": "angi.com",
+          "title": "Compare Quotes from Cleaning Services"
         }
       ],
-      "competitors": [
-        {
-          "pos": 13,
-          "domain": "thumbtack.com",
-          "name": "To Have & To Hold Cleaners"
-        }
-      ],
-      "tip": "Nenhuma empresa própria no topo, só diretórios: a página de Duncan pode ganhar com FAQ, faixa de preço e menção a bairros próximos de Duncan e da I-85.",
+      "competitors": [],
+      "tip": "Topo dominado por Care.com, Angi e HomeAdvisor; empresas de Angi mostram nota e anos de atuação. Mostrar nota do Google e experiência na página de Duncan.",
       "error": null
     },
     "lyman-sc": {
       "city": "Lyman, SC",
       "query": "house cleaning Lyman SC",
-      "checkedAt": "2026-12-05T00:45:00Z",
+      "checkedAt": "2026-12-05T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -245,7 +234,7 @@
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Housekeeping Lyman SC"
+          "title": "Care.com housekeeping"
         },
         {
           "pos": 7,
@@ -255,21 +244,21 @@
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Cleaning lady Lyman SC"
+          "title": "Care.com cleaning lady"
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "Housekeepers Lyman SC"
+          "domain": "homeadvisor.com",
+          "title": "house cleaning Lyman SC"
         },
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Cleaning lady Lyman SC page 2"
+          "title": "Care.com housekeepers"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios no topo e nenhuma empresa local com site forte: uma página de Lyman com FAQ, preços e avaliações reais tem boa chance de entrar entre os primeiros.",
+      "tip": "Só diretórios no topo (Angi, Care.com, BBB); a maioria das empresas é de Greenville. Reforçar na página de Lyman a proximidade com Greer e o orçamento grátis.",
       "error": null
     },
     "wade-hampton-sc": {
@@ -1360,7 +1349,7 @@
     "spartanburg-sc": {
       "city": "Spartanburg, SC",
       "query": "house cleaning Spartanburg SC",
-      "checkedAt": "2026-12-05T00:45:00Z",
+      "checkedAt": "2026-12-05T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1382,7 +1371,7 @@
         {
           "pos": 4,
           "domain": "thecleaningauthority.com",
-          "title": "The Cleaning Authority Spartanburg"
+          "title": "Spartanburg"
         },
         {
           "pos": 5,
@@ -1392,17 +1381,17 @@
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Housekeeping Spartanburg SC page 3"
+          "title": "Care.com housekeeping page 3"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Housekeeping Spartanburg SC"
+          "title": "Care.com housekeeping page 2"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Housekeeping Spartanburg SC page 2"
+          "title": "Care.com housekeeping"
         },
         {
           "pos": 9,
@@ -1412,22 +1401,22 @@
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Housekeepers Spartanburg SC"
+          "title": "Care.com housekeepers"
         }
       ],
       "competitors": [
         {
-          "pos": 4,
-          "domain": "thecleaningauthority.com",
-          "name": "The Cleaning Authority (Spartanburg)"
-        },
-        {
           "pos": 3,
           "domain": "thumbtack.com",
           "name": "Refreshly LLC"
+        },
+        {
+          "pos": 4,
+          "domain": "thecleaningauthority.com",
+          "name": "The Cleaning Authority"
         }
       ],
-      "tip": "A The Cleaning Authority tem página própria para Spartanburg; reforçar a nossa com serviços específicos (limpeza profunda, mudança) e avaliações do Google.",
+      "tip": "Franquia The Cleaning Authority e profissionais do Thumbtack aparecem; mostrar avaliações e preços de referência na página de Spartanburg e cadastrar o perfil no Thumbtack.",
       "error": null
     },
     "fountain-inn-sc": {
@@ -1750,7 +1739,7 @@
     "columbus-nc": {
       "city": "Columbus, NC",
       "query": "house cleaning Columbus NC",
-      "checkedAt": "2026-12-04T21:50:00Z",
+      "checkedAt": "2026-12-05T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1767,21 +1756,46 @@
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Housekeeping Columbus NC"
+          "title": "Care.com housekeeping"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Housekeeping Columbus NC"
+          "title": "Care.com housekeeping page 2"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Cleaning lady Columbus NC"
+          "title": "Care.com cleaning lady"
+        },
+        {
+          "pos": 6,
+          "domain": "care.com",
+          "title": "Care.com housekeepers page 3"
+        },
+        {
+          "pos": 7,
+          "domain": "angi.com",
+          "title": "cleaning"
+        },
+        {
+          "pos": 8,
+          "domain": "care.com",
+          "title": "Care.com housekeepers"
+        },
+        {
+          "pos": 9,
+          "domain": "angi.com",
+          "title": "Helping Hands Cleaning & More"
+        },
+        {
+          "pos": 10,
+          "domain": "angi.com",
+          "title": "house cleaning"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios aparecem; destacar na página de Columbus preço inicial, área atendida e FAQ para ganhar espaço.",
+      "tip": "Topo só com Care.com e Angi (e uma franquia Merry Maids); nenhuma empresa local forte. Reforçar a página de Columbus NC com serviços, FAQ e chamada para orçamento grátis.",
       "error": null
     },
     "easley-sc": {
@@ -2163,7 +2177,7 @@
     "williamston-sc": {
       "city": "Williamston, SC",
       "query": "house cleaning Williamston SC",
-      "checkedAt": "2026-12-04T21:50:00Z",
+      "checkedAt": "2026-12-05T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2175,11 +2189,11 @@
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: cleaning in Williamston"
+          "title": "cleaning"
         },
         {
           "pos": 3,
-          "domain": "match.angi.com",
+          "domain": "angi.com",
           "title": "Compare Quotes from House Cleaning Services"
         },
         {
@@ -2191,10 +2205,35 @@
           "pos": 5,
           "domain": "homeadvisor.com",
           "title": "Cleaning one time service"
+        },
+        {
+          "pos": 6,
+          "domain": "care.com",
+          "title": "Care.com cleaning lady"
+        },
+        {
+          "pos": 7,
+          "domain": "care.com",
+          "title": "Care.com housekeepers"
+        },
+        {
+          "pos": 8,
+          "domain": "care.com",
+          "title": "Care.com housekeepers page 2"
+        },
+        {
+          "pos": 9,
+          "domain": "homeadvisor.com",
+          "title": "house cleaning Williamston SC"
+        },
+        {
+          "pos": 10,
+          "domain": "homeadvisor.com",
+          "title": "Maid Service"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios (Care.com, Angi, HomeAdvisor) aparecem no topo; mostrar preço inicial, FAQ e a nota do Google na página de Williamston para se destacar.",
+      "tip": "Só diretórios (Care.com, Angi, HomeAdvisor) no topo; cadastrar o perfil nesses diretórios e destacar na página de Williamston o orçamento grátis e a área atendida.",
       "error": null
     },
     "pacolet-sc": {
