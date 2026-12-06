@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:45:00Z",
+  "updatedAt": "2026-12-06T15:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -1594,19 +1594,19 @@
     "fountain-inn-sc": {
       "city": "Fountain Inn, SC",
       "query": "house cleaning Fountain Inn SC",
-      "checkedAt": "2026-12-05T18:50:00Z",
+      "checkedAt": "2026-12-06T15:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaners in Fountain Inn"
+          "title": "Care.com: house cleaning Fountain Inn SC"
         },
         {
           "pos": 2,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning, Fountain Inn"
+          "title": "BBB: House Cleaning Fountain Inn"
         },
         {
           "pos": 3,
@@ -1615,12 +1615,53 @@
         },
         {
           "pos": 4,
+          "domain": "match.angi.com",
+          "title": "Angi: Cleaning Services Fountain Inn"
+        },
+        {
+          "pos": 5,
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: Range Hood Clean Fountain Inn"
+        },
+        {
+          "pos": 6,
+          "domain": "bbb.org",
+          "title": "BBB: Cleaning Services Fountain Inn"
+        },
+        {
+          "pos": 7,
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: house cleaning Fountain Inn"
+        },
+        {
+          "pos": 8,
+          "domain": "care.com",
+          "title": "Care.com: housekeepers Fountain Inn"
+        },
+        {
+          "pos": 9,
+          "domain": "angi.com",
+          "title": "Angi: cleaning Fountain Inn"
+        },
+        {
+          "pos": 10,
           "domain": "homeadvisor.com",
           "title": "HomeAdvisor: House Cleaning Fountain Inn"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios (Care.com, BBB, Angi, HomeAdvisor) aparecem no topo; destacar na página de Fountain Inn preço inicial, orçamento grátis e avaliações para ser a única empresa local com site próprio.",
+      "competitors": [
+        {
+          "pos": null,
+          "domain": "care.com",
+          "name": "Maddie & Sly Cleaning Services"
+        },
+        {
+          "pos": null,
+          "domain": "care.com",
+          "name": "The Dust Fairy LLC"
+        }
+      ],
+      "tip": "Diretórios dominam e mostram nota média (Angi 4.5). Destacar avaliações 5 estrelas e orçamento grátis na página de Fountain Inn, perto de Greer.",
       "error": null
     },
     "woodruff-sc": {
@@ -1688,29 +1729,59 @@
     "powdersville-sc": {
       "city": "Powdersville, SC",
       "query": "house cleaning Powdersville SC",
-      "checkedAt": "2026-12-05T18:50:00Z",
+      "checkedAt": "2026-12-06T15:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "homeguide.com",
-          "title": "JL's Cleaning Service"
+          "title": "HomeGuide: JL's Cleaning Service"
         },
         {
           "pos": 2,
           "domain": "thumbtack.com",
-          "title": "Cris House Cleaning"
+          "title": "Thumbtack: Cris House Cleaning"
         },
         {
           "pos": 3,
-          "domain": "bbb.org",
-          "title": "BBB: House Cleaning, Easley"
+          "domain": "manta.com",
+          "title": "Manta: SNP 365 Cleaners"
         },
         {
           "pos": 4,
-          "domain": "manta.com",
-          "title": "SNP 365 Cleaners"
+          "domain": "bbb.org",
+          "title": "BBB: house cleaning Easley"
+        },
+        {
+          "pos": 5,
+          "domain": "maids.com",
+          "title": "Maids.com: House Cleaning Services in South Carolina"
+        },
+        {
+          "pos": 6,
+          "domain": "thumbtack.com",
+          "title": "Thumbtack: Peerless Maids"
+        },
+        {
+          "pos": 7,
+          "domain": "bbb.org",
+          "title": "BBB: House Cleaning Pelzer"
+        },
+        {
+          "pos": 8,
+          "domain": "maids.com",
+          "title": "Maids.com: South Carolina cleaning"
+        },
+        {
+          "pos": 9,
+          "domain": "bbb.org",
+          "title": "BBB: House Cleaning Clemson"
+        },
+        {
+          "pos": 10,
+          "domain": "bbb.org",
+          "title": "BBB: House Cleaning Pickens"
         }
       ],
       "competitors": [
@@ -1725,12 +1796,12 @@
           "name": "Cris House Cleaning"
         },
         {
-          "pos": 4,
+          "pos": 3,
           "domain": "manta.com",
           "name": "SNP 365 Cleaners"
         }
       ],
-      "tip": "Concorrentes locais pequenos (JL's, Cris House Cleaning) sem avaliações visíveis; destacar nota 5,0 do Google, preço inicial e orçamento grátis na página de Powdersville.",
+      "tip": "Resultados fracos e espalhados (Easley, Pelzer, Clemson). Uma página de Powdersville com serviços, FAQ e áreas vizinhas pode ocupar esse espaço.",
       "error": null
     },
     "tryon-nc": {
@@ -1763,19 +1834,19 @@
     "piedmont-sc": {
       "city": "Piedmont, SC",
       "query": "house cleaning Piedmont SC",
-      "checkedAt": "2026-12-05T18:50:00Z",
+      "checkedAt": "2026-12-06T15:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Piedmont"
+          "title": "Care.com: house cleaning Piedmont SC"
         },
         {
           "pos": 2,
           "domain": "match.angi.com",
-          "title": "Angi: House Cleaning Piedmont"
+          "title": "Angi: House Cleaning Services Piedmont"
         },
         {
           "pos": 3,
@@ -1786,10 +1857,46 @@
           "pos": 4,
           "domain": "homeadvisor.com",
           "title": "HomeAdvisor: house cleaning Piedmont"
+        },
+        {
+          "pos": 5,
+          "domain": "match.angi.com",
+          "title": "Angi: Cleaning Services Piedmont"
+        },
+        {
+          "pos": 6,
+          "domain": "care.com",
+          "title": "Care.com: housekeeping Piedmont"
+        },
+        {
+          "pos": 7,
+          "domain": "care.com",
+          "title": "Care.com: cleaning lady Piedmont"
+        },
+        {
+          "pos": 8,
+          "domain": "angi.com",
+          "title": "Angi: cleaning Piedmont"
+        },
+        {
+          "pos": 9,
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: Maid Service Piedmont"
+        },
+        {
+          "pos": 10,
+          "domain": "thumbtack.com",
+          "title": "Thumbtack: Over Moon Residential Solutions"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios no topo; na página de Piedmont, destacar orçamento grátis, preço inicial e avaliações do Google.",
+      "competitors": [
+        {
+          "pos": 10,
+          "domain": "thumbtack.com",
+          "name": "Over Moon Residential Solutions"
+        }
+      ],
+      "tip": "Diretórios no topo; um concorrente local aparece na Thumbtack (verificado por antecedentes). Mostrar 'equipe verificada' e orçamento grátis na página de Piedmont.",
       "error": null
     },
     "pauline-sc": {
@@ -1857,14 +1964,14 @@
     "saluda-nc": {
       "city": "Saluda, NC",
       "query": "house cleaning Saluda NC",
-      "checkedAt": "2026-12-05T18:50:00Z",
+      "checkedAt": "2026-12-06T15:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Saluda"
+          "title": "Care.com: house cleaning Saluda NC"
         },
         {
           "pos": 2,
@@ -1873,23 +1980,53 @@
         },
         {
           "pos": 3,
+          "domain": "care.com",
+          "title": "Care.com: housekeepers Saluda (page 3)"
+        },
+        {
+          "pos": 4,
+          "domain": "care.com",
+          "title": "Care.com: housekeeping Saluda"
+        },
+        {
+          "pos": 5,
           "domain": "maidpro.com",
           "title": "MaidPro Saluda, NC"
         },
         {
-          "pos": 4,
+          "pos": 6,
           "domain": "homeadvisor.com",
           "title": "HomeAdvisor: house cleaning Saluda"
+        },
+        {
+          "pos": 7,
+          "domain": "angi.com",
+          "title": "Angi: Cleaning Maid Services Mill Spring"
+        },
+        {
+          "pos": 8,
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: House Cleaning Saluda"
+        },
+        {
+          "pos": 9,
+          "domain": "care.com",
+          "title": "Care.com: cleaning lady Saluda"
+        },
+        {
+          "pos": 10,
+          "domain": "care.com",
+          "title": "Care.com: housekeeping Saluda (page 2)"
         }
       ],
       "competitors": [
         {
-          "pos": 3,
+          "pos": 5,
           "domain": "maidpro.com",
           "name": "MaidPro Saluda, NC"
         }
       ],
-      "tip": "MaidPro (franquia de Hendersonville) é a única empresa de limpeza no topo; na página de Saluda, destacar atendimento local de equipe pequena, orçamento grátis e avaliações.",
+      "tip": "A franquia MaidPro tem página própria para Saluda. Destacar atendimento local, avaliações e orçamento grátis na página de Saluda.",
       "error": null
     },
     "columbus-nc": {
@@ -2296,7 +2433,7 @@
     "flat-rock-nc": {
       "city": "Flat Rock, NC",
       "query": "house cleaning Flat Rock NC",
-      "checkedAt": "2026-12-05T15:45:00Z",
+      "checkedAt": "2026-12-06T15:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2354,16 +2491,16 @@
       "competitors": [
         {
           "pos": null,
-          "domain": "homeadvisor.com",
-          "name": "HeyMaid"
+          "domain": "n/d",
+          "name": "SunRiver Maids"
         },
         {
           "pos": null,
-          "domain": "care.com",
-          "name": "SunRiver Maids"
+          "domain": "n/d",
+          "name": "HeyMaid"
         }
       ],
-      "tip": "Care.com domina Flat Rock e o Care mostra preço médio por hora; destacar na página de Flat Rock a faixa de preço da Perfect Services e a proximidade com Hendersonville e Tryon.",
+      "tip": "Só diretórios aparecem; empresas locais citadas (SunRiver Maids, HeyMaid) aparecem em listagens. Reforçar a página de Flat Rock com serviços, preço de orçamento grátis e avaliações do Google.",
       "error": null
     },
     "williamston-sc": {
@@ -2431,14 +2568,14 @@
     "pacolet-sc": {
       "city": "Pacolet, SC",
       "query": "house cleaning Pacolet SC",
-      "checkedAt": "2026-12-05T18:50:00Z",
+      "checkedAt": "2026-12-06T15:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaners in Pacolet"
+          "title": "Care.com: house cleaning Pacolet SC"
         },
         {
           "pos": 2,
@@ -2447,12 +2584,47 @@
         },
         {
           "pos": 3,
+          "domain": "care.com",
+          "title": "Care.com: housekeepers Pacolet"
+        },
+        {
+          "pos": 4,
+          "domain": "angi.com",
+          "title": "Angi: cleaning Pacolet"
+        },
+        {
+          "pos": 5,
           "domain": "bbb.org",
-          "title": "BBB: Pacolet"
+          "title": "BBB: janitor Pacolet"
+        },
+        {
+          "pos": 6,
+          "domain": "care.com",
+          "title": "Care.com: housekeeping Pacolet"
+        },
+        {
+          "pos": 7,
+          "domain": "care.com",
+          "title": "Care.com: cleaning lady Pacolet"
+        },
+        {
+          "pos": 8,
+          "domain": "bbb.org",
+          "title": "BBB: Maid Service Pacolet"
+        },
+        {
+          "pos": 9,
+          "domain": "bbb.org",
+          "title": "BBB: Wall Cleaning Pacolet"
+        },
+        {
+          "pos": 10,
+          "domain": "bbb.org",
+          "title": "BBB: Clean Up Services Pacolet"
         }
       ],
       "competitors": [],
-      "tip": "Topo só com diretórios (Care.com, Angi, BBB); mostrar na página de Pacolet preço inicial, avaliações e que a equipe atende a cidade, para se destacar.",
+      "tip": "Pouca concorrência local: só diretórios. Boa chance de aparecer com a página de Pacolet bem completa (serviços, FAQ e atendimento de Spartanburg).",
       "error": null
     },
     "pickens-sc": {
