@@ -478,7 +478,9 @@ function buildCityService(city, svc) {
   const core = !site.coreCities || site.coreCities.includes(city.slug);
   write(`areas/${city.slug}/${svc.slug}/index.html`, layout({
     robots: core ? '' : 'noindex, follow',
-    title: coreHouse ? `House Cleaning Services in ${city.full} | Free Estimate, 5★` : `${titleKw} ${city.full} | ${pick(['Free In-Home Estimate', '5★ Google Reviews', 'Brazilian Detail, 5★'], seed)} | Perfect Services`,
+    // Long city names (Greenville, Spartanburg, Simpsonville) pass 60 characters with ", 5★" and fitTitle would drop the
+    // whole suffix, losing the free-estimate promise on the pages with the most impressions. Keep "Free Estimate" then.
+    title: coreHouse ? (`House Cleaning Services in ${city.full} | Free Estimate, 5★`.length <= TITLE_MAX ? `House Cleaning Services in ${city.full} | Free Estimate, 5★` : `House Cleaning Services in ${city.full} | Free Estimate`) :`${titleKw} ${city.full} | ${pick(['Free In-Home Estimate', '5★ Google Reviews', 'Brazilian Detail, 5★'], seed)} | Perfect Services`,
     description: fitDescParts(`${svc.short} in ${city.full}, ${STARS}.`, PITCH[svc.slug], `Free in-home estimate: ${TEL}.`, `Free estimate, no commitment.`),
     canonical: cityServiceUrl(city, svc), image: imgs[0], current: 'areas',
     jsonld: [{ '@type': 'Service', name: `${svc.name} in ${city.full}`, serviceType: svc.name, description: svc.summary, provider: BUSINESS, areaServed: { '@type': 'City', name: city.full }, url: `${D}${cityServiceUrl(city, svc)}` }, crumbsLD(items), faqLD(faqs)],
