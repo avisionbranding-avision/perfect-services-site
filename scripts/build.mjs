@@ -299,7 +299,7 @@ function buildServices() {
     canonical: '/services/', current: 'services', jsonld: [crumbsLD(items)],
     body: `<section class="page-hero"><div class="wrap">${crumbs(items)}<span class="tag">Every clean starts with the details</span><h1>House cleaning services in Greer and the Upstate</h1><p class="sub">From weekly maid service to post-construction cleanup, every service follows the same room-by-room checklist and the Brazilian detail-first method.</p></div></section>
 <section class="lp"><div class="wrap"><div class="cards">${services.map((s) => svcCard(s, serviceUrl(s))).join('')}</div></div></section>
-<section class="lp alt"><div class="wrap"><h2>Find your city</h2>${cityLinks(cities, cityUrl, (c) => `House cleaning ${esc(c.full)}`)}</div></section>
+<section class="lp alt"><div class="wrap"><h2>Find your city</h2>${cityLinks(cities, cityUrl, (c) => `Cleaning services ${esc(c.full)}`)}</div></section>
 <section class="lp"><div class="wrap">${cta()}</div></section>`,
   }), { priority: 0.8 });
 
@@ -336,7 +336,7 @@ function buildAreas() {
     body: `<section class="page-hero"><div class="wrap">${crumbs(items)}<span class="tag">Within 30 miles of Greer</span><h1>House cleaning in ${cities.length} Upstate communities</h1><p class="sub">Based in Greer, SC, Perfect Services cleans homes and businesses across Greenville, Spartanburg, Pickens, Anderson and Laurens counties${site.includeNorthCarolina ? ', plus nearby Polk and Henderson counties in North Carolina' : ''}.</p></div></section>
 <section class="lp"><div class="wrap">${groups.map(([a, b]) => {
       const g = cities.filter((c) => c.dist >= a && c.dist < b);
-      return g.length ? `<div class="dist-group"><h2>${a === 0 ? 'Within 10 miles' : `${a}–${b - 1} miles`} of Greer</h2>${cityLinks(g, cityUrl, (c) => `House cleaning ${esc(c.full)}`)}</div>` : '';
+      return g.length ? `<div class="dist-group"><h2>${a === 0 ? 'Within 10 miles' : `${a}–${b - 1} miles`} of Greer</h2>${cityLinks(g, cityUrl, (c) => `Cleaning services ${esc(c.full)}`)}</div>` : '';
     }).join('')}</div></section>
 <section class="lp alt"><div class="wrap">${cta()}</div></section>`,
   }), { priority: 0.8 });
@@ -348,17 +348,17 @@ function buildAreas() {
     const rel = relatedPosts({ city });
     const imgs = shuffle(services.flatMap((s) => s.images.slice(0, 2)).filter((v, i, a) => a.indexOf(v) === i), seed).slice(0, 4);
     write(`areas/${city.slug}/index.html`, layout({
-      title: city.isBase ? `Greer, SC House Cleaning & Maid Service | Free Estimate` : `House Cleaning ${city.full} | Free Estimate, 5★ Reviews | Perfect Services`,
-      description: fitDescParts(`House cleaning in ${city.full}, ${STARS}.`, `We hand-wipe every corner and bring all supplies.`, `Free in-home estimate: call or text ${TEL}.`, `Free in-home estimate, no commitment.`),
+      title: `Cleaning Services in ${city.full} | Free Estimate, 5★`,
+      description: fitDescParts(`Cleaning services in ${city.full}, ${STARS}.`, `House, deep, move-out and office cleaning. We bring all supplies.`, `Free in-home estimate: call or text ${TEL}.`, `Free in-home estimate, no commitment.`),
       canonical: cityUrl(city), image: imgs[0], current: 'areas',
-      jsonld: [{ '@type': 'Service', name: `House cleaning in ${city.full}`, serviceType: 'House cleaning', provider: BUSINESS, areaServed: { '@type': 'City', name: city.full }, url: `${D}${cityUrl(city)}` }, crumbsLD(items2), faqLD(faqs)],
-      body: `<section class="page-hero"><div class="wrap">${crumbs(items2)}<span class="tag">${city.isBase ? 'Our home base' : `${city.distRound} miles from Greer`}</span><h1>House cleaning in ${esc(city.full)}</h1><p class="sub">Brazilian-style house cleaning, maid service and commercial cleaning for homes and businesses in ${esc(city.name)}. Every corner, every visit.</p><ul class="facts"><li>${esc(city.county)}</li><li>ZIP ${esc(city.zips.join(', '))}</li><li>Free in-home estimate</li></ul><div class="hero-actions"><a class="btn btn-white" href="/#estimate">Get my free estimate</a></div></div></section>
-<section class="lp"><div class="wrap cols"><div class="prose"><p>${esc(localParagraph(city, null, seed))}</p><p>${esc(pick(services[0].intro, seed))}</p><h2>Cleaning services in ${esc(city.name)}</h2><p>Choose the service that fits your home or business. Each one has its own checklist, price factors and answers for ${esc(city.name)} clients.</p></div>
+      jsonld: [{ '@type': 'Service', name: `Cleaning services in ${city.full}`, serviceType: 'Cleaning services', provider: BUSINESS, areaServed: { '@type': 'City', name: city.full }, url: `${D}${cityUrl(city)}` }, crumbsLD(items2), faqLD(faqs)],
+      body: `<section class="page-hero"><div class="wrap">${crumbs(items2)}<span class="tag">${city.isBase ? 'Our home base' : `${city.distRound} miles from Greer`}</span><h1>Cleaning services in ${esc(city.full)}</h1><p class="sub">Brazilian-style house cleaning, maid service and commercial cleaning for homes and businesses in ${esc(city.name)}. Every corner, every visit.</p><ul class="facts"><li>${esc(city.county)}</li><li>ZIP ${esc(city.zips.join(', '))}</li><li>Free in-home estimate</li></ul><div class="hero-actions"><a class="btn btn-white" href="/#estimate">Get my free estimate</a></div></div></section>
+<section class="lp"><div class="wrap cols"><div class="prose"><p>${esc(localParagraph(city, null, seed))}</p>${isCore(city) ? `<p>For regular cleaning of your home, see our <a href="${cityServiceUrl(city, services[0])}">house cleaning services in ${esc(city.full)}</a>. This page lists every cleaning service we offer in ${esc(city.name)}.</p>` : ''}<p>${esc(pick(services[0].intro, seed))}</p><h2>Cleaning services in ${esc(city.name)}</h2><p>Choose the service that fits your home or business. Each one has its own checklist, price factors and answers for ${esc(city.name)} clients.</p></div>
 <aside class="side-facts"><h3>${esc(city.full)} service area</h3>${cityFacts(city)}<div class="map-box"><iframe title="Map of ${esc(city.full)}" loading="lazy" src="https://maps.google.com/maps?q=${encodeURIComponent(city.full)}&z=12&output=embed"></iframe></div><a class="btn btn-blue" href="/#estimate">Get my free estimate</a></aside></div>
 <div class="wrap"><div class="cards">${services.map((s) => svcCard(s, cityServiceUrl(city, s), city)).join('')}</div></div></section>
 ${isCore(city) ? `${teamBlock(city, seed)}\n` : ''}<section class="lp alt"><div class="wrap"><h2>Homes we clean around ${esc(city.name)}</h2>${gallery(imgs, null, city, seed)}</div></section>
-<section class="lp"><div class="wrap prose">${faqHTML(faqs, `House cleaning FAQ: ${city.full}`)}${faqMore()}</div></section>
-<section class="lp alt"><div class="wrap"><h2>Nearby areas we serve</h2>${cityLinks(nearby(city, 9), cityUrl, (c) => `House cleaning ${esc(c.full)}`)}</div></section>
+<section class="lp"><div class="wrap prose">${faqHTML(faqs, `Cleaning FAQ: ${city.full}`)}${faqMore()}</div></section>
+<section class="lp alt"><div class="wrap"><h2>Nearby areas we serve</h2>${cityLinks(nearby(city, 9), cityUrl, (c) => `Cleaning services ${esc(c.full)}`)}</div></section>
 <section class="related"><div class="wrap"><h2>Cleaning guides for ${esc(city.name)}</h2><div class="post-grid">${rel.map(postCard).join('')}</div><p style="margin-top:24px"><a class="blue-link" href="${cityBlogUrl(city)}">See the ${esc(city.name)} cleaning blog →</a></p></div></section>
 <section class="lp"><div class="wrap">${cta(city)}</div></section>`,
     }), { priority: city.dist < 15 ? 0.8 : 0.7 });
