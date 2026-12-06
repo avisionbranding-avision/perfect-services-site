@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:45:00Z",
+  "updatedAt": "2026-12-06T06:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -326,43 +326,84 @@
     "wellford-sc": {
       "city": "Wellford, SC",
       "query": "house cleaning Wellford SC",
-      "checkedAt": "2026-12-05T09:45:00Z",
+      "checkedAt": "2026-12-06T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "angi.com",
-          "title": "Angi: house cleaning Wellford"
+          "domain": "local.yahoo.com",
+          "title": "House Cleaning in Wellford, SC"
         },
         {
           "pos": 2,
-          "domain": "care.com",
-          "title": "Care.com: house cleaning Wellford, SC"
+          "domain": "angi.com",
+          "title": "Top 10 Best House cleaners in Wellford, SC"
         },
         {
           "pos": 3,
-          "domain": "angi.com",
-          "title": "Angi: cleaning Wellford"
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Wellford, SC"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping Wellford"
+          "domain": "mollymaid.com",
+          "title": "Apartment and Condo Cleaning Services in Wellford, SC"
         },
         {
           "pos": 5,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Wellford"
+          "domain": "yelp.com",
+          "title": "Home Cleaning near Wellford, SC"
         },
         {
           "pos": 6,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: maid services Wellford"
+          "domain": "mollymaid.com",
+          "title": "Move-In and Move-Out Cleaning in Wellford"
+        },
+        {
+          "pos": 7,
+          "domain": "myhomet.com",
+          "title": "House Cleaning in Wellford, South Carolina"
+        },
+        {
+          "pos": 8,
+          "domain": "milanamaid.com",
+          "title": "Cleaning Services in Wellford, SC"
+        },
+        {
+          "pos": 9,
+          "domain": "nestlyhomeservices.com",
+          "title": "Wellford, SC House Cleaning"
+        },
+        {
+          "pos": 10,
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Wellford, SC"
         }
       ],
-      "competitors": [],
-      "tip": "Os resultados mostram nota e número de avaliações (Angi, HomeAdvisor); destacar nossa nota do Google e avaliações reais na página de Wellford.",
+      "competitors": [
+        {
+          "pos": 3,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
+        },
+        {
+          "pos": 8,
+          "domain": "milanamaid.com",
+          "name": "Milana Maid"
+        },
+        {
+          "pos": 9,
+          "domain": "nestlyhomeservices.com",
+          "name": "Nestly"
+        },
+        {
+          "pos": 10,
+          "domain": "homeglowcleaningservices.com",
+          "name": "Home Glow Cleaning Services"
+        }
+      ],
+      "tip": "Molly Maid ocupa 3 posições e vários concorrentes mostram preço inicial; na página de Wellford, destacar orçamento grátis em casa, páginas por serviço (mudança, apartamento) e a nota do Google.",
       "error": null
     },
     "startex-sc": {
@@ -716,127 +757,240 @@
     "mauldin-sc": {
       "city": "Mauldin, SC",
       "query": "house cleaning Mauldin SC",
-      "checkedAt": "2026-12-05T09:45:00Z",
+      "checkedAt": "2026-12-06T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "Care.com: house cleaning Mauldin, SC"
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Mauldin, SC"
         },
         {
           "pos": 2,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: cleaning one time service Mauldin"
+          "domain": "yelp.com",
+          "title": "Top 10 Best House Cleaning Services in Mauldin, SC"
         },
         {
           "pos": 3,
-          "domain": "match.angi.com",
-          "title": "Angi: house cleaning services Mauldin"
+          "domain": "yelp.com",
+          "title": "Best 10 Home Cleaning in Mauldin, SC"
         },
         {
           "pos": 4,
-          "domain": "thumbtack.com",
-          "title": "Thumbtack: 13 house cleaners Mauldin"
+          "domain": "mollymaid.com",
+          "title": "Apartment and Condo Cleaning Services in Mauldin, SC"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Mauldin"
+          "domain": "busybeezcleaning.com",
+          "title": "House Cleaning Services in Mauldin, SC"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping Mauldin"
+          "domain": "acstandardcleaning.com",
+          "title": "AC Standard Cleaning"
+        },
+        {
+          "pos": 7,
+          "domain": "en.wikipedia.org",
+          "title": "Mauldin House"
+        },
+        {
+          "pos": 8,
+          "domain": "mymopps.com",
+          "title": "Professional Home Cleaning in Mauldin SC - MyMopps"
+        },
+        {
+          "pos": 9,
+          "domain": "upstatedreamcleaners.com",
+          "title": "Cleaning Services in Mauldin, SC"
+        },
+        {
+          "pos": 10,
+          "domain": "en.wikipedia.org",
+          "title": "Hagood-Mauldin House"
         }
       ],
-      "competitors": [],
-      "tip": "Thumbtack e Angi mostram quantidade de profissionais e notas; na página de Mauldin, mostrar nota do Google, serviços e botão de orçamento no topo.",
+      "competitors": [
+        {
+          "pos": 1,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
+        },
+        {
+          "pos": 5,
+          "domain": "busybeezcleaning.com",
+          "name": "Busy Beez Cleaning"
+        },
+        {
+          "pos": 6,
+          "domain": "acstandardcleaning.com",
+          "name": "AC Standard Cleaning"
+        },
+        {
+          "pos": 8,
+          "domain": "mymopps.com",
+          "name": "Mopps Cleaning Company"
+        },
+        {
+          "pos": 9,
+          "domain": "upstatedreamcleaners.com",
+          "name": "Upstate Dream Clean"
+        }
+      ],
+      "tip": "Molly Maid e Busy Beez têm página própria de Mauldin; reforçar a nossa com FAQ, serviços disponíveis (limpeza profunda, mudança) e a nota do Google para competir com as franquias.",
       "error": null
     },
     "travelers-rest-sc": {
       "city": "Travelers Rest, SC",
       "query": "house cleaning Travelers Rest SC",
-      "checkedAt": "2026-12-05T09:45:00Z",
+      "checkedAt": "2026-12-06T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Travelers Rest, SC"
+          "title": "House Cleaning Services in Travelers Rest, SC"
         },
         {
           "pos": 2,
-          "domain": "bbb.org",
-          "title": "BBB: house cleaning Travelers Rest"
+          "domain": "servpro.com",
+          "title": "Travelers Rest Fire and Water Damage Restoration and Cleaning Services"
         },
         {
           "pos": 3,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping Travelers Rest"
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Travelers Rest, South Carolina"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping page 2"
+          "domain": "yelp.com",
+          "title": "Home cleaning near Travelers Rest, SC"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Travelers Rest"
+          "domain": "yelp.com",
+          "title": "Home cleaning near Travelers Rest, SC 29690"
         },
         {
           "pos": 6,
-          "domain": "bbb.org",
-          "title": "BBB: cleaning services Travelers Rest"
+          "domain": "housekeeper.com",
+          "title": "Experienced Housekeeper in Travelers Rest, SC"
+        },
+        {
+          "pos": 7,
+          "domain": "gototalcarecleaning.com",
+          "title": "House Cleaning Travelers Rest, SC"
+        },
+        {
+          "pos": 8,
+          "domain": "gototalcarecleaning.com",
+          "title": "House Cleaning in Travelers Rest Historic"
+        },
+        {
+          "pos": 9,
+          "domain": "busybeezcleaning.com",
+          "title": "Cleaning Services Greenville SC"
+        },
+        {
+          "pos": 10,
+          "domain": "spotlessmagicworld.com",
+          "title": "Cleaning Services in Travelers Rest, SC"
         }
       ],
-      "competitors": [],
-      "tip": "Care.com e BBB dominam; criar o perfil no BBB e ligar a página de Travelers Rest a ele e ao nosso perfil do Google.",
+      "competitors": [
+        {
+          "pos": 3,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
+        },
+        {
+          "pos": 7,
+          "domain": "gototalcarecleaning.com",
+          "name": "TotalCare"
+        },
+        {
+          "pos": 9,
+          "domain": "busybeezcleaning.com",
+          "name": "Busy Beez Cleaning"
+        },
+        {
+          "pos": 10,
+          "domain": "spotlessmagicworld.com",
+          "name": "Spotless Magic"
+        }
+      ],
+      "tip": "TotalCare mostra preço inicial por visita e Spotless Magic cita aluguel de temporada; destacar na página de Travelers Rest o orçamento grátis, limpeza de Airbnb e a nota do Google.",
       "error": null
     },
     "campobello-sc": {
       "city": "Campobello, SC",
       "query": "house cleaning Campobello SC",
-      "checkedAt": "2026-12-05T09:45:00Z",
+      "checkedAt": "2026-12-06T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Campobello, SC"
+          "title": "House Cleaning Services in Campobello, SC"
         },
         {
           "pos": 2,
-          "domain": "angi.com",
-          "title": "Angi: house cleaning Campobello"
+          "domain": "servpro.com",
+          "title": "Campobello Fire and Water Damage Restoration and Cleaning Services"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: cleaning one time service Campobello"
+          "title": "Top-Rated Cleaning & Maid Services Experts in Campobello, SC"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping Campobello"
+          "domain": "homeaglow.com",
+          "title": "Housekeeping Services in Campobello, SC"
         },
         {
           "pos": 5,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning services Campobello"
+          "domain": "yelp.com",
+          "title": "Home Cleaning in Campobello, SC 29322"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Campobello"
+          "domain": "yelp.com",
+          "title": "Home Cleaning near Campobello, SC"
+        },
+        {
+          "pos": 7,
+          "domain": "homeaglow.com",
+          "title": "Deep Cleaning Services in Campobello, SC"
+        },
+        {
+          "pos": 8,
+          "domain": "housekeeper.com",
+          "title": "Find Housekeepers in Campobello, South Carolina"
+        },
+        {
+          "pos": 9,
+          "domain": "aquaprosw.com",
+          "title": "Campobello Exterior Cleaning"
+        },
+        {
+          "pos": 10,
+          "domain": "childerspressurewashing.com",
+          "title": "Campobello SC"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios no topo; página de Campobello deve citar o tipo de limpeza (mudança, pós-obra) e a proximidade com Greer.",
+      "competitors": [
+        {
+          "pos": 4,
+          "domain": "homeaglow.com",
+          "name": "Homeaglow"
+        }
+      ],
+      "tip": "Quase só diretórios e apps; nenhuma empresa local com página própria de limpeza residencial. Boa chance: página de Campobello com orçamento grátis, FAQ e nota do Google.",
       "error": null
     },
     "moore-sc": {
@@ -1940,127 +2094,153 @@
     },
     "pelzer-sc": {
       "city": "Pelzer, SC",
-      "query": "house cleaning Pelzer, SC",
-      "checkedAt": "2026-12-05T06:45:00Z",
+      "query": "house cleaning Pelzer SC",
+      "checkedAt": "2026-12-06T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "House cleaning Pelzer SC"
+          "domain": "local.yahoo.com",
+          "title": "KO Professional Cleaners in Pelzer, SC"
         },
         {
           "pos": 2,
-          "domain": "bbb.org",
-          "title": "House Cleaning Pelzer"
+          "domain": "angi.com",
+          "title": "Top 10 Best House cleaners in Pelzer, SC"
         },
         {
           "pos": 3,
-          "domain": "angi.com",
-          "title": "house cleaning (Pelzer)"
+          "domain": "nextdoor.com",
+          "title": "Conscious Cleaning - Pelzer, SC - Nextdoor"
         },
         {
           "pos": 4,
-          "domain": "angi.com",
-          "title": "Cleaning Services Pelzer"
+          "domain": "yelp.com",
+          "title": "Home cleaning near Pelzer, SC 29669"
         },
         {
           "pos": 5,
-          "domain": "angi.com",
-          "title": "Maid Service Pelzer"
+          "domain": "greencleanville.com",
+          "title": "Recurring House Cleaning in Pelzer, SC"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Housekeepers Pelzer SC"
+          "domain": "thecleanestroom.com",
+          "title": "2 Best House Cleaning & Maid Services in Pelzer, SC"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Cleaning lady Pelzer SC p2"
+          "domain": "greencleanville.com",
+          "title": "Deep Cleaning in Pelzer, SC"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Housekeepers Pelzer SC p3"
+          "domain": "azaleacleaningco.com",
+          "title": "House Cleaning Simpsonville, House Cleaner Azalea Cleaning Co"
         },
         {
           "pos": 9,
-          "domain": "homeadvisor.com",
-          "title": "house cleaning Pelzer SC"
+          "domain": "greencleanville.com",
+          "title": "Green Cleanville"
         },
         {
           "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "Range Hood Clean Pelzer"
+          "domain": "brite-star-cleaning-llc.amp.pr",
+          "title": "Brite Star Cleaning LLC"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios no topo, sem empresa local de limpeza; a página de Pelzer pode ganhar com preço inicial, FAQ e menção às cidades vizinhas (Piedmont, Williamston).",
+      "competitors": [
+        {
+          "pos": 5,
+          "domain": "greencleanville.com",
+          "name": "Green Cleanville"
+        },
+        {
+          "pos": 8,
+          "domain": "azaleacleaningco.com",
+          "name": "Azalea Cleaning Co"
+        },
+        {
+          "pos": 10,
+          "domain": "brite-star-cleaning-llc.amp.pr",
+          "name": "Brite Star Cleaning LLC"
+        },
+        {
+          "pos": 1,
+          "domain": "local.yahoo.com",
+          "name": "KO Professional Cleaners"
+        }
+      ],
+      "tip": "Só diretórios e 3 empresas pequenas no topo, sem preço nem nota na busca; criar na página de Pelzer um bloco com orçamento grátis em casa, área atendida (Greer fica perto) e a nota do Google.",
       "error": null
     },
     "cowpens-sc": {
       "city": "Cowpens, SC",
-      "query": "house cleaning Cowpens, SC",
-      "checkedAt": "2026-12-05T06:45:00Z",
+      "query": "house cleaning Cowpens SC",
+      "checkedAt": "2026-12-06T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "house cleaning (Cowpens)"
+          "title": "10 Best House cleaners in Cowpens, SC"
         },
         {
           "pos": 2,
-          "domain": "care.com",
-          "title": "House cleaning Cowpens SC"
+          "domain": "local.yahoo.com",
+          "title": "Happy House Cleaning in Cowpens, SC"
         },
         {
           "pos": 3,
-          "domain": "care.com",
-          "title": "Housekeepers Cowpens SC"
+          "domain": "servpro.com",
+          "title": "Cowpens Fire and Water Damage Restoration and Cleaning Services"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Cleaning lady Cowpens SC"
+          "domain": "yelp.com",
+          "title": "Home cleaning near Cowpens, SC 29330"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Move-out cleaning Cowpens SC"
+          "domain": "housekeeper.com",
+          "title": "Professional House Cleaning Provider in Cowpens"
         },
         {
           "pos": 6,
-          "domain": "angi.com",
-          "title": "Cleaning Cowpens"
+          "domain": "housekeeper.com",
+          "title": "Careful Housekeeping Service in Cowpens"
         },
         {
           "pos": 7,
-          "domain": "instaservice.com",
-          "title": "House cleaning 3 bed 2 bath"
+          "domain": "castle-keepers.com",
+          "title": "Best House Cleaning Services in Cowpens, SC"
         },
         {
           "pos": 8,
-          "domain": "bbb.org",
-          "title": "Home Maintenance Cowpens"
+          "domain": "housekeeper.com",
+          "title": "Top Independent Cleaners & Housekeepers in Cowpens"
         },
         {
           "pos": 9,
-          "domain": "homeadvisor.com",
-          "title": "Cleaning one time service"
+          "domain": "housekeeper.com",
+          "title": "Cowpens, SC Housekeeper - $18/hr"
         }
       ],
       "competitors": [
         {
           "pos": 7,
-          "domain": "instaservice.com",
-          "name": "InstaService"
+          "domain": "castle-keepers.com",
+          "name": "Castle Keepers House Cleaning of Cowpens"
+        },
+        {
+          "pos": 2,
+          "domain": "local.yahoo.com",
+          "name": "Happy House Cleaning"
         }
       ],
-      "tip": "O topo é só de diretórios (Angi, Care.com) e quase nenhuma empresa local; reforçar a página de Cowpens com preço inicial, avaliações e orçamento grátis para ocupar o espaço.",
+      "tip": "Só uma franquia (Castle Keepers) com página própria; o resto são diretórios e diaristas. Dá para subir com uma página de Cowpens com orçamento grátis, serviços e avaliações do Google.",
       "error": null
     },
     "chesnee-sc": {
