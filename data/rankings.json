@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:45:00Z",
+  "updatedAt": "2026-12-06T00:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -78,63 +78,63 @@
     "taylors-sc": {
       "city": "Taylors, SC",
       "query": "house cleaning Taylors SC",
-      "checkedAt": "2026-12-05T03:45:00Z",
+      "checkedAt": "2026-12-06T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com Taylors SC"
+          "title": "House cleaning Taylors SC"
         },
         {
           "pos": 2,
           "domain": "bbb.org",
-          "title": "BBB house cleaning Taylors"
+          "title": "Showing: 1,238 results for House Cleaning"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi Taylors cleaning"
+          "title": "cleaning"
         },
         {
           "pos": 4,
-          "domain": "match.angi.com",
-          "title": "Angi match house cleaning Taylors"
+          "domain": "angi.com",
+          "title": "house cleaning"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi house cleaning Taylors"
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com Taylors"
+          "title": "Housekeeping Taylors SC"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com cleaning lady Taylors"
+          "title": "Cleaning lady Taylors SC"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com Taylors page 3"
+          "domain": "homeadvisor.com",
+          "title": "Walls Ceilings Clean"
         },
         {
           "pos": 9,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor Taylors"
+          "domain": "care.com",
+          "title": "Cleaning lady Taylors SC page 2"
         },
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Care.com Taylors page 2"
+          "title": "Housekeeping Taylors SC page 2"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios no topo (Care.com, BBB, Angi); empresas como HomeMaid e Molly Maid aparecem nas listas do BBB. Dar à página de Taylors preço inicial, avaliações e um bloco de perguntas para competir com os diretórios.",
+      "tip": "Só diretórios no topo (Care.com, BBB, Angi); a página de Taylors pode mostrar preço por hora, avaliações e FAQ para competir.",
       "error": null
     },
     "duncan-sc": {
@@ -431,44 +431,44 @@
     "reidville-sc": {
       "city": "Reidville, SC",
       "query": "house cleaning Reidville SC",
-      "checkedAt": "2026-12-05T03:45:00Z",
+      "checkedAt": "2026-12-06T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi house cleaning Reidville"
+          "title": "house cleaning"
         },
         {
           "pos": 2,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor house cleaning Reidville"
+          "title": "house cleaning Reidville SC"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor Dryer Vent Clean"
+          "title": "Dryer Vent Clean"
         },
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor powerwashing Reidville"
+          "title": "powerwashing"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor Post Construction Clean up"
+          "title": "Post Construction Clean up"
         },
         {
           "pos": 6,
           "domain": "instaservice.com",
-          "title": "InstaService Reidville bedroom cleaning"
+          "title": "Redefining Bedroom Cleaning Standards in Reidville, South Carolina"
         },
         {
           "pos": 7,
           "domain": "merrymaids.com",
-          "title": "Merry Maids Spartanburg area"
+          "title": "Merry Maids of Spartanburg area"
         },
         {
           "pos": 8,
@@ -478,94 +478,89 @@
         {
           "pos": 9,
           "domain": "angi.com",
-          "title": "A Little House Cleaning Service (Angi)"
+          "title": "A Little House Cleaning Service"
         },
         {
           "pos": 10,
-          "domain": "bbb.org",
-          "title": "BBB house cleaning Taylors"
+          "domain": "maidpro.com",
+          "title": "MaidPro Greer, SC"
         }
       ],
       "competitors": [
         {
           "pos": 7,
           "domain": "merrymaids.com",
-          "name": "Merry Maids of Spartanburg"
+          "name": "Merry Maids (Spartanburg/Moore)"
         },
         {
-          "pos": 9,
-          "domain": "angi.com",
-          "name": "A Little House Cleaning Service"
-        },
-        {
-          "pos": 11,
+          "pos": 10,
           "domain": "maidpro.com",
-          "name": "MaidPro Greer"
+          "name": "MaidPro Greer (4,8 estrelas, 161 avaliações segundo a busca)"
         }
       ],
-      "tip": "Franquias (Merry Maids, MaidPro Greer) aparecem com nota e avaliações; destacar na página de Reidville a proximidade com Greer, a nota do Google e preço inicial.",
+      "tip": "Franquias (Merry Maids, MaidPro) aparecem junto com diretórios; a página de Reidville pode destacar atendimento local, nota do Google e FAQ para diferenciar das franquias.",
       "error": null
     },
     "five-forks-sc": {
       "city": "Five Forks, SC",
       "query": "house cleaning Five Forks SC",
-      "checkedAt": "2026-12-05T03:45:00Z",
+      "checkedAt": "2026-12-06T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi house cleaning Fork SC"
+          "title": "house cleaning (Fork, SC)"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi cleaning Fork SC"
+          "title": "cleaning (Fork, SC)"
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "BBB maid service Fork"
+          "title": "maid service (Fork, SC)"
         },
         {
           "pos": 4,
           "domain": "goloadup.com",
-          "title": "LoadUp Five Forks property cleanup"
+          "title": "Five Forks Property Cleanup"
         },
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "BBB house cleaning Five Points"
+          "title": "house cleaning (Five Points, SC)"
         },
         {
           "pos": 6,
           "domain": "angi.com",
-          "title": "Angi Conestee"
+          "title": "house cleaning (Conestee)"
         },
         {
           "pos": 7,
           "domain": "angi.com",
-          "title": "Angi Fairforest"
+          "title": "house cleaning (Fairforest)"
         },
         {
           "pos": 8,
           "domain": "angi.com",
-          "title": "Angi Six Mile"
+          "title": "house cleaning (Six Mile)"
         },
         {
           "pos": 9,
-          "domain": "maids.com",
-          "title": "Maids.com South Carolina"
+          "domain": "angi.com",
+          "title": "A Little House Cleaning Service"
         },
         {
           "pos": 10,
-          "domain": "angi.com",
-          "title": "A Little House Cleaning Service (Angi)"
+          "domain": "maids.com",
+          "title": "House Cleaning Services in South Carolina"
         }
       ],
       "competitors": [],
-      "tip": "Nenhuma empresa de limpeza de Five Forks aparece (a busca confunde com Fork SC); há espaço para a página de Five Forks ranquear citando o CEP 29651 e a distância de Greer.",
+      "tip": "A busca quase não mostra páginas de Five Forks (só diretórios de cidades vizinhas e limpeza de entulho); há espaço para a página de Five Forks ranquear com nome do bairro, serviços e FAQ.",
       "error": null
     },
     "inman-sc": {
@@ -1639,63 +1634,63 @@
     "pauline-sc": {
       "city": "Pauline, SC",
       "query": "house cleaning Pauline SC",
-      "checkedAt": "2026-12-05T03:45:00Z",
+      "checkedAt": "2026-12-06T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi house cleaning Pauline"
+          "title": "house cleaning"
         },
         {
           "pos": 2,
-          "domain": "angi.com",
-          "title": "Angi cleaning Pauline"
+          "domain": "care.com",
+          "title": "Housekeeping Pauline SC"
         },
         {
           "pos": 3,
-          "domain": "care.com",
-          "title": "Care.com Pauline"
+          "domain": "angi.com",
+          "title": "cleaning"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com cleaning lady Pauline"
+          "title": "Housekeepers Pauline SC"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com housekeepers Pauline"
+          "title": "Housekeeping Pauline SC page 2"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com Pauline page 2"
+          "title": "Cleaning lady Pauline SC"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com Pauline"
+          "title": "Housekeepers Pauline SC page 0"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com Pauline page 2"
+          "title": "Housekeepers Pauline SC page 2"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com Pauline page 3"
+          "title": "Housekeepers Pauline SC page 3"
         },
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "BBB janitor Pauline"
+          "title": "janitor"
         }
       ],
       "competitors": [],
-      "tip": "Topo dominado por Angi e Care.com, sem empresa local com site; a página de Pauline pode ganhar com preço inicial, avaliações e menção a Spartanburg County.",
+      "tip": "Só diretórios (Angi, Care.com, BBB) e nenhuma empresa local forte; a página de Pauline pode destacar atendimento local, preço e FAQ.",
       "error": null
     },
     "saluda-nc": {
@@ -1801,7 +1796,7 @@
     "easley-sc": {
       "city": "Easley, SC",
       "query": "house cleaning Easley SC",
-      "checkedAt": "2026-12-05T00:45:00Z",
+      "checkedAt": "2026-12-06T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1838,12 +1833,12 @@
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Housekeepers Easley SC page 3"
+          "title": "Housekeeping Easley SC page 2"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Housekeeping Easley SC page 2"
+          "title": "Housekeepers Easley SC page 3"
         },
         {
           "pos": 9,
@@ -1858,12 +1853,12 @@
       ],
       "competitors": [
         {
-          "pos": 0,
+          "pos": 10,
           "domain": "homeadvisor.com",
-          "name": "SC Professional Cleaning (4.8 estrelas, 45 avaliações segundo a busca)"
+          "name": "SC Professional Cleaning (4,8 estrelas, 45 avaliações segundo a busca)"
         }
       ],
-      "tip": "Nenhuma empresa própria no topo, só diretórios: a página de Easley pode destacar avaliações, preço por hora e FAQ para competir.",
+      "tip": "Só diretórios no topo (Care.com, BBB, Angi, Thumbtack); nenhuma empresa própria. A página de Easley pode mostrar preço por hora, FAQ e avaliações reais para competir.",
       "error": null
     },
     "gray-court-sc": {
@@ -2266,7 +2261,7 @@
     "pickens-sc": {
       "city": "Pickens, SC",
       "query": "house cleaning Pickens SC",
-      "checkedAt": "2026-12-05T00:45:00Z",
+      "checkedAt": "2026-12-06T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2278,7 +2273,7 @@
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "House Cleaning Pickens SC"
+          "title": "House cleaning Pickens SC"
         },
         {
           "pos": 3,
@@ -2293,7 +2288,7 @@
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "House Cleaning Pickens SC (BBB)"
+          "title": "Showing: 1,224 results for House Cleaning"
         },
         {
           "pos": 6,
@@ -2308,17 +2303,17 @@
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "House cleaning Pickens SC"
+          "title": "house cleaning Pickens SC"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Housekeeping services Pickens SC"
+          "title": "Housekeeping services Pickens SC page 2"
         },
         {
           "pos": 10,
-          "domain": "thumbtack.com",
-          "title": "Breathe Easy Cleaning Co"
+          "domain": "care.com",
+          "title": "Housekeepers Pickens SC"
         }
       ],
       "competitors": [
@@ -2331,14 +2326,9 @@
           "pos": 10,
           "domain": "thumbtack.com",
           "name": "Breathe Easy Cleaning Co"
-        },
-        {
-          "pos": 15,
-          "domain": "servpro.com",
-          "name": "SERVPRO of Pickens County"
         }
       ],
-      "tip": "Só diretórios aparecem no topo, sem empresa própria forte: a página de Pickens pode subir mostrando preço por hora (Care.com cita faixa de $16 a $45/h), FAQ e avaliações do Google.",
+      "tip": "Poucas empresas locais aparecem (Southern Cleaning Services Upstate, Breathe Easy Cleaning no Thumbtack); a página de Pickens pode destacar atendimento na cidade, preço e FAQ para entrar no topo.",
       "error": null
     },
     "liberty-sc": {
