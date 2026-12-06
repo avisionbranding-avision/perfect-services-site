@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:45:00Z",
+  "updatedAt": "2026-12-06T03:45:00Z",
   "kit": [
     {
       "label": "Business name (igual ao Google)",
@@ -83,7 +83,7 @@
       "match": "bing.com",
       "status": "pending",
       "url": null,
-      "checkedAt": "2026-12-05T18:50:00Z"
+      "checkedAt": "2026-12-06T03:45:00Z"
     },
     {
       "id": "yelp",
@@ -116,7 +116,7 @@
       "match": "thumbtack.com",
       "status": "pending",
       "url": null,
-      "checkedAt": "2026-12-05T15:45:00Z"
+      "checkedAt": "2026-12-06T03:45:00Z"
     },
     {
       "id": "care",
@@ -171,7 +171,7 @@
       "match": "bbb.org",
       "status": "pending",
       "url": null,
-      "checkedAt": "2026-12-05T15:45:00Z"
+      "checkedAt": "2026-12-06T03:45:00Z"
     },
     {
       "id": "homeguide",
