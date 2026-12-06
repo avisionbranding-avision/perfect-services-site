@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-06T09:50:00Z",
+  "checkedAt": "2026-12-06T12:45:00Z",
   "overall": "ok",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "753 páginas geradas"
+      "detail": "755 páginas geradas"
     },
     {
       "id": "links",
@@ -24,19 +24,19 @@
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Artigos de ontem (05/12) publicados às 10:02 UTC; próxima rodada às 10:00 UTC"
+      "detail": "Artigos de hoje (06/12) publicados às 10:02 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "2 artigos de 05/12 publicados"
+      "detail": "2 artigos de 06/12 publicados"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "ok",
-      "detail": "Posts do Google Meu Negócio de ontem existem; os de hoje são gerados no deploy das 7h"
+      "detail": "3 posts do Google Meu Negócio de hoje, sem telefone, link ou e-mail"
     },
     {
       "id": "greer_queue",
@@ -60,7 +60,7 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "753 URLs no mapa do site"
+      "detail": "755 URLs no mapa do site"
     },
     {
       "id": "gtm",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-06T12:45:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-06T09:50:00Z",
       "overall": "ok",
@@ -371,11 +376,6 @@
       "at": "2026-11-26T12:50:00Z",
       "overall": "warning",
       "summary": "3 títulos encurtados; só o aviso dos temas de Greer; 6 cidades, 3 diretórios"
-    },
-    {
-      "at": "2026-11-26T09:50:00Z",
-      "overall": "warning",
-      "summary": "Tudo certo, só o aviso dos temas de Greer"
     }
   ]
 }
