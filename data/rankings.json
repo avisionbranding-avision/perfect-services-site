@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:45:00Z",
+  "updatedAt": "2026-12-06T09:50:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -996,96 +996,96 @@
     "moore-sc": {
       "city": "Moore, SC",
       "query": "house cleaning Moore SC",
-      "checkedAt": "2026-12-05T12:55:00Z",
+      "checkedAt": "2026-12-06T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Moore"
+          "title": "house cleaning (Moore)"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Moore, SC"
+          "title": "House Cleaning Moore SC"
         },
         {
           "pos": 3,
-          "domain": "match.angi.com",
-          "title": "Angi: House Cleaning Services Moore"
+          "domain": "angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 4,
-          "domain": "match.angi.com",
-          "title": "Angi: Maid Service Moore"
+          "domain": "angi.com",
+          "title": "Compare Quotes from Cleaning Services"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Moore"
+          "title": "house cleaning Moore SC"
         },
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB: maid service Moore"
+          "title": "maid service Moore"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Moore SC"
+          "title": "Housekeeping Moore SC"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios no topo (Angi, Care.com, HomeAdvisor, BBB); destacar na página de Moore a nota 5,0 do Google, o atendimento a 15 minutos de Greer e o orçamento grátis.",
+      "tip": "Só diretórios no topo (Angi, Care.com, HomeAdvisor). Colocar na página de Moore o que os diretórios mostram: serviços, área atendida e avaliações do Google.",
       "error": null
     },
     "simpsonville-sc": {
       "city": "Simpsonville, SC",
       "query": "house cleaning Simpsonville SC",
-      "checkedAt": "2026-12-05T12:55:00Z",
+      "checkedAt": "2026-12-06T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Simpsonville, SC"
+          "title": "House Cleaning Simpsonville SC"
         },
         {
           "pos": 2,
-          "domain": "match.angi.com",
-          "title": "Angi: House Cleaning Services Simpsonville"
-        },
-        {
-          "pos": 3,
           "domain": "maidpro.com",
           "title": "MaidPro Simpsonville, SC"
         },
         {
+          "pos": 3,
+          "domain": "angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
+        },
+        {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Simpsonville"
+          "title": "Housekeeping Simpsonville SC"
         },
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "BBB: Cleaning Services Simpsonville"
+          "title": "Cleaning Services Simpsonville"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Simpsonville"
+          "title": "Housekeepers Simpsonville SC"
         },
         {
           "pos": 7,
-          "domain": "match.angi.com",
-          "title": "Angi: Maid Service Simpsonville"
+          "domain": "angi.com",
+          "title": "Compare Quotes from Cleaning Services"
         },
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: one-time cleaning Simpsonville"
+          "title": "One-Time Cleaning Services"
         },
         {
           "pos": 9,
@@ -1095,45 +1095,40 @@
       ],
       "competitors": [
         {
-          "pos": 3,
+          "pos": 2,
           "domain": "maidpro.com",
-          "name": "MaidPro"
-        },
-        {
-          "pos": 9,
-          "domain": "thumbtack.com",
-          "name": "Purely Cleaning Solutions"
+          "name": "MaidPro Simpsonville"
         }
       ],
-      "tip": "A franquia MaidPro tem página própria de Simpsonville no topo; reforçar a página da cidade com serviços, perguntas frequentes e avaliações do Google para competir.",
+      "tip": "A franquia MaidPro é a única empresa com site próprio no topo; destacar na página de Simpsonville o atendimento local, a limpeza única e a recorrente, e as avaliações reais.",
       "error": null
     },
     "berea-sc": {
       "city": "Berea, SC",
       "query": "house cleaning Berea SC",
-      "checkedAt": "2026-12-05T12:55:00Z",
+      "checkedAt": "2026-12-06T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "aaarousse.com",
-          "title": "Hoarding cleanup by AAA Rousse"
+          "title": "Hoarding cleanup Berea SC"
         },
         {
           "pos": 2,
           "domain": "nannylane.com",
-          "title": "Nanny Lane: housekeeper nanny Berea"
+          "title": "Housekeeper Nanny Berea"
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning (SC)"
+          "title": "House Cleaning SC"
         },
         {
           "pos": 4,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning Newberry"
+          "title": "House Cleaning Newberry"
         },
         {
           "pos": 5,
@@ -1143,29 +1138,39 @@
         {
           "pos": 6,
           "domain": "homeaglow.com",
-          "title": "House Cleaning Services in Gaston, SC"
+          "title": "House Cleaning Gaston SC"
+        },
+        {
+          "pos": 7,
+          "domain": "maids.com",
+          "title": "House Cleaning Services in South Carolina"
+        },
+        {
+          "pos": 8,
+          "domain": "angi.com",
+          "title": "A Little House Cleaning Service"
         }
       ],
       "competitors": [],
-      "tip": "A busca quase não tem resultados locais de Berea; boa chance de aparecer, então manter a página de Berea com texto próprio, bairros atendidos e o mapa de Greenville/Greer.",
+      "tip": "Quase não há resultado específico de Berea; é uma chance de aparecer. Reforçar a página de Berea citando Greenville/Greer e os serviços de limpeza residencial.",
       "error": null
     },
     "parker-sc": {
       "city": "Parker, SC",
       "query": "house cleaning Parker SC",
-      "checkedAt": "2026-12-05T12:55:00Z",
+      "checkedAt": "2026-12-06T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "homeadvisor.com",
-          "title": "Parker's Cleaning"
+          "title": "Parkerscleaning"
         },
         {
           "pos": 2,
           "domain": "thumbtack.com",
-          "title": "Cleaning services"
+          "title": "cleaning services"
         },
         {
           "pos": 3,
@@ -1179,35 +1184,45 @@
         },
         {
           "pos": 5,
-          "domain": "match.angi.com",
-          "title": "House Cleaning State Park SC"
+          "domain": "angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 6,
           "domain": "angi.com",
-          "title": "house cleaning Parker (SD)"
+          "title": "house cleaning (Parker)"
         },
         {
           "pos": 7,
+          "domain": "thumbtack.com",
+          "title": "Parker Cleaning Solutions LLC"
+        },
+        {
+          "pos": 8,
+          "domain": "thumbtack.com",
+          "title": "Sc cleaning services"
+        },
+        {
+          "pos": 9,
           "domain": "servpro.com",
           "title": "Parker Cleanup and Restoration"
         }
       ],
       "competitors": [],
-      "tip": "Resultados fracos e de outras cidades; criar na página de Parker texto específico (CEP 29652, ruas e bairros) e links dos artigos para a página para ganhar a busca local.",
+      "tip": "Resultados misturados com outras cidades Parker; poucas empresas locais. Reforçar a página de Parker (SC) com cidade, serviços e telefone para se diferenciar.",
       "error": null
     },
     "gantt-sc": {
       "city": "Gantt, SC",
       "query": "house cleaning Gantt SC",
-      "checkedAt": "2026-12-05T12:55:00Z",
+      "checkedAt": "2026-12-06T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "thebuildermarket.com",
-          "title": "Top-Rated Cleaning & Maid Services in Gantt, SC"
+          "title": "Cleaning & Maid Services Near You in Gantt, SC"
         },
         {
           "pos": 2,
@@ -1221,17 +1236,32 @@
         },
         {
           "pos": 4,
+          "domain": "thumbtack.com",
+          "title": "NJSC Services"
+        },
+        {
+          "pos": 5,
+          "domain": "care.com",
+          "title": "South Carolina Housekeeping Services"
+        },
+        {
+          "pos": 6,
+          "domain": "angi.com",
+          "title": "house cleaning (Gaston)"
+        },
+        {
+          "pos": 7,
           "domain": "maids.com",
           "title": "House Cleaning Services in South Carolina"
         },
         {
-          "pos": 5,
+          "pos": 8,
           "domain": "angi.com",
-          "title": "Angi: Galivants Ferry cleaning"
+          "title": "Gresham cleaning"
         }
       ],
       "competitors": [],
-      "tip": "Não há resultado local de Gantt, só listas genéricas; uma página de Gantt com bairros, vias de acesso e orçamento grátis tem espaço para chegar ao topo.",
+      "tip": "Não há empresa local de Gantt no topo, só diretórios. Reforçar a página de Gantt com a área atendida (Greenville) e serviços.",
       "error": null
     },
     "roebuck-sc": {
@@ -2246,43 +2276,53 @@
     "chesnee-sc": {
       "city": "Chesnee, SC",
       "query": "house cleaning Chesnee SC",
-      "checkedAt": "2026-12-05T09:45:00Z",
+      "checkedAt": "2026-12-06T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Chesnee"
+          "title": "house cleaning (Chesnee)"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Chesnee, SC"
+          "title": "House Cleaning Chesnee SC"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Chesnee"
+          "title": "Housekeeping Chesnee SC"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Chesnee"
+          "title": "Cleaning lady Chesnee SC"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi: cleaning Chesnee"
+          "title": "Cleaning Chesnee"
         },
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB: blind cleaning Chesnee"
+          "title": "Blind Cleaning Chesnee"
+        },
+        {
+          "pos": 7,
+          "domain": "homeyou.com",
+          "title": "Bryant Builders Chesnee"
+        },
+        {
+          "pos": 8,
+          "domain": "porch.com",
+          "title": "Handyman Services Chesnee"
         }
       ],
       "competitors": [],
-      "tip": "O topo é só de diretórios (Angi, Care.com) e nenhuma empresa local aparece; reforçar a página de Chesnee com serviços, preços de referência e pedido de orçamento claro.",
+      "tip": "O topo é só diretórios (Angi, Care.com); nenhuma empresa local com site próprio aparece. Reforçar a página de Chesnee com serviços, área atendida e telefone para ocupar o espaço.",
       "error": null
     },
     "flat-rock-nc": {
