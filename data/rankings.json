@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:45:00Z",
+  "updatedAt": "2026-12-06T21:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -471,7 +471,7 @@
     "reidville-sc": {
       "city": "Reidville, SC",
       "query": "house cleaning Reidville SC",
-      "checkedAt": "2026-12-06T00:45:00Z",
+      "checkedAt": "2026-12-06T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -503,12 +503,12 @@
         {
           "pos": 6,
           "domain": "instaservice.com",
-          "title": "Redefining Bedroom Cleaning Standards in Reidville, South Carolina"
+          "title": "Bedroom cleaning in Reidville"
         },
         {
           "pos": 7,
           "domain": "merrymaids.com",
-          "title": "Merry Maids of Spartanburg area"
+          "title": "Merry Maids (Spartanburg area)"
         },
         {
           "pos": 8,
@@ -530,21 +530,21 @@
         {
           "pos": 7,
           "domain": "merrymaids.com",
-          "name": "Merry Maids (Spartanburg/Moore)"
+          "name": "Merry Maids (Spartanburg)"
         },
         {
           "pos": 10,
           "domain": "maidpro.com",
-          "name": "MaidPro Greer (4,8 estrelas, 161 avaliações segundo a busca)"
+          "name": "MaidPro Greer"
         }
       ],
-      "tip": "Franquias (Merry Maids, MaidPro) aparecem junto com diretórios; a página de Reidville pode destacar atendimento local, nota do Google e FAQ para diferenciar das franquias.",
+      "tip": "Franquias (Merry Maids, MaidPro) aparecem junto aos diretórios. Reidville pode destacar a limpeza feita pelos donos, orçamento grátis em casa e a distância curta de Greer.",
       "error": null
     },
     "five-forks-sc": {
       "city": "Five Forks, SC",
       "query": "house cleaning Five Forks SC",
-      "checkedAt": "2026-12-06T00:45:00Z",
+      "checkedAt": "2026-12-06T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -571,22 +571,22 @@
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "house cleaning (Five Points, SC)"
+          "title": "house cleaning (Five Points)"
         },
         {
           "pos": 6,
           "domain": "angi.com",
-          "title": "house cleaning (Conestee)"
+          "title": "Conestee house cleaning"
         },
         {
           "pos": 7,
           "domain": "angi.com",
-          "title": "house cleaning (Fairforest)"
+          "title": "Fairforest house cleaning"
         },
         {
           "pos": 8,
           "domain": "angi.com",
-          "title": "house cleaning (Six Mile)"
+          "title": "Six Mile house cleaning"
         },
         {
           "pos": 9,
@@ -600,7 +600,7 @@
         }
       ],
       "competitors": [],
-      "tip": "A busca quase não mostra páginas de Five Forks (só diretórios de cidades vizinhas e limpeza de entulho); há espaço para a página de Five Forks ranquear com nome do bairro, serviços e FAQ.",
+      "tip": "A busca mistura Five Forks com cidades de nome parecido e só mostra diretórios; ninguém local aparece. Deixar claro 'Five Forks, Greenville County' no título e mostrar preço inicial e FAQ na página.",
       "error": null
     },
     "inman-sc": {
@@ -1953,7 +1953,7 @@
     "pauline-sc": {
       "city": "Pauline, SC",
       "query": "house cleaning Pauline SC",
-      "checkedAt": "2026-12-06T00:45:00Z",
+      "checkedAt": "2026-12-06T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2008,8 +2008,14 @@
           "title": "janitor"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios (Angi, Care.com, BBB) e nenhuma empresa local forte; a página de Pauline pode destacar atendimento local, preço e FAQ.",
+      "competitors": [
+        {
+          "pos": null,
+          "domain": "bbb.org",
+          "name": "Molly Maid of Greenville (BBB, nota A+; fora do top 10)"
+        }
+      ],
+      "tip": "Só Care.com, Angi e BBB no topo. Pauline pode mostrar preço inicial, orçamento grátis e cidades vizinhas atendidas (Spartanburg, Reidville, Pacolet) para competir com os diretórios.",
       "error": null
     },
     "saluda-nc": {
@@ -2151,7 +2157,7 @@
     "easley-sc": {
       "city": "Easley, SC",
       "query": "house cleaning Easley SC",
-      "checkedAt": "2026-12-06T00:45:00Z",
+      "checkedAt": "2026-12-06T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2202,15 +2208,15 @@
         },
         {
           "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "house cleaning Easley SC"
+          "domain": "care.com",
+          "title": "Cost of house cleaning Easley SC"
         }
       ],
       "competitors": [
         {
-          "pos": 10,
+          "pos": null,
           "domain": "homeadvisor.com",
-          "name": "SC Professional Cleaning (4,8 estrelas, 45 avaliações segundo a busca)"
+          "name": "SC Professional Cleaning (4,8 estrelas, 45 avaliações segundo a busca; fora do top 10)"
         }
       ],
       "tip": "Só diretórios no topo (Care.com, BBB, Angi, Thumbtack); nenhuma empresa própria. A página de Easley pode mostrar preço por hora, FAQ e avaliações reais para competir.",
@@ -2563,7 +2569,7 @@
     "williamston-sc": {
       "city": "Williamston, SC",
       "query": "house cleaning Williamston SC",
-      "checkedAt": "2026-12-05T21:45:00Z",
+      "checkedAt": "2026-12-06T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2585,7 +2591,7 @@
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Evans Cleaning Service"
+          "title": "Evans Cleaning Service, Williamston"
         },
         {
           "pos": 5,
@@ -2595,17 +2601,17 @@
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com cleaning lady"
+          "title": "Cleaning lady Williamston SC"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com housekeepers"
+          "title": "Housekeepers Williamston SC"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com housekeepers page 2"
+          "title": "Housekeepers Williamston SC page 2"
         },
         {
           "pos": 9,
@@ -2618,8 +2624,14 @@
           "title": "Maid Service"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios (Care.com, Angi, HomeAdvisor) no topo; cadastrar o perfil nesses diretórios e destacar na página de Williamston o orçamento grátis e a área atendida.",
+      "competitors": [
+        {
+          "pos": 4,
+          "domain": "care.com",
+          "name": "Evans Cleaning Service (perfil no Care.com)"
+        }
+      ],
+      "tip": "Só diretórios (Care.com, Angi, HomeAdvisor) no topo; nenhuma empresa com site próprio. A página de Williamston pode mostrar preço inicial, FAQ e a área atendida para ficar à frente.",
       "error": null
     },
     "pacolet-sc": {
@@ -2687,7 +2699,7 @@
     "pickens-sc": {
       "city": "Pickens, SC",
       "query": "house cleaning Pickens SC",
-      "checkedAt": "2026-12-06T00:45:00Z",
+      "checkedAt": "2026-12-06T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2704,7 +2716,7 @@
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Find Trusted House Cleaning Services in Pickens, SC"
+          "title": "House cleaning services Pickens SC"
         },
         {
           "pos": 4,
@@ -2714,7 +2726,7 @@
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "Showing: 1,224 results for House Cleaning"
+          "title": "House Cleaning (1.224 resultados)"
         },
         {
           "pos": 6,
@@ -2728,18 +2740,18 @@
         },
         {
           "pos": 8,
-          "domain": "homeadvisor.com",
-          "title": "house cleaning Pickens SC"
-        },
-        {
-          "pos": 9,
           "domain": "care.com",
           "title": "Housekeeping services Pickens SC page 2"
         },
         {
-          "pos": 10,
+          "pos": 9,
           "domain": "care.com",
-          "title": "Housekeepers Pickens SC"
+          "title": "Cleaning lady Pickens SC page 3"
+        },
+        {
+          "pos": 10,
+          "domain": "homeadvisor.com",
+          "title": "house cleaning Pickens SC"
         }
       ],
       "competitors": [
@@ -2749,12 +2761,12 @@
           "name": "Southern Cleaning Services Upstate LLC"
         },
         {
-          "pos": 10,
-          "domain": "thumbtack.com",
-          "name": "Breathe Easy Cleaning Co"
+          "pos": 15,
+          "domain": "servpro.com",
+          "name": "SERVPRO of Pickens County (fora do top 10)"
         }
       ],
-      "tip": "Poucas empresas locais aparecem (Southern Cleaning Services Upstate, Breathe Easy Cleaning no Thumbtack); a página de Pickens pode destacar atendimento na cidade, preço e FAQ para entrar no topo.",
+      "tip": "Diretórios dominam; só uma empresa local (Southern Cleaning Services Upstate) aparece, via Thumbtack. A página de Pickens pode trazer preço inicial, FAQ e a rota até Easley e Liberty.",
       "error": null
     },
     "liberty-sc": {
