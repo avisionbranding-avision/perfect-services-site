@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T10:02:27.634Z",
+ "generatedAt": "2026-12-06T10:02:15.547Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 753,
+  "urls": 755,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": 109,
   "fixedPagesTotal": 531,
-  "posts": 644,
+  "posts": 646,
   "legacyPosts": 10,
-  "queueRemaining": 364,
+  "queueRemaining": 362,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -128,7 +128,7 @@
    "miles": 11,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 7
+   "posts": 8
   },
   {
    "name": "Mauldin",
@@ -138,7 +138,7 @@
    "miles": 12,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 7
+   "posts": 8
   },
   {
    "name": "Travelers Rest",
@@ -453,6 +453,22 @@
  ],
  "recentPosts": [
   {
+   "title": "Apartment cleaning checklist for Greenville renters",
+   "slug": "apartment-cleaning-checklist-for-greenville-renters",
+   "url": "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-checklist-for-greenville-renters",
+   "city": "Greenville, SC",
+   "service": "Apartment cleaning",
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Holiday cleaning checklist for Mauldin hosts",
+   "slug": "holiday-cleaning-checklist-for-mauldin-hosts",
+   "url": "https://perfectservicespaintingcleaning.com/blog/holiday-cleaning-checklist-for-mauldin-hosts",
+   "city": "Mauldin, SC",
+   "service": "One-time cleaning",
+   "date": "2026-12-06"
+  },
+  {
    "title": "A guide to eco-friendly house cleaning in Spartanburg",
    "slug": "a-guide-to-eco-friendly-house-cleaning-in-spartanburg",
    "url": "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-spartanburg",
@@ -755,22 +771,6 @@
    "city": "Boiling Springs, SC",
    "service": "Brazilian cleaning",
    "date": "2026-12-02"
-  },
-  {
-   "title": "A guide to eco-friendly house cleaning in Moore",
-   "slug": "a-guide-to-eco-friendly-house-cleaning-in-moore",
-   "url": "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-moore",
-   "city": "Moore, SC",
-   "service": "Green cleaning",
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Airbnb cleaning near I-85 in Greer: a turnover, hour by hour",
-   "slug": "airbnb-cleaning-for-homes-near-i-85-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/airbnb-cleaning-for-homes-near-i-85-in-greer",
-   "city": "Greer, SC",
-   "service": "Airbnb cleaning",
-   "date": "2026-11-28"
   }
  ],
  "inspectQueue": [
@@ -1273,6 +1273,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-checklist-for-greenville-renters",
+  "https://perfectservicespaintingcleaning.com/blog/holiday-cleaning-checklist-for-mauldin-hosts",
   "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-spartanburg",
   "https://perfectservicespaintingcleaning.com/blog/holiday-cleaning-checklist-for-taylors-hosts",
   "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-checklist-for-mauldin-renters",
@@ -1530,14 +1532,14 @@
  ],
  "nextTopics": [
   {
-   "title": "Apartment cleaning checklist for Greenville renters",
-   "city": "Greenville, SC",
-   "service": "Apartment & Condo Cleaning"
+   "title": "Move-out cleaning checklist for Simpsonville renters",
+   "city": "Simpsonville, SC",
+   "service": "Move-In & Move-Out Cleaning"
   },
   {
-   "title": "Holiday cleaning checklist for Mauldin hosts",
-   "city": "Mauldin, SC",
-   "service": "One-Time House Cleaning"
+   "title": "How much does house cleaning cost in Spartanburg, SC?",
+   "city": "Spartanburg, SC",
+   "service": "House Cleaning & Maid Service"
   }
  ]
 }
