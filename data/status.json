@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T12:02:46.044Z",
+ "generatedAt": "2026-12-07T10:02:24.939Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 755,
+  "urls": 757,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": 109,
   "fixedPagesTotal": 531,
-  "posts": 646,
+  "posts": 648,
   "legacyPosts": 10,
-  "queueRemaining": 362,
+  "queueRemaining": 360,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -178,7 +178,7 @@
    "miles": 14,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 7
+   "posts": 8
   },
   {
    "name": "Berea",
@@ -258,7 +258,7 @@
    "miles": 17,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 7
+   "posts": 8
   },
   {
    "name": "Fountain Inn",
@@ -452,6 +452,22 @@
   }
  ],
  "recentPosts": [
+  {
+   "title": "How much does house cleaning cost in Spartanburg, SC?",
+   "slug": "how-much-does-house-cleaning-cost-in-spartanburg-sc",
+   "url": "https://perfectservicespaintingcleaning.com/blog/how-much-does-house-cleaning-cost-in-spartanburg-sc",
+   "city": "Spartanburg, SC",
+   "service": "House cleaning",
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Move-out cleaning checklist for Simpsonville renters",
+   "slug": "move-out-cleaning-checklist-for-simpsonville-renters",
+   "url": "https://perfectservicespaintingcleaning.com/blog/move-out-cleaning-checklist-for-simpsonville-renters",
+   "city": "Simpsonville, SC",
+   "service": "Move-out cleaning",
+   "date": "2026-12-07"
+  },
   {
    "title": "Apartment cleaning checklist for Greenville renters",
    "slug": "apartment-cleaning-checklist-for-greenville-renters",
@@ -754,22 +770,6 @@
    "url": "https://perfectservicespaintingcleaning.com/blog/the-three-phases-of-post-construction-cleaning-in-gantt",
    "city": "Gantt, SC",
    "service": "Post-construction cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "The three phases of post-construction cleaning in Piedmont",
-   "slug": "the-three-phases-of-post-construction-cleaning-in-piedmont",
-   "url": "https://perfectservicespaintingcleaning.com/blog/the-three-phases-of-post-construction-cleaning-in-piedmont",
-   "city": "Piedmont, SC",
-   "service": "Post-construction cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "What Is Brazilian House Cleaning? Boiling Springs Guide",
-   "slug": "what-is-brazilian-house-cleaning-a-guide-for-boiling-springs-homeowners",
-   "url": "https://perfectservicespaintingcleaning.com/blog/what-is-brazilian-house-cleaning-a-guide-for-boiling-springs-homeowners",
-   "city": "Boiling Springs, SC",
-   "service": "Brazilian cleaning",
    "date": "2026-12-02"
   }
  ],
@@ -1273,6 +1273,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/how-much-does-house-cleaning-cost-in-spartanburg-sc",
+  "https://perfectservicespaintingcleaning.com/blog/move-out-cleaning-checklist-for-simpsonville-renters",
   "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-checklist-for-greenville-renters",
   "https://perfectservicespaintingcleaning.com/blog/holiday-cleaning-checklist-for-mauldin-hosts",
   "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-spartanburg",
@@ -1532,14 +1534,14 @@
  ],
  "nextTopics": [
   {
-   "title": "Move-out cleaning checklist for Simpsonville renters",
-   "city": "Simpsonville, SC",
-   "service": "Move-In & Move-Out Cleaning"
+   "title": "A guide to eco-friendly house cleaning in Taylors",
+   "city": "Taylors, SC",
+   "service": "Eco-Friendly Green Cleaning"
   },
   {
-   "title": "How much does house cleaning cost in Spartanburg, SC?",
-   "city": "Spartanburg, SC",
-   "service": "House Cleaning & Maid Service"
+   "title": "Holiday cleaning checklist for Greenville hosts",
+   "city": "Greenville, SC",
+   "service": "One-Time House Cleaning"
   }
  ]
 }
