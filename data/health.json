@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-07T09:45:00Z",
+  "checkedAt": "2026-12-07T12:50:00Z",
   "overall": "ok",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "755 páginas geradas"
+      "detail": "757 páginas geradas"
     },
     {
       "id": "links",
@@ -18,25 +18,25 @@
       "id": "posts_json",
       "label": "Artigos",
       "status": "ok",
-      "detail": "Todos os artigos válidos"
+      "detail": "648 artigos válidos"
     },
     {
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Artigos de ontem (06/12) publicados às 10:02 UTC; os de hoje saem às 10:00 UTC"
+      "detail": "Artigos de hoje (07/12) publicados às 10:02 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "2 artigos de 06/12 publicados"
+      "detail": "2 artigos de hoje publicados"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "ok",
-      "detail": "Posts de hoje ainda não esperados (antes das 12:00 UTC); os de ontem estão ok"
+      "detail": "3 posts do Google de hoje (07/12) prontos"
     },
     {
       "id": "greer_queue",
@@ -60,7 +60,7 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "755 URLs no mapa do site"
+      "detail": "757 URLs no sitemap, igual ao status"
     },
     {
       "id": "gtm",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-07T12:50:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-07T09:45:00Z",
       "overall": "ok",
@@ -371,11 +376,6 @@
       "at": "2026-11-27T18:50:00Z",
       "overall": "error",
       "summary": "Rotina diária de hoje não publicou"
-    },
-    {
-      "at": "2026-11-27T12:50:00Z",
-      "overall": "error",
-      "summary": "Rotina diária de hoje não rodou; 6 cidades e 3 diretórios verificados"
     }
   ]
 }
