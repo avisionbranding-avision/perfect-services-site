@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T06:50:00Z",
+  "checkedAt": "2026-12-07T09:45:00Z",
   "overall": "ok",
   "checks": [
     {
@@ -24,7 +24,7 @@
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Artigos de ontem (06/12) publicados às 10:02 UTC"
+      "detail": "Artigos de ontem (06/12) publicados às 10:02 UTC; os de hoje saem às 10:00 UTC"
     },
     {
       "id": "daily_count",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-07T09:45:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-07T06:50:00Z",
       "overall": "ok",
@@ -371,11 +376,6 @@
       "at": "2026-11-27T12:50:00Z",
       "overall": "error",
       "summary": "Rotina diária de hoje não rodou; 6 cidades e 3 diretórios verificados"
-    },
-    {
-      "at": "2026-11-27T07:55:00Z",
-      "overall": "warning",
-      "summary": "Só o aviso de temas de Greer; 6 cidades e 3 diretórios verificados"
     }
   ]
 }
