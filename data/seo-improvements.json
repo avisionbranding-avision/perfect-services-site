@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T00:50:00Z",
-  "now": "Revisei as buscas de 6 cidades (Taylors, Wade Hampton, Startex, Inman, Greenville, Gray Court), 646 artigos, GTM e formulário /api/lead; nenhuma melhoria automática pendente.",
+  "updatedAt": "2026-12-07T03:45:00Z",
+  "now": "Revisei as buscas de 6 cidades (Liberty, Wellford, Mauldin, Travelers Rest, Campobello, Pelzer), 646 artigos, GTM e formulário /api/lead; nenhuma melhoria automática pendente.",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -1317,6 +1317,20 @@
       "foundAt": "2026-12-04",
       "doneAt": "2026-12-04",
       "result": "Título agora com 57 caracteres."
+    },
+    {
+      "id": "seo-mauldin-tr-avaliacoes-2026-12-07",
+      "title": "Mauldin e Travelers Rest: mostrar nota do Google, preço inicial e FAQ",
+      "area": "local",
+      "owner": "claude",
+      "status": "aberta",
+      "priority": 2,
+      "page": "https://perfectservicespaintingcleaning.com/areas/mauldin-sc/",
+      "why": "Em Mauldin o topo é só diretórios (Thumbtack mostra 26 cleaners 5 estrelas, Angi nota 4,6); em Travelers Rest o Angi mostra 4,6 em 541 avaliações.",
+      "action": "Bloco com nota e avaliações reais do Google, preço inicial e 3 perguntas frequentes nas páginas de Mauldin e Travelers Rest.",
+      "foundAt": "2026-12-07",
+      "doneAt": null,
+      "result": null
     }
   ]
 }
