@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T18:45:00Z",
-  "now": "Revisei 638 artigos (títulos, descrições e links internos: nenhum problema novo), confirmei a rotina diária e as dicas de Columbus, Reidville, Five Forks, Pauline, Easley e Williamston; nada para corrigir automaticamente.",
+  "updatedAt": "2026-12-08T18:50:00Z",
+  "now": "Revisei as dicas de 6 cidades (Pickens, Taylors, Wade Hampton, Startex, Inman, Greenville) e a saúde do site; a rotina diária de 08/12 não publicou artigos.",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -1329,6 +1329,20 @@
       "why": "Em Mauldin o topo é só diretórios (Thumbtack mostra 26 cleaners 5 estrelas, Angi nota 4,6); em Travelers Rest o Angi mostra 4,6 em 541 avaliações.",
       "action": "Bloco com nota e avaliações reais do Google, preço inicial e 3 perguntas frequentes nas páginas de Mauldin e Travelers Rest.",
       "foundAt": "2026-12-07",
+      "doneAt": null,
+      "result": null
+    },
+    {
+      "id": "seo-rotina-falhou-2026-12-08",
+      "title": "Conferir por que a rotina diária das 7h não publicou em 08/12",
+      "area": "tecnico",
+      "owner": "voce",
+      "status": "aberta",
+      "priority": 1,
+      "page": "https://perfectservicespaintingcleaning.com/blog/",
+      "why": "Nenhum commit \"Daily articles\" e nenhum artigo ou post do Google datado de hoje às 18:50 UTC.",
+      "action": "Abrir a rotina diária no Claude Code, ver o erro da última execução e rodar de novo.",
+      "foundAt": "2026-12-08",
       "doneAt": null,
       "result": null
     }

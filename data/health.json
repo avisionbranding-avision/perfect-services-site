@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-07T18:45:00Z",
-  "overall": "ok",
+  "checkedAt": "2026-12-08T18:50:00Z",
+  "overall": "error",
   "checks": [
     {
       "id": "build",
@@ -18,25 +18,25 @@
       "id": "posts_json",
       "label": "Artigos",
       "status": "ok",
-      "detail": "648 artigos válidos"
+      "detail": "638 arquivos de artigos válidos"
     },
     {
       "id": "daily_run",
       "label": "Rotina diária",
-      "status": "ok",
-      "detail": "Artigos de hoje (07/12) publicados às 10:02 UTC"
+      "status": "error",
+      "detail": "Rotina diária de hoje (08/12) não publicou: nenhum commit \"Daily articles\" depois de 10:00 UTC. Verificar a rotina das 7h."
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
-      "status": "ok",
-      "detail": "2 artigos de hoje publicados"
+      "status": "warning",
+      "detail": "Nenhum artigo de hoje (08/12) publicado; esperado 2"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
-      "status": "ok",
-      "detail": "3 posts do Google de hoje (07/12) prontos"
+      "status": "warning",
+      "detail": "Posts do Google de hoje (08/12) ainda não foram gerados"
     },
     {
       "id": "greer_queue",
@@ -60,13 +60,13 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "757 URLs no sitemap, igual ao status"
+      "detail": "757 URLs"
     },
     {
       "id": "gtm",
       "label": "Google Tag Manager",
       "status": "ok",
-      "detail": "Google Tag Manager presente na home e no último artigo"
+      "detail": "GTM presente na home e no artigo mais novo"
     },
     {
       "id": "lead_form",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-08T18:50:00Z",
+      "overall": "error",
+      "summary": "Rotina diária de 08/12 não publicou artigos; posts do Google de hoje ausentes"
+    },
     {
       "at": "2026-12-07T18:45:00Z",
       "overall": "ok",
@@ -371,11 +376,6 @@
       "at": "2026-11-28T03:50:00Z",
       "overall": "error",
       "summary": "Rotina diária de 27/11 não rodou; demais verificações ok ou com aviso"
-    },
-    {
-      "at": "2026-11-28T00:50:00Z",
-      "overall": "error",
-      "summary": "Rotina diária não publicou desde 26/11; 6 cidades e 3 diretórios verificados; nada corrigido"
     }
   ]
 }
