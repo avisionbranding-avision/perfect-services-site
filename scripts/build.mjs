@@ -68,7 +68,39 @@ const formTag = (cls, name) => (ON_CF
   : `<form class="${cls}" name="${name}" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="company">`);
 const formMode = (html) => html.replace(/<form class="(quote[^"]*)" name="(estimate[\w-]*)" method="POST"[^>]*>/g, (_, c, n) => formTag(c, n));
 
+// Office cleaning pages speak to a business owner, not a homeowner: the estimate visit is on-site at the business,
+// the price factors are square feet and restrooms (not bedrooms), and home photos are not captioned as offices.
+// (SEO daily 2026-12-08: /services/commercial-office-cleaning/ had 327 impressions at position 66 with home wording.)
+const BIZ_COPY = [
+  [/free in-home estimate/g, 'free on-site estimate'], [/Free in-home estimate/g, 'Free on-site estimate'], [/Free In-Home Estimate/g, 'Free On-Site Estimate'],
+  [/Free, in your home/g, 'Free, at your business'],
+  [/We visit your home, free\./g, 'We visit your business, free.'],
+  [/We visit your home, walk through every room with you/g, 'We visit your business, walk through every area with you'],
+  [/We visit, see the space and give you a free estimate made for it/g, 'We visit your business, see the space and give you a free estimate made for it'],
+  [/We walk through the rooms with you, note what matters most to you/g, 'We walk through the space with you, note your hours and what matters most'],
+  [/Your free estimate, made for your home/g, 'Your free estimate, made for your space'],
+  [/Made for your home, with no commitment/g, 'Made for your space, with no commitment'],
+  [/How long the team will be at your home/g, 'How long the team will be on site'],
+  [/whatever your home really needs/g, 'whatever your space really needs'],
+  [/A room-by-room cleaning plan/g, 'An area-by-area cleaning plan'],
+  [/Bedrooms, bathrooms, best day \(optional\)/g, 'Square feet, restrooms, best time (optional)'],
+  [/the size of the home, the number of bedrooms and bathrooms, how long since the last professional clean and any extras you add/g, 'the square footage, the number of restrooms, how often you want service and whether it happens after hours'],
+  [/the size of your home, the number of bedrooms and bathrooms, and how long since the last professional clean/g, 'the square footage, the number of restrooms and how often you want service'],
+  [/every home is different/g, 'every space is different'],
+  [/A maintained home takes less time/g, 'A maintained office takes less time'],
+  [/a home that has not been cleaned in a while/g, 'a space that has not been cleaned in a while'],
+  [/visit to your ([A-Z][\w .'-]*?) home/g, 'visit to your $1 business'], [/at your ([A-Z][\w .'-]*?) home/g, 'at your $1 business'],
+  [/homeowners who look for/g, 'business owners who look for'], [/house cleaning services nearby/g, 'commercial cleaning nearby'],
+  [/Why ([A-Z][\w .'-]*?) (homeowners|families|residents|clients) choose/g, 'Why $1 businesses choose'],
+  [/Real homes, real results/g, 'Our detail-first work (photos from homes we clean)'],
+  [/Office cleaning results from our team/g, 'Our detail-first work (photos from homes we clean)'],
+  [/Perfect Services office cleaning · serving/g, 'Perfect Services detail-first cleaning · serving'],
+  [/after office cleaning by Perfect Services/g, 'cleaned by Perfect Services'],
+];
+const bizCopy = (html) => BIZ_COPY.reduce((h, [re, to]) => h.replace(re, to), html);
+
 function write(rel, html, { sitemap = true, priority = 0.6, lastmod = TODAY } = {}) {
+  if (/(^|\/)(services|areas\/[\w-]+)\/commercial-office-cleaning\/index\.html$/.test(rel.replace(/\\/g, '/'))) html = bizCopy(html);
   const file = path.join(ROOT, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
@@ -309,7 +341,7 @@ function buildServices() {
     const faqs = svc.faqs.map(([q, a]) => [fill(q), fill(a)]);
     const rel = relatedPosts({ svc });
     write(`services/${svc.slug}/index.html`, layout({
-      title: `${svc.name} Greer, SC | Free In-Home Estimate | Perfect Services`,
+      title: svc.slug === 'commercial-office-cleaning' ? 'Office & Commercial Cleaning in Greer, SC | Free Estimate' : `${svc.name} Greer, SC | Free In-Home Estimate | Perfect Services`,
       description: fitDescParts(`${svc.short} across Greer, Greenville and the Upstate, ${STARS}.`, PITCH[svc.slug], `Free in-home estimate: ${TEL}.`, `Free estimate, no commitment.`),
       canonical: serviceUrl(svc), image: svc.images[0], current: 'services',
       jsonld: [{ '@type': 'Service', name: svc.name, serviceType: svc.name, description: svc.summary, provider: BUSINESS, areaServed: cities.map((c) => ({ '@type': 'City', name: c.full })), url: `${D}${serviceUrl(svc)}` }, crumbsLD(items2), faqLD(faqs)],
@@ -718,7 +750,7 @@ function patchExisting() {
     const svc = serviceBySlug[p.service];
     if (svc) {
       const seed = hash(p.slug);
-      const block = `<!--ps-links--><section class="lp alt"><div class="wrap"><h2>${esc(svc.name)} near you</h2><p>Perfect Services offers <a href="${serviceUrl(svc)}">${esc(svc.short.toLowerCase())}</a> in Greer and across the Upstate. Pick your city to see what is included, prices and local answers. Related: ${pairsOf(svc).map((s, k) => `<a href="${serviceUrl(s)}">${esc(anchorKw(s, seed + k))}</a>`).join(', ')}.</p>${cityLinks(cities.filter(isCore), (c) => cityServiceUrl(c, svc), (c) => `${esc(svc.short)} ${esc(c.full)}`)}</div></section><!--/ps-links-->\n`;
+      const block = `<!--ps-links--><section class="lp alt"><div class="wrap"><h2>${esc(svc.name)} near you</h2><p>Perfect Services offers <a href="${serviceUrl(svc)}">${esc(svc.short.toLowerCase())}</a> in Greer and across the Upstate. Pick your city to see what is included and local answers. Related: ${pairsOf(svc).map((s, k) => `<a href="${serviceUrl(s)}">${esc(anchorKw(s, seed + k))}</a>`).join(', ')}.</p>${cityLinks(cities.filter(isCore), (c) => cityServiceUrl(c, svc), (c) => `${esc(svc.short)} ${esc(c.full)}`)}</div></section><!--/ps-links-->\n`;
       html = html.replace(/(<section class="related")/, `${block}$1`);
     }
     fs.writeFileSync(f, withAnalytics(html));
