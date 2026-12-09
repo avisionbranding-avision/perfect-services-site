@@ -697,6 +697,25 @@ ${own.length ? `<h2 style="margin-bottom:24px">Latest from ${esc(city.name)}</h2
 }
 
 
+
+// JMR-style award card: testimonial video in the background, award text on the left, seal on the right and a play
+// button. Used on the home page (between <!--aw-card--> markers) and on /awards/.
+const G_ICO = '<svg class="g-ico" viewBox="0 0 48 48" aria-label="Google review"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
+function awardCard(link = true) {
+  return `<div class="aw-card aw-play">
+      <video class="aw-vid" src="/video/client-testimonial.mp4" poster="/video/client-testimonial.jpg" preload="none" playsinline aria-label="Client testimonial, Perfect Services house cleaning in Greer, SC"></video>
+      <div class="aw-shade"></div>
+      <div class="aw-copy">
+        <span class="aw-kicker">BusinessRate Award</span>
+        <p class="aw-big">Best of <b>Greer 2026</b></p>
+        <p class="aw-txt">Award winner: Best Cleaners in Greer, South Carolina, November 2026. Based on our Google reviews, not by application or nomination.</p>
+        ${link ? '<a class="btn btn-white" href="/awards/">See the award</a>' : '<a class="btn btn-white" href="/#estimate">Get my free estimate</a>'}
+      </div>
+      <button class="aw-play-btn" type="button" aria-label="Play the client testimonial video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+      <img class="aw-seal" src="/images/best-cleaners-greer-2026.svg" alt="Best Cleaners in Greer, November 2026, BusinessRate Award winner: Perfect Services Painting &amp; Cleaning" width="320" height="360" loading="lazy">
+    </div>
+    <script>document.querySelectorAll('.aw-play-btn').forEach(function(b){b.addEventListener('click',function(){var c=b.closest('.aw-play'),v=c.querySelector('video');c.classList.add('playing');v.controls=true;v.play();});});</script>`;
+}
 // ---------- award page: Best Cleaners in Greer, November 2026 (BusinessRate letter, based on Google reviews) ----------
 const AWARD = { name: 'Best Cleaners in Greer', month: 'November 2026', by: 'BusinessRate', seal: 'best-cleaners-greer-2026.svg' };
 const RV = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'reviews.json'), 'utf8')); } catch { return { rating: 5, total: 14 }; } })();
@@ -727,7 +746,7 @@ function buildAwards() {
 </div></section>
 <section class="lp alt"><div class="wrap cols"><div class="prose">
 <h2>The award letter</h2>
-<p>This is the letter we received from ${AWARD.by}: “Perfect Services Painting &amp; Cleaning has been named the Best Cleaners in Greer for November 2026, an honor based on verified data from Google Reviews.” Personal details on the letter are blurred.</p>
+<p>This is the letter we received from ${AWARD.by}: “Perfect Services Painting &amp; Cleaning has been named the Best Cleaners in Greer for November 2026, an honor based on verified data from Google Reviews.”</p>
 <p>The letter also says it best: the award was earned “not by application or nomination, but by the authentic feedback of your own customers.” Every one of those reviews came from a real home we cleaned.</p>
 <p><a class="blue-link" href="${site.googleBusinessProfile}" target="_blank" rel="noopener">Read the Google reviews behind the award →</a></p>
 </div><figure class="team-local aw-letter"><img src="/images/best-cleaners-greer-2026-letter.jpg" alt="BusinessRate award letter naming Perfect Services Painting &amp; Cleaning the Best Cleaners in Greer for November 2026" width="834" height="948" loading="lazy"><figcaption><strong>BusinessRate award letter.</strong> Best Cleaners in Greer, ${AWARD.month}.</figcaption></figure></div></section>
@@ -737,7 +756,11 @@ function buildAwards() {
 <p>Our Brazilian detail-first method is the reason clients write about us. Every surface is hand-wiped, including the baseboards, door frames, behind the toilet and the corners a rushed clean skips. Every visit follows a written room-by-room checklist, and we bring all supplies.</p>
 <ul class="aw-list"><li><a href="/areas/greer-sc/house-cleaning/">Recurring house cleaning</a> (weekly, every two weeks or monthly)</li><li><a href="/services/deep-cleaning/">Deep cleaning</a> and <a href="/services/move-in-move-out-cleaning/">move-in and move-out cleaning</a></li><li><a href="/services/airbnb-vacation-rental-cleaning/">Airbnb turnovers</a> and <a href="/services/commercial-office-cleaning/">office cleaning</a></li></ul>
 </div><figure class="team-local"><img src="/images/perfect-services-team.jpg" alt="Regiani and Tony, the award-winning Perfect Services house cleaning team in Greer, SC" width="768" height="1024" loading="lazy"><figcaption><strong>Regiani and Tony.</strong> Best Cleaners in Greer, ${AWARD.month}.</figcaption></figure></div></section>
-<section class="lp alt"><div class="wrap"><h2>What clients say after the job is done</h2><div class="aw-row aw-row3">${revs}</div></div></section>
+<section class="aw"><div class="wrap">
+<div class="aw-head"><h2 class="aw-title"><span>What clients say</span><b>after the job is done</b></h2><a class="aw-rating" href="${site.googleBusinessProfile}" target="_blank" rel="noopener"><b>${RV.rating.toFixed(1)}</b><span><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><small>${RV.total} reviews on Google</small></span></a></div>
+${awardCard(false)}
+<div class="aw-row aw-row3">${REVIEWS.map((r) => `<figure class="rv">${G_ICO}<div class="rv-h"><span class="av" aria-hidden="true">${esc(r.who[0])}</span><div><cite>${esc(r.who)}</cite><span class="stars" aria-label="5 stars">★★★★★</span> <small>Google review</small></div></div><blockquote>${esc(r.text)}</blockquote></figure>`).join('')}</div>
+</div></section>
 <section class="lp"><div class="wrap"><h2>Award-winning cleaning services near you</h2><p class="lead">The award is for Greer, our home base. The same team, checklist and method serve these Upstate cities every week, ordered by how many people search for house cleaning there.</p><ul class="aw-cities">${coreByVol().map((c) => `<li><a href="${cityServiceUrl(c, services[0])}">House cleaning in ${esc(c.full)}<small>${c.isBase ? 'Our home base' : `${c.distRound} miles from Greer`}</small></a></li>`).join('')}</ul><p style="margin-top:16px"><a class="blue-link" href="/areas/">See all ${cities.length} areas we serve →</a></p></div></section>
 <section class="lp alt"><div class="wrap prose">${faqHTML(faqs, 'Questions about the award')}</div></section>
 <section class="lp"><div class="wrap">${cta()}</div></section>`,
@@ -804,6 +827,7 @@ function patchExisting() {
   const ipath = path.join(ROOT, 'index.html');
   let index = fs.readFileSync(ipath, 'utf8');
   index = fixNav(index);
+  index = index.replace(/<!--aw-card-->[\s\S]*?<!--\/aw-card-->/, `<!--aw-card-->${awardCard(true)}<!--/aw-card-->`);
   index = index.replace(/href="css\/style\.css(\?v=[\w]+)?"/, `href="css/style.css?v=${CSSV}"`);
   index = index.replace(/<small data-rv-total>\d+ reviews on Google<\/small>/, `<small data-rv-total>${RV.total} reviews on Google</small>`);
   index = index.replace(/<div class="svc-body"><h3>(.*?)<\/h3><p>(.*?)<\/p><a href="[^"]*">[^<]*<\/a><\/div>/g, (m, h, p) => (svcMap[h] ? `<div class="svc-body"><h3>${h}</h3><p>${p}</p><a href="${serviceUrl(serviceBySlug[svcMap[h]])}">See ${h.toLowerCase()} →</a></div>` : m));

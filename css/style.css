@@ -285,3 +285,15 @@ footer a:hover{color:var(--cyan)}
 .aw-hero .hero-actions{margin-top:26px}
 .aw-list{margin:14px 0 0 20px}.aw-list li{margin:6px 0}
 .team-local.aw-letter img{aspect-ratio:auto;height:auto;object-fit:contain}
+/* award card with the testimonial video (JMR style) */
+.aw-play{background:#062A48}
+.aw-play .aw-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;background:#062A48}
+.aw-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(6,42,72,.96) 0%,rgba(8,52,92,.82) 45%,rgba(11,63,110,.5) 100%);transition:opacity .3s}
+.aw-play-btn{position:absolute;left:52%;top:50%;transform:translate(-50%,-50%);width:92px;height:92px;border-radius:50%;background:rgba(13,13,13,.72);border:3px solid rgba(255,255,255,.9);display:grid;place-items:center;cursor:pointer;transition:transform .2s,opacity .3s;z-index:2}
+.aw-play-btn svg{width:42px;height:42px;margin-left:5px}
+.aw-play-btn:hover{transform:translate(-50%,-50%) scale(1.07)}
+.aw-play .aw-big b{color:#5BA8F0}
+.aw-play.playing .aw-copy,.aw-play.playing .aw-seal,.aw-play.playing .aw-shade,.aw-play.playing .aw-play-btn{opacity:0;pointer-events:none}
+.aw-play.playing .aw-vid{z-index:3;object-fit:contain;background:#000}
+@media (max-width:980px){.aw-play-btn{position:relative;left:auto;top:auto;transform:none;margin:4px 24px 0}.aw-play-btn:hover{transform:scale(1.05)}.aw-play.playing{min-height:560px}}
+.aw-play.playing{min-height:620px}
