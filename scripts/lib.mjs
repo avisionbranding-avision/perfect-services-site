@@ -11,6 +11,9 @@ export const services = readJSON('data/services.json');
 // Keyword research (Google Trends + Search Console), see data/keywords.json
 export const keywords = readJSON('data/keywords.json');
 export const relatedKeywords = (svcSlug) => keywords.byService[svcSlug] || keywords.priority.slice(0, 3);
+// Monthly searches for '<cleaning> <city> sc' (data/keywords.json cityVolume). Higher volume = higher priority.
+export const cityVolume = (slugOrCity) => (keywords.cityVolume || {})[typeof slugOrCity === 'string' ? slugOrCity : slugOrCity.slug] || 0;
+export const byVolume = (a, b) => cityVolume(b) - cityVolume(a) || a.dist - b.dist;
 const allCities = readJSON('data/cities.json');
 
 export const slugify = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
@@ -205,8 +208,9 @@ export function gbpPlan(day) {
   const base = cities.find((c) => c.isBase);
   // Posts link only to pages Google may index (core cities), where the search volume is.
   const others = cities.filter((c) => !c.isBase && (!site.coreCities || site.coreCities.includes(c.slug)));
+  const weighted = [...others].sort(byVolume).flatMap((c) => Array(Math.max(1, Math.min(4, Math.round(cityVolume(c) / 100)))).fill(c));
   const pairs = [];
-  for (let r = 0; r < services.length; r++) others.forEach((c, ci) => pairs.push([c, services[(ci + r) % services.length]]));
+  for (let r = 0; r < services.length; r++) weighted.forEach((c, ci) => pairs.push([c, services[(ci + r) % services.length]]));
   const plan = [[base, services[d % services.length]]];
   for (let k = 0; k < n - 1 && pairs.length; k++) plan.push(pairs[(d * (n - 1) + k) % pairs.length]);
   return plan.map(([c, s], i) => ({
@@ -227,7 +231,7 @@ export function topicQueue() {
   // Order: for each angle, one article per city before any city gets a second one (k = which of the
   // city's rotated services), so every region gets fresh content as early as possible.
   for (let a = 0; a < maxAngles; a++) {
-    for (let k = 0; k < services.length; k++) cities.forEach((city, ci) => {
+    for (let k = 0; k < services.length; k++) [...cities].sort(byVolume).forEach((city, ci) => {
       if (site.greerDailyPerService && city.isBase) return; // the base city has its own daily queue
       if (site.coreCities && !site.coreCities.includes(city.slug)) return; // articles only for the core cities
       [rotate(services, ci + a)[k]].forEach((svc) => {

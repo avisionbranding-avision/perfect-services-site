@@ -35,11 +35,28 @@ developers.google.com/search, support.google.com/business, web.dev).
 
 ## Steps
 
-1. **Data (Chrome, Search Console, property `sc-domain:perfectservicespaintingcleaning.com`, Google account that has access).**
+1. **Data (Chrome "GABRIEL", Search Console, property `sc-domain:perfectservicespaintingcleaning.com`, Google account avisionbranding@gmail.com).**
    - Performance > Search results, last 28 days: total clicks, impressions, CTR, position. Top 25 queries and top 25 pages.
    - Pages report: indexed, not indexed, and each reason with its count. Note any new reason.
    - Experience / Enhancements: any new error in breadcrumbs, local business or video.
    - Look for queries with many impressions and position 8-20 (the "almost page 1" list). These are the best targets.
+1b. **Demand: the site follows the searches with the most volume (every day).**
+   - Save today's Search Console numbers to `data/search-console.json`: move the current file's `date`, `period`,
+     `totals` and `queries` into `previous`, then write today's totals and the top queries as
+     `[query, clicks, impressions, position]` (at least the top 50).
+   - **Every Monday (or when `volumeUpdated` is older than 7 days)**, refresh monthly volume, free, no account:
+     `https://www.wordstream.com/keywords` (Google Ads data). Run "house cleaning" with State = South Carolina, and
+     "house cleaning <city> sc" with United States for each core city plus Easley, Five Forks and Boiling Springs.
+     Write the results to `data/keywords.json` (`googleAdsVolumeSC`, `cityVolume`) and add the date to `_source`.
+     Google groups close variants (maid service = cleaning services = cleaning company) into one number.
+   - Run `node scripts/keyword-priorities.mjs`. It ranks city pages and terms by volume × (gap between our position and
+     position 3), and lists the queries that grew since yesterday (`movers`).
+   - The meta do dia comes from the top of `focusToday` unless step 4.1 (indexing problem) applies. The build already
+     orders internal links, blog topics and Google Business Profile posts by `cityVolume`, so updating the volumes is
+     enough to shift where the site pushes. A non-core city with more monthly volume than the smallest core city is a
+     candidate to become core (one per week at most, with its own local facts; never mass pages): ask Gabriel first.
+   - "near me" terms (the biggest volumes) are decided mostly by the Google Business Profile: when they lead
+     `focusToday`, the action for Gabriel is reviews, photos and a post, and the site action is the core city page.
 2. **Leads (Google Analytics 4).** Account "Perfect Services" (406098503), property "Perfect Services - Site"
    (551745887), web stream G-1WQD85MDY5, opened with the same Google account in Chrome
    (`https://analytics.google.com/analytics/web/#/a406098503p551745887/`). The site sends GA4 directly with gtag

@@ -1,0 +1,16 @@
+{
+ "_how": "Rotina diária: Search Console > Desempenho, últimos 28 dias. queries = [consulta, cliques, impressões, posição]. Guardar o snapshot anterior em 'previous' antes de sobrescrever.",
+ "date": "2026-12-09",
+ "period": "2026-11-10 a 2026-12-07",
+ "totals": { "clicks": 7, "impressions": 3560, "ctr": 0.2, "position": 35.3 },
+ "queries": [
+  ["cleaning services near me", 0, 125, 15.9], ["office cleaning near me", 0, 120, 64.8], ["house cleaning services", 0, 110, 19.2],
+  ["house cleaning services near me", 0, 102, 15.9], ["home cleaning services", 0, 74, 19.0], ["cleaning services", 0, 72, 18.1],
+  ["home cleaning near me", 0, 71, 15.5], ["house cleaning near me", 0, 64, 18.8], ["business cleaning services near me", 0, 57, 77.5],
+  ["residential cleaning service near me", 0, 54, 20.5], ["house cleaners near me", 0, 52, 16.3], ["house cleaners", 0, 31, 24.5],
+  ["house cleaning", 0, 30, 16.9], ["weekly maid service", 0, 22, 15.2], ["maid services near me", 0, 22, 17.4], ["home cleaners near me", 0, 22, 17.5],
+  ["housekeeping services near me", 0, 20, 18.4], ["maid service near me", 0, 19, 19.1], ["maid services greenville", 0, 10, 49.4],
+  ["house cleaners greenville", 0, 8, 48.2], ["maid service greer sc", 0, 7, 46.4], ["house cleaning greer sc", 0, 7, 71.3]
+ ],
+ "previous": null
+}

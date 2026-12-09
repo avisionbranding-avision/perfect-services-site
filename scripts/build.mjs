@@ -143,6 +143,10 @@ const cityBlogUrl = (c) => `/blog/${c.slug}/`;
 const postUrl = (p) => `/blog/${p.slug}`;
 // Internal links point only to pages Google may index: core-city service pages, else the city page.
 const isCore = (c) => !site.coreCities || site.coreCities.includes(c.slug);
+const VOL = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'keywords.json'), 'utf8')).cityVolume || {}; } catch { return {}; } })();
+const vol = (c) => VOL[c.slug] || 0;
+// Core cities ordered by monthly search volume (data/keywords.json): Greenville first, then Spartanburg, Greer...
+const coreByVol = () => cities.filter(isCore).sort((a, b) => vol(b) - vol(a) || a.dist - b.dist);
 const linkCityService = (c, s) => (isCore(c) ? cityServiceUrl(c, s) : cityUrl(c));
 // Formula articles kept online but noindex (see buildPosts): never listed or linked from other pages.
 const THIN_RE = /-zip-\d{5}$|-near-i-\d+-in-|-for-homes-near-|-along-|pollen-season/;
@@ -373,7 +377,7 @@ function buildServices() {
 <aside class="side-facts"><h3>${esc(svc.name)} at a glance</h3><dl><dt>Service area</dt><dd>Greer + ${cities.length - 1} nearby cities</dd><dt>Estimate</dt><dd>Free, in your home</dd><dt>Method</dt><dd>Brazilian detail-first</dd><dt>Supplies</dt><dd>We bring everything</dd></dl><a class="btn btn-blue" href="/#estimate">Get my free estimate</a></aside></div></section>
 <section class="lp alt"><div class="wrap"><h2>Real homes, real results</h2>${gallery(rotate(svc.images, seed, 4), svc, null, seed)}</div></section>
 <section class="lp"><div class="wrap prose"><h2>What we look at in your free estimate visit</h2><div class="table-wrap"><table><thead><tr><th>Factor</th><th>Why it matters</th></tr></thead><tbody>${svc.priceFactors.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table></div>${faqHTML(faqs)}${faqMore(svc.slug)}</div></section>
-<section class="lp alt"><div class="wrap"><h2>${esc(svc.name)} by city</h2>${cityLinks(cities.filter(isCore), (c) => cityServiceUrl(c, svc), (c) => `${esc(svc.short)} ${esc(c.full)}`)}<p style="margin-top:16px"><a class="blue-link" href="/areas/">See all areas we serve →</a></p></div></section>
+<section class="lp alt"><div class="wrap"><h2>${esc(svc.name)} by city</h2>${cityLinks(coreByVol(), (c) => cityServiceUrl(c, svc), (c) => `${esc(svc.short)} ${esc(c.full)}`)}<p style="margin-top:16px"><a class="blue-link" href="/areas/">See all areas we serve →</a></p></div></section>
 <section class="related"><div class="wrap"><h2>${esc(svc.short)} guides</h2><div class="post-grid">${rel.map(postCard).join('')}</div></div></section>
 <section class="lp"><div class="wrap">${cta()}</div></section>`,
     }), { priority: 0.8 });
@@ -545,6 +549,8 @@ function buildCityService(city, svc) {
 <p>${esc(localParagraph(city, svc, seed >> 3))}</p>
 <p>${esc(svc.short)} in ${esc(city.name)} is done by Regiani and Tony, the Brazilian team behind Perfect Services, ${city.isBase ? 'based right here in Greer' : `based about ${city.drive} minutes away in Greer`}. Every visit follows a written checklist, and the free in-home estimate is where we plan it with you.</p>
 <p>${pairParagraph(city, svc, seed)}</p>
+${coreHouse && vol(city) >= 100 ? `<h2>Cleaning services, maid service or a cleaning company in ${esc(city.name)}?</h2>
+<p>People in ${esc(city.name)} search for all three, and they usually want the same thing: a trusted team that cleans the house on a schedule. With Perfect Services it is one service: recurring house cleaning (weekly, every two weeks or monthly) done by Regiani and Tony, plus deep cleaning and move-out cleaning when you need them. We bring all supplies, follow a written room-by-room checklist and start with a free in-home estimate in ${esc(city.name)}.</p>` : ''}
 <h2>What our ${esc(svc.short.toLowerCase())} in ${esc(city.name)} includes</h2>${isCore(city) ? roomChecklist(svc.includes) : `<ul class="chk">${shuffle(svc.includes, seed).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`}
 <h2>Why ${esc(city.name)} ${audience} choose Perfect Services</h2><ul>
 <li><strong>Brazilian detail-first method.</strong> Every surface is hand-wiped, including the edges, corners and baseboards a rushed clean skips.</li>
@@ -713,7 +719,7 @@ function buildAwards() {
 <p><a class="blue-link" href="${site.googleBusinessProfile}" target="_blank" rel="noopener">Read all ${RV.total} reviews on Google →</a></p>
 </div><figure class="team-local"><img src="/images/perfect-services-team.jpg" alt="Regiani and Tony, the award-winning Perfect Services cleaning team in Greer, SC" width="768" height="1024" loading="lazy"><figcaption><strong>Regiani and Tony.</strong> Best Cleaners in Greer, ${AWARD.month}.</figcaption></figure></div></section>
 <section class="lp"><div class="wrap"><h2>What clients say after the job is done</h2><div class="aw-row aw-row3">${revs}</div></div></section>
-<section class="lp alt"><div class="wrap"><h2>The same award-winning team in your city</h2><p class="lead">The award is for Greer, our home base. The same team, checklist and method serve these Upstate cities every week.</p><ul class="aw-cities">${cities.filter(isCore).map((c) => `<li><a href="${cityServiceUrl(c, services[0])}">House cleaning in ${esc(c.full)}<small>${c.isBase ? 'Our home base' : `${c.distRound} miles from Greer`}</small></a></li>`).join('')}</ul><p style="margin-top:16px"><a class="blue-link" href="/areas/">See all ${cities.length} areas we serve →</a></p></div></section>
+<section class="lp alt"><div class="wrap"><h2>The same award-winning team in your city</h2><p class="lead">The award is for Greer, our home base. The same team, checklist and method serve these Upstate cities every week.</p><ul class="aw-cities">${coreByVol().map((c) => `<li><a href="${cityServiceUrl(c, services[0])}">House cleaning in ${esc(c.full)}<small>${c.isBase ? 'Our home base' : `${c.distRound} miles from Greer`}</small></a></li>`).join('')}</ul><p style="margin-top:16px"><a class="blue-link" href="/areas/">See all ${cities.length} areas we serve →</a></p></div></section>
 <section class="lp"><div class="wrap">${cta()}</div></section>`,
   }), { priority: 0.6 });
 }
@@ -780,7 +786,7 @@ function patchExisting() {
   index = fixNav(index);
   index = index.replace(/<small data-rv-total>\d+ reviews on Google<\/small>/, `<small data-rv-total>${RV.total} reviews on Google</small>`);
   index = index.replace(/<div class="svc-body"><h3>(.*?)<\/h3><p>(.*?)<\/p><a href="[^"]*">[^<]*<\/a><\/div>/g, (m, h, p) => (svcMap[h] ? `<div class="svc-body"><h3>${h}</h3><p>${p}</p><a href="${serviceUrl(serviceBySlug[svcMap[h]])}">See ${h.toLowerCase()} →</a></div>` : m));
-  index = index.replace(/<ul class="city-list">[\s\S]*?<\/ul>(?:\s*<p class="core-links">[\s\S]*?<\/p>)?(\s*<a class="btn btn-blue" href="#estimate")/, `<ul class="city-list">${cities.slice(0, 12).map((c) => `<li><a href="${cityUrl(c)}" style="text-decoration:none">${esc(c.name)}<small>${c.isBase ? esc(c.zips.join(', ')) : `${c.distRound} mi · ${esc(c.st)}`}</small></a></li>`).join('')}<li><a href="/areas/" style="text-decoration:none;color:var(--blue)">${cities.length > 12 ? `+ ${cities.length - 12} more areas` : 'All areas we serve'}<small>See the full list</small></a></li></ul>\n      <p class="core-links" style="margin-top:18px">House cleaning near you: ${cities.filter(isCore).map((c) => `<a class="blue-link" href="${cityServiceUrl(c, services[0])}">house cleaning in ${esc(c.full)}</a>`).join(', ')}.</p>$1`);
+  index = index.replace(/<ul class="city-list">[\s\S]*?<\/ul>(?:\s*<p class="core-links"[^>]*>[\s\S]*?<\/p>)?(\s*<a class="btn btn-blue" href="#estimate")/, `<ul class="city-list">${cities.slice(0, 12).map((c) => `<li><a href="${cityUrl(c)}" style="text-decoration:none">${esc(c.name)}<small>${c.isBase ? esc(c.zips.join(', ')) : `${c.distRound} mi · ${esc(c.st)}`}</small></a></li>`).join('')}<li><a href="/areas/" style="text-decoration:none;color:var(--blue)">${cities.length > 12 ? `+ ${cities.length - 12} more areas` : 'All areas we serve'}<small>See the full list</small></a></li></ul>\n      <p class="core-links" style="margin-top:18px">House cleaning near you: ${coreByVol().map((c) => `<a class="blue-link" href="${cityServiceUrl(c, services[0])}">house cleaning in ${esc(c.full)}</a>`).join(', ')}.</p>$1`);
   index = index.replace(/"areaServed":\[[\s\S]*?\],\n/, `"areaServed":${JSON.stringify(cities.map((c) => ({ '@type': 'City', name: c.full })))},\n`);
   // Link every directory profile the monitor has found (same business, same details everywhere)
   try {
@@ -803,7 +809,7 @@ function patchExisting() {
     const svc = serviceBySlug[p.service];
     if (svc) {
       const seed = hash(p.slug);
-      const block = `<!--ps-links--><section class="lp alt"><div class="wrap"><h2>${esc(svc.name)} near you</h2><p>Perfect Services offers <a href="${serviceUrl(svc)}">${esc(svc.short.toLowerCase())}</a> in Greer and across the Upstate. Pick your city to see what is included and local answers. Related: ${pairsOf(svc).map((s, k) => `<a href="${serviceUrl(s)}">${esc(anchorKw(s, seed + k))}</a>`).join(', ')}.</p>${cityLinks(cities.filter(isCore), (c) => cityServiceUrl(c, svc), (c) => `${esc(svc.short)} ${esc(c.full)}`)}</div></section><!--/ps-links-->\n`;
+      const block = `<!--ps-links--><section class="lp alt"><div class="wrap"><h2>${esc(svc.name)} near you</h2><p>Perfect Services offers <a href="${serviceUrl(svc)}">${esc(svc.short.toLowerCase())}</a> in Greer and across the Upstate. Pick your city to see what is included and local answers. Related: ${pairsOf(svc).map((s, k) => `<a href="${serviceUrl(s)}">${esc(anchorKw(s, seed + k))}</a>`).join(', ')}.</p>${cityLinks(coreByVol(), (c) => cityServiceUrl(c, svc), (c) => `${esc(svc.short)} ${esc(c.full)}`)}</div></section><!--/ps-links-->\n`;
       html = html.replace(/(<section class="related")/, `${block}$1`);
     }
     fs.writeFileSync(f, withAnalytics(html));
@@ -902,7 +908,7 @@ function writeStatus(urlCount) {
       `${D}/`, `${D}/services/`, `${D}/areas/`, `${D}/faq/`, `${D}/blog`,
       ...cities.map((c) => `${D}${cityUrl(c)}`),
       ...services.map((s) => `${D}${serviceUrl(s)}`),
-      ...cities.filter(isCore).flatMap((c) => services.map((s) => `${D}${cityServiceUrl(c, s)}`)),
+      ...coreByVol().flatMap((c) => services.map((s) => `${D}${cityServiceUrl(c, s)}`)),
       ...cities.map((c) => `${D}${cityBlogUrl(c)}`),
       ...listPosts.filter((p) => !p.legacy && p.city === 'greer-sc').map((p) => `${D}${postUrl(p)}`),
       ...listPosts.filter((p) => !p.legacy && p.city !== 'greer-sc').map((p) => `${D}${postUrl(p)}`),
