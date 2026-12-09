@@ -868,7 +868,11 @@ function buildSitemap() {
     .map((u) => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod><priority>${u.priority.toFixed(1)}</priority></url>`).join('\n');
   fs.writeFileSync(LASTMOD_FILE, `${JSON.stringify(LASTMOD)}\n`);
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`);
-  fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /thank-you.html\nDisallow: /thank-you\nDisallow: /data/\nDisallow: /scripts/\nDisallow: /content/\nDisallow: /functions/\n\nSitemap: ${D}/sitemap.xml\n`);
+  // Search engines and AI answer engines are welcome (owner's decision, 2026-12-09). A crawler named in a group
+  // ignores the '*' group, so every name shares the same rules: everything allowed except the private paths.
+  const BOTS = ['Googlebot', 'Googlebot-Image', 'Google-Extended', 'Bingbot', 'Applebot', 'OAI-SearchBot', 'ChatGPT-User', 'GPTBot',
+    'Claude-SearchBot', 'Claude-User', 'ClaudeBot', 'PerplexityBot', 'Perplexity-User', 'DuckAssistBot', 'MistralAI-User', '*'];
+  fs.writeFileSync(path.join(ROOT, 'robots.txt'), `${BOTS.map((b) => `User-agent: ${b}`).join('\n')}\nAllow: /\nDisallow: /thank-you.html\nDisallow: /thank-you\nDisallow: /data/\nDisallow: /scripts/\nDisallow: /content/\nDisallow: /functions/\n\nSitemap: ${D}/sitemap.xml\n`);
   return seen.size;
 }
 
