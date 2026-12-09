@@ -728,7 +728,7 @@ function buildAwards() {
 <p>This is the letter we received from ${AWARD.by}: “Perfect Services Painting &amp; Cleaning has been named the Best Cleaners in Greer for November 2026, an honor based on verified data from Google Reviews.” Personal details on the letter are blurred.</p>
 <p>The letter also says it best: the award was earned “not by application or nomination, but by the authentic feedback of your own customers.” Every one of those reviews came from a real home we cleaned.</p>
 <p><a class="blue-link" href="${site.googleBusinessProfile}" target="_blank" rel="noopener">Read the Google reviews behind the award →</a></p>
-</div><figure class="team-local"><img src="/images/best-cleaners-greer-2026-letter.jpg" alt="BusinessRate award letter naming Perfect Services Painting &amp; Cleaning the Best Cleaners in Greer for November 2026" width="900" height="1204" loading="lazy"><figcaption><strong>BusinessRate award letter.</strong> Best Cleaners in Greer, ${AWARD.month}.</figcaption></figure></div></section>
+</div><figure class="team-local"><img src="/images/best-cleaners-greer-2026-letter.jpg" alt="BusinessRate award letter naming Perfect Services Painting &amp; Cleaning the Best Cleaners in Greer for November 2026" width="834" height="948" loading="lazy"><figcaption><strong>BusinessRate award letter.</strong> Best Cleaners in Greer, ${AWARD.month}.</figcaption></figure></div></section>
 <section class="lp"><div class="wrap cols"><div class="prose">
 <h2>Local, professional house cleaning by the owners</h2>
 <p>Perfect Services is Regiani and Tony, a Brazilian-owned, local cleaning company based in Greer. There is no franchise office and no rotating crew: the owners clean your home, and you talk to them directly.</p>
