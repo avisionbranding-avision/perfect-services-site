@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T21:45:00Z",
+  "checkedAt": "2026-12-09T00:50:00Z",
   "overall": "error",
   "checks": [
     {
@@ -24,19 +24,19 @@
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "error",
-      "detail": "Rotina diária de hoje (08/12) não publicou: nenhum commit \"Daily articles\" hoje. Verificar a rotina das 7h."
+      "detail": "Rotina diária de ontem (08/12) não publicou: nenhum commit \"Daily articles\" desde 07/12. Verificar a rotina das 7h."
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "warning",
-      "detail": "Nenhum artigo de hoje (08/12) publicado; esperado 2"
+      "detail": "Nenhum artigo de 08/12 publicado; último dia com artigos foi 07/12 (esperado 2 por dia)"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "warning",
-      "detail": "Posts do Google de hoje (08/12) ainda não foram gerados"
+      "detail": "Posts do Google de 08/12 não foram gerados (último: 07/12)"
     },
     {
       "id": "greer_queue",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-09T00:50:00Z",
+      "overall": "error",
+      "summary": "Rotina diária de 08/12 não publicou; resto ok"
+    },
     {
       "at": "2026-12-08T21:45:00Z",
       "overall": "error",
@@ -371,11 +376,6 @@
       "at": "2026-11-28T09:45:00Z",
       "overall": "error",
       "summary": "Rotina diária ainda sem artigos desde 26/11; site e links ok; 6 cidades e 3 diretórios verificados; nada corrigido"
-    },
-    {
-      "at": "2026-11-28T06:50:00Z",
-      "overall": "error",
-      "summary": "Rotina diária de 27/11 ainda sem artigos; site e links ok; 6 cidades e 3 diretórios verificados; nada corrigido"
     }
   ]
 }
