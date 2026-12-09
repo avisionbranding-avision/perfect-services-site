@@ -214,7 +214,7 @@ ${body}
 </main>
 <footer><div class="wrap">
   <div><img src="/images/logo.png" alt="Perfect Services" loading="lazy"><p>Brazilian-style house cleaning, maid service and commercial cleaning in Greer, South Carolina, and ${cities.length} surrounding communities.</p>
-  <ul style="margin-top:16px"><li><a href="tel:${site.phone.replace(/-/g, '')}">${site.phoneDisplay}</a></li><li><a href="sms:${site.sms}">${site.smsDisplay} (text)</a></li><li><a href="mailto:${site.email}">${site.email}</a></li><li>${site.baseCity}, ${site.baseState} ${site.baseZip}</li><li>Open every day, 9 AM to 6 PM</li><li><a href="/awards/">Best Cleaners in Greer, Nov 2026</a></li></ul></div>
+  <ul style="margin-top:16px"><li><a href="tel:${site.phone.replace(/-/g, '')}">${site.phoneDisplay}</a></li><li><a href="sms:${site.sms}">${site.smsDisplay} (text)</a></li><li><!--email_off--><a href="mailto:${site.email}">${site.email}</a><!--/email_off--></li><li>${site.baseCity}, ${site.baseState} ${site.baseZip}</li><li>Open every day, 9 AM to 6 PM</li><li><a href="/awards/">Best Cleaners in Greer, Nov 2026</a></li></ul></div>
   ${footerServices()}
   <div class="f-guides"><h3>Areas we serve</h3><ul>${cities.slice(0, 12).map((c) => `<li><a href="${cityUrl(c)}">House cleaning ${esc(c.full)}</a></li>`).join('')}<li><a href="/areas/">All ${cities.length} areas</a></li></ul></div>
   <p class="copy">© ${TODAY.slice(0, 4)} Perfect Services. House cleaning in Greer, SC and the Upstate. <a href="${site.instagram}" target="_blank" rel="noopener">Instagram @perfectservices</a></p>
@@ -525,7 +525,9 @@ function buildCityService(city, svc) {
     [`Can I book ${sLow} this week in ${city.name}?`, `Often, yes. Text or call ${site.phoneDisplay} and we tell you the next available opening for your ${city.zips[0]} address.`],
     ...(SERVICE_DEF[svc.slug] ? [SERVICE_DEF[svc.slug]] : []),
   ];
-  const faqs = [...intentFaqs.slice(0, 2), ...shuffle([...svc.faqs.map(([q, a]) => [fill(q, city), fill(a, city)]), ...cityFaqs(city, svc).slice(0, 3), ...intentFaqs.slice(2)], seed)];
+  // City pages keep only 2 of the service FAQs (the full list lives on the service hub and /faq/), so the
+  // Greenville, Spartanburg and Greer versions of one service stop sharing most of their text (Siteliner, Dec 2026).
+  const faqs = [...intentFaqs.slice(0, 2), ...shuffle([...rotate(svc.faqs, seed, 2).map(([q, a]) => [fill(q, city), fill(a, city)]), ...cityFaqs(city, svc).slice(0, 3), ...intentFaqs.slice(2)], seed)];
   const rel = relatedPosts({ city, svc });
   const imgs = rotate(svc.images, seed, 4);
   const coreHouse = isCore(city) && svc.slug === 'house-cleaning';
@@ -564,8 +566,7 @@ ${coreHouse && vol(city) >= 100 ? `<h2>Cleaning services, maid service or a clea
 <section class="lp alt"><div class="wrap"><h2>${esc(svc.short)} results from our team</h2>${gallery(imgs, svc, city, seed)}</div></section>
 <section class="lp"><div class="wrap prose">${intentBlocks(city, svc, seed)}
 <h3>What we look at when we visit for ${esc(sLow)} in ${esc(city.name)}</h3>
-<div class="table-wrap"><table><thead><tr><th>Factor</th><th>Why it matters</th></tr></thead><tbody>${svc.priceFactors.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table></div>
-<h2>Who books ${esc(sLow)} in ${esc(city.name)}</h2><ul>${svc.idealFor.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+<p>At your ${esc(city.name)} ${svc.slug === 'commercial-office-cleaning' ? 'space' : 'home'} we check ${esc(list(svc.priceFactors.map(([a]) => a.toLowerCase())))}. The full breakdown of each factor is on our <a href="${serviceUrl(svc)}">${esc(svc.name.toLowerCase())} page</a>.</p>
 </div></section>
 ${bookingBlock(city, svc, seed)}
 <section class="lp"><div class="wrap prose">
