@@ -143,6 +143,8 @@ const cityBlogUrl = (c) => `/blog/${c.slug}/`;
 const postUrl = (p) => `/blog/${p.slug}`;
 // Internal links point only to pages Google may index: core-city service pages, else the city page.
 const isCore = (c) => !site.coreCities || site.coreCities.includes(c.slug);
+// Cache-busting for the stylesheets: the version changes only when the CSS changes.
+const CSSV = hash(fs.readFileSync(path.join(ROOT, 'css', 'style.css'), 'utf8') + fs.readFileSync(path.join(ROOT, 'css', 'local.css'), 'utf8')).toString(36);
 const VOL = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'keywords.json'), 'utf8')).cityVolume || {}; } catch { return {}; } })();
 const vol = (c) => VOL[c.slug] || 0;
 // Core cities ordered by monthly search volume (data/keywords.json): Greenville first, then Spartanburg, Greer...
@@ -195,8 +197,8 @@ ${robots ? `<meta name="robots" content="${robots}">` : `<meta name="robots" con
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css">
-<link rel="stylesheet" href="/css/local.css">
+<link rel="stylesheet" href="/css/style.css?v=${CSSV}">
+<link rel="stylesheet" href="/css/local.css?v=${CSSV}">
 ${jsonld.length ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': jsonld })}</script>` : ''}
 ${ANALYTICS}
 </head>
@@ -802,6 +804,7 @@ function patchExisting() {
   const ipath = path.join(ROOT, 'index.html');
   let index = fs.readFileSync(ipath, 'utf8');
   index = fixNav(index);
+  index = index.replace(/href="css\/style\.css(\?v=[\w]+)?"/, `href="css/style.css?v=${CSSV}"`);
   index = index.replace(/<small data-rv-total>\d+ reviews on Google<\/small>/, `<small data-rv-total>${RV.total} reviews on Google</small>`);
   index = index.replace(/<div class="svc-body"><h3>(.*?)<\/h3><p>(.*?)<\/p><a href="[^"]*">[^<]*<\/a><\/div>/g, (m, h, p) => (svcMap[h] ? `<div class="svc-body"><h3>${h}</h3><p>${p}</p><a href="${serviceUrl(serviceBySlug[svcMap[h]])}">See ${h.toLowerCase()} →</a></div>` : m));
   index = index.replace(/<ul class="city-list">[\s\S]*?<\/ul>(?:\s*<p class="core-links"[^>]*>[\s\S]*?<\/p>)?(\s*<a class="btn btn-blue" href="#estimate")/, `<ul class="city-list">${cities.slice(0, 12).map((c) => `<li><a href="${cityUrl(c)}" style="text-decoration:none">${esc(c.name)}<small>${c.isBase ? esc(c.zips.join(', ')) : `${c.distRound} mi · ${esc(c.st)}`}</small></a></li>`).join('')}<li><a href="/areas/" style="text-decoration:none;color:var(--blue)">${cities.length > 12 ? `+ ${cities.length - 12} more areas` : 'All areas we serve'}<small>See the full list</small></a></li></ul>\n      <p class="core-links" style="margin-top:18px">House cleaning near you: ${coreByVol().map((c) => `<a class="blue-link" href="${cityServiceUrl(c, services[0])}">house cleaning in ${esc(c.full)}</a>`).join(', ')}.</p>$1`);
