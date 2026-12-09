@@ -152,7 +152,9 @@ const coreByVol = () => cities.filter(isCore).sort((a, b) => vol(b) - vol(a) || 
 const linkCityService = (c, s) => (isCore(c) ? cityServiceUrl(c, s) : cityUrl(c));
 // Formula articles kept online but noindex (see buildPosts): never listed or linked from other pages.
 const THIN_RE = /-zip-\d{5}$|-near-i-\d+-in-|-for-homes-near-|-along-|pollen-season/;
-const isThin = (p) => THIN_RE.test(p.slug);
+const nonCorePost = new Set(posts.filter((p) => p.city && cityBySlug[p.city] && !isCore(cityBySlug[p.city])).map((p) => p.slug));
+const isThinSlug = (sl) => THIN_RE.test(sl) || nonCorePost.has(sl);
+const isThin = (p) => isThinSlug(p.slug);
 const listPosts = posts.filter((p) => !isThin(p));
 
 // ---------- layout ----------
@@ -370,12 +372,14 @@ function buildServices() {
     const faqs = svc.faqs.map(([q, a]) => [fill(q), fill(a)]);
     const rel = relatedPosts({ svc });
     write(`services/${svc.slug}/index.html`, layout({
-      title: svc.slug === 'commercial-office-cleaning' ? 'Office & Commercial Cleaning in Greer, SC | Free Estimate' : `${svc.name} Greer, SC | Free In-Home Estimate | Perfect Services`,
+      title: svc.slug === 'commercial-office-cleaning' ? 'Commercial Cleaning Services & Office Cleaning | Greer, SC' : `${svc.name} Greer, SC | Free In-Home Estimate | Perfect Services`,
       description: fitDescParts(`${svc.short} across Greer, Greenville and the Upstate, ${STARS}.`, PITCH[svc.slug], `Free in-home estimate: ${TEL}.`, `Free estimate, no commitment.`),
       canonical: serviceUrl(svc), image: svc.images[0], current: 'services',
       jsonld: [{ '@type': 'Service', name: svc.name, serviceType: svc.name, description: svc.summary, provider: BUSINESS, areaServed: cities.map((c) => ({ '@type': 'City', name: c.full })), url: `${D}${serviceUrl(svc)}` }, crumbsLD(items2), faqLD(faqs)],
-      body: `<section class="page-hero"><div class="wrap">${crumbs(items2)}<span class="tag">${esc(svc.category)}</span><h1>${esc(svc.name)} in Greer and the Upstate</h1><p class="sub">${esc(svc.summary)}</p><div class="hero-actions"><a class="btn btn-white" href="/#estimate">Get my free estimate</a><a class="btn btn-ghost" href="tel:${site.phone.replace(/-/g, '')}">${PHONE_SVG} ${site.phoneDisplay}</a></div></div></section>
-<section class="lp"><div class="wrap cols"><div class="prose">${svc.intro.map((p) => `<p>${esc(p)}</p>`).join('')}<h2>What's included</h2><ul class="chk">${svc.includes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><h2>Who it's for</h2><ul>${svc.idealFor.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>
+      body: `<section class="page-hero"><div class="wrap">${crumbs(items2)}<span class="tag">${esc(svc.category)}</span><h1>${svc.slug === 'commercial-office-cleaning' ? 'Commercial cleaning services and office cleaning in Greer, Greenville &amp; Spartanburg' : `${esc(svc.name)} in Greer and the Upstate`}</h1><p class="sub">${esc(svc.summary)}</p><div class="hero-actions"><a class="btn btn-white" href="/#estimate">Get my free estimate</a><a class="btn btn-ghost" href="tel:${site.phone.replace(/-/g, '')}">${PHONE_SVG} ${site.phoneDisplay}</a></div></div></section>
+<section class="lp"><div class="wrap cols"><div class="prose">${svc.intro.map((p) => `<p>${esc(p)}</p>`).join('')}${svc.slug === 'commercial-office-cleaning' ? `<h2>Office cleaning and business cleaning near you</h2>
+<p>Looking for office cleaning services, a business cleaning company or janitorial help near Greer? Perfect Services cleans offices, small businesses and commercial spaces across Greer, Greenville, Spartanburg, Simpsonville, Taylors and Mauldin. We work before opening or after closing, follow a written checklist for your space and start with a free on-site estimate, so you know the plan before the first visit.</p>
+<p>See the page for your city: ${coreByVol().map((c) => `<a href="${cityServiceUrl(c, svc)}">commercial cleaning in ${esc(c.name)}</a>`).join(', ')}.</p>` : ''}<h2>What's included</h2><ul class="chk">${svc.includes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><h2>Who it's for</h2><ul>${svc.idealFor.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>
 <aside class="side-facts"><h3>${esc(svc.name)} at a glance</h3><dl><dt>Service area</dt><dd>Greer + ${cities.length - 1} nearby cities</dd><dt>Estimate</dt><dd>Free, in your home</dd><dt>Method</dt><dd>Brazilian detail-first</dd><dt>Supplies</dt><dd>We bring everything</dd></dl><a class="btn btn-blue" href="/#estimate">Get my free estimate</a></aside></div></section>
 <section class="lp alt"><div class="wrap"><h2>Real homes, real results</h2>${gallery(rotate(svc.images, seed, 4), svc, null, seed)}</div></section>
 <section class="lp"><div class="wrap prose"><h2>What we look at in your free estimate visit</h2><div class="table-wrap"><table><thead><tr><th>Factor</th><th>Why it matters</th></tr></thead><tbody>${svc.priceFactors.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('')}</tbody></table></div>${faqHTML(faqs)}${faqMore(svc.slug)}</div></section>
@@ -615,7 +619,7 @@ function buildPosts() {
     const html = withMidCtas(autoLink(String(p.html), { city, svc }), city, svc, hash(p.slug))
       // links written inside articles: send readers to indexable pages only
       .replace(/href="\/areas\/([a-z-]+)\/([a-z-]+)\/"/g, (m, c, sv) => (cityBySlug[c] && !isCore(cityBySlug[c]) ? `href="/areas/${c}/"` : m))
-      .replace(/href="\/blog\/([a-z0-9-]+?)(?:\.html)?"/g, (m, sl) => (THIN_RE.test(sl) ? `href="${svc ? serviceUrl(svc) : '/blog'}"` : m)).replace(/<h2(\s[^>]*)?>(.*?)<\/h2>/g, (m, attrs = '', inner) => {
+      .replace(/href="\/blog\/([a-z0-9-]+?)(?:\.html)?"/g, (m, sl) => (isThinSlug(sl) ? `href="${svc ? serviceUrl(svc) : '/blog'}"` : m)).replace(/<h2(\s[^>]*)?>(.*?)<\/h2>/g, (m, attrs = '', inner) => {
       const idm = /id="([^"]+)"/.exec(attrs);
       const id = idm ? idm[1] : slugify(plain(inner)).slice(0, 50);
       ids.push([id, plain(inner)]);
@@ -625,7 +629,10 @@ function buildPosts() {
     const faqs = p.faqs || [];
     const rel = relatedPosts({ city, svc, exclude: p.slug });
     const words = plain(p.html).split(/\s+/).length;
-    const thin = THIN_POST.test(p.slug);
+    // Articles for cities outside the core list are the same template with another city name (25 copies of one
+    // article). Search Console (Dec 2026) showed them at positions 50-90, pulling signals away from the pages
+    // with the most search volume, so they stay online for visitors but leave the index.
+    const thin = THIN_POST.test(p.slug) || (city && !isCore(city));
     write(`blog/${p.slug}.html`, layout({
       robots: thin ? 'noindex, follow' : '',
       title: `${p.title} | Perfect Services`, description: p.description, canonical: postUrl(p), image: p.image, current: 'blog', type: 'article',
@@ -678,13 +685,13 @@ cards.forEach(function(k,i){k.hidden = f==='all' ? i===0 : k.dataset.cat!==f});}
   }), { priority: 0.8 });
 
   cities.forEach((city) => {
-    const own = listPosts.filter((p) => p.city === city.slug);
+    const own = (isCore(city) ? listPosts : posts.filter((p) => !p.legacy)).filter((p) => p.city === city.slug);
     const general = listPosts.filter((p) => p.city !== city.slug).slice(0, Math.max(3, 9 - own.length));
     const items = [['Home', '/'], ['Blog', '/blog'], [`${city.name} blog`, null]];
     write(`blog/${city.slug}/index.html`, layout({
       title: `${city.name} House Cleaning Blog: Tips, Checklists & Prices | Perfect Services`,
       description: trim(`House cleaning tips, checklists and price guides for ${city.full} homeowners, renters, hosts and businesses, from the Perfect Services team in Greer.`, 158),
-      canonical: cityBlogUrl(city), current: 'blog',
+      canonical: cityBlogUrl(city), current: 'blog', robots: isCore(city) ? '' : 'noindex, follow',
       jsonld: [{ '@type': 'Blog', name: `${city.name} House Cleaning Blog`, url: `${D}${cityBlogUrl(city)}`, publisher: BUSINESS, about: { '@type': 'City', name: city.full }, blogPost: own.map((p) => ({ '@type': 'BlogPosting', headline: p.title, url: `${D}${postUrl(p)}`, datePublished: p.date })) }, crumbsLD(items)],
       body: `<section class="blog-hero"><div class="wrap bh-grid"><div>${crumbs(items)}<span class="tag">${esc(city.county)}</span><h1>${esc(city.name)} house cleaning blog</h1><p>Guides, checklists and cleaning advice for homes and businesses in ${esc(city.full)}${city.isBase ? '' : `, ${city.distRound} miles from our Greer base`}.</p><div class="hero-actions"><a class="btn btn-white" href="${cityUrl(city)}">Cleaning services in ${esc(city.name)}</a></div></div>
 <div class="bh-stats"><div><b>${own.length}</b><span>${esc(city.name)} guides</span></div><div><b>${services.length}</b><span>cleaning services</span></div><div><b>Free</b><span>in-home estimates</span></div></div></div></section>
@@ -693,7 +700,7 @@ ${own.length ? `<h2 style="margin-bottom:24px">Latest from ${esc(city.name)}</h2
 <h2 style="margin:${own.length ? '56px' : '0'} 0 24px">${own.length ? 'More cleaning guides' : `Cleaning guides for ${esc(city.name)} homes`}</h2><div class="post-grid">${general.map(postCard).join('')}</div>
 <div style="margin-top:56px"><h2>Services in ${esc(city.name)}</h2><ul class="links" style="margin-top:20px">${services.map((s) => `<li><a href="${linkCityService(city, s)}">${esc(s.name)}<small>${esc(city.full)}</small></a></li>`).join('')}</ul></div>
 </div></section>`,
-    }), { priority: 0.6 });
+    }), { priority: 0.6, sitemap: isCore(city) });
   });
 }
 
@@ -959,7 +966,7 @@ function writeStatus(urlCount) {
       ...cities.map((c) => `${D}${cityUrl(c)}`),
       ...services.map((s) => `${D}${serviceUrl(s)}`),
       ...coreByVol().flatMap((c) => services.map((s) => `${D}${cityServiceUrl(c, s)}`)),
-      ...cities.map((c) => `${D}${cityBlogUrl(c)}`),
+      ...coreByVol().map((c) => `${D}${cityBlogUrl(c)}`),
       ...listPosts.filter((p) => !p.legacy && p.city === 'greer-sc').map((p) => `${D}${postUrl(p)}`),
       ...listPosts.filter((p) => !p.legacy && p.city !== 'greer-sc').map((p) => `${D}${postUrl(p)}`),
       ...posts.filter((p) => p.legacy).map((p) => `${D}${postUrl(p)}`),
