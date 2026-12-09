@@ -178,7 +178,7 @@ problem in an earlier layer blocks everything after it, so fix the earliest brok
 |---|---|---|---|
 | Every Monday | WordStream Free Keyword Tool (wordstream.com/keywords) | Monthly volume per city and service (Google Ads data), feeds `data/keywords.json` | none |
 | Every Monday | Soovle (soovle.com) | Google, Bing, YouTube and Amazon autocomplete for "<service> <city>": real questions and long-tail phrasings to use in FAQs, H2s and Google Business Profile posts (no volume; pair with WordStream) | none |
-| 1st of the month | Siteliner (siteliner.com) | Duplicate content between our pages (city x service templates) and broken links as a crawler sees them. Goal: core pages under 30% "match"; fix the page with the highest match first by adding facts only that page has | none (free scans 250 pages) |
+| 1st of the month | Siteliner (siteliner.com) | Duplicate content between our pages (city x service templates) and broken links as a crawler sees them. Goal: core pages under 30% "match"; fix the page with the highest match first by adding facts only that page has. A broken link to `/cdn-cgi/l/email-protection` is Cloudflare hiding the email: keep every mailto inside `<!--email_off-->...<!--/email_off-->` (fixed 2026-12-09). Shared form/steps text is normal boilerplate, do not chase it | none (free scans 250 pages) |
 | 1st of the month | Ahrefs Webmaster Tools (ahrefs.com/webmaster-tools) | Site audit plus the keywords our site ranks for and backlinks found; use it when Gabriel has created the free account (verify with Search Console) | owner creates |
 | When a page changes a lot | PageSpeed Insights (pagespeed.web.dev) | Mobile speed and Core Web Vitals (LCP < 2.5 s, CLS < 0.1) | none |
 
