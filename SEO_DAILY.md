@@ -172,6 +172,19 @@ problem in an earlier layer blocks everything after it, so fix the earliest brok
 > Save every new principle you learned from an official Google page to `seo_conhecimento`, and today's results to
 > `seo_diario`.
 
+## Free tools in the routine (only the ones that move rankings for our keywords)
+
+| When | Tool | What for | Account |
+|---|---|---|---|
+| Every Monday | WordStream Free Keyword Tool (wordstream.com/keywords) | Monthly volume per city and service (Google Ads data), feeds `data/keywords.json` | none |
+| Every Monday | Soovle (soovle.com) | Google, Bing, YouTube and Amazon autocomplete for "<service> <city>": real questions and long-tail phrasings to use in FAQs, H2s and Google Business Profile posts (no volume; pair with WordStream) | none |
+| 1st of the month | Siteliner (siteliner.com) | Duplicate content between our pages (city x service templates) and broken links as a crawler sees them. Goal: core pages under 30% "match"; fix the page with the highest match first by adding facts only that page has | none (free scans 250 pages) |
+| 1st of the month | Ahrefs Webmaster Tools (ahrefs.com/webmaster-tools) | Site audit plus the keywords our site ranks for and backlinks found; use it when Gabriel has created the free account (verify with Search Console) | owner creates |
+| When a page changes a lot | PageSpeed Insights (pagespeed.web.dev) | Mobile speed and Core Web Vitals (LCP < 2.5 s, CLS < 0.1) | none |
+
+Not used on purpose: Screaming Frog (desktop app; `scripts/check-links.mjs` and Siteliner cover it), schema generators
+(the build writes the structured data), Keyword Tool for YouTube/TikTok, Copyscape, Pingdom (PageSpeed is Google's own).
+
 ## Weekly: local competitor teardown (every Wednesday, or when asked)
 
 Adapted from every-app/seo-party-skills (reverse-engineer-seo, competitor-strategy), without paid data.
