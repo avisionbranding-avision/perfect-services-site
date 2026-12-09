@@ -328,7 +328,7 @@ const svcCard = (s, href, city) => `<a class="card" href="${href}"><img src="/im
 const cityLinks = (arr, hrefFn, labelFn) => `<ul class="links">${arr.map((c) => `<li><a href="${hrefFn(c)}">${labelFn(c)}<small>${c.isBase ? 'Our home base' : `${c.distRound} mi from Greer · ${esc(c.county)}`}</small></a></li>`).join('')}</ul>`;
 
 function cityFacts(city) {
-  return `<dl><dt>County</dt><dd>${esc(city.county)}</dd><dt>ZIP codes</dt><dd>${esc(city.zips.join(', '))}</dd><dt>Main roads</dt><dd>${esc(city.roads.join(', '))}</dd><dt>From Greer</dt><dd>${city.isBase ? 'Our home base' : `About ${city.distRound} miles ${city.dir}, roughly ${city.drive} minutes`}</dd></dl>`;
+  return `<dl><dt>County</dt><dd>${esc(city.county)}</dd><dt>ZIP codes</dt><dd>${esc(city.zips.join(', '))}</dd>${city.neighborhoods ? `<dt>Areas we cover</dt><dd>${esc(city.neighborhoods.join(', '))}</dd>` : ''}<dt>Main roads</dt><dd>${esc(city.roads.join(', '))}</dd><dt>From Greer</dt><dd>${city.isBase ? 'Our home base' : `About ${city.distRound} miles ${city.dir}, roughly ${city.drive} minutes`}</dd></dl>`;
 }
 function localParagraph(city, svc, seed) {
   const s = svc ? svc.short.toLowerCase() : 'house cleaning';
@@ -555,6 +555,7 @@ function buildCityService(city, svc) {
 <section class="lp"><div class="wrap cols"><div class="prose">
 <p>${esc(pick(svc.intro, seed))}</p>
 <p>${esc(localParagraph(city, svc, seed >> 3))}</p>
+${city.neighborhoods && isCore(city) ? `<p>Our ${esc(sLow)} service area in ${esc(city.name)} covers ${esc(list(city.neighborhoods))}, plus the rest of ZIP code${city.zips.length > 1 ? 's' : ''} ${esc(list(city.zips))}. If you are not sure we reach your street, text ${site.smsDisplay} with your address and we let you know.</p>` : ''}
 <p>${esc(svc.short)} in ${esc(city.name)} is done by Regiani and Tony, the Brazilian team behind Perfect Services, ${city.isBase ? 'based right here in Greer' : `based about ${city.drive} minutes away in Greer`}. Every visit follows a written checklist, and the free in-home estimate is where we plan it with you.</p>
 <p>${pairParagraph(city, svc, seed)}</p>
 ${coreHouse && vol(city) >= 100 ? `<h2>Cleaning services, maid service or a cleaning company in ${esc(city.name)}?</h2>

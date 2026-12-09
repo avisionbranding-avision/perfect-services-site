@@ -173,7 +173,15 @@
    "I-385",
    "US-29"
   ],
-  "note": "the heart of the Upstate, with everything from downtown condos near Main Street and Falls Park to established neighborhoods across the city"
+  "note": "the heart of the Upstate, with everything from downtown condos near Main Street and Falls Park to established neighborhoods across the city",
+  "neighborhoods": [
+   "Downtown and Main Street",
+   "North Main",
+   "Augusta Road",
+   "Haywood Road",
+   "Pelham Road",
+   "Woodruff Road"
+  ]
  },
  {
   "name": "Mauldin",
@@ -249,7 +257,13 @@
    "I-385",
    "Fairview Rd"
   ],
-  "note": "one of the Upstate's most popular family suburbs, full of newer two-story homes"
+  "note": "one of the Upstate's most popular family suburbs, full of newer two-story homes",
+  "neighborhoods": [
+   "Downtown Simpsonville",
+   "Five Forks",
+   "Fairview Road",
+   "Harrison Bridge Road"
+  ]
  },
  {
   "name": "Berea",
@@ -373,7 +387,15 @@
    "I-85",
    "I-585"
   ],
-  "note": "the hub of Spartanburg County, with everything from historic homes near Morgan Square and the colleges to large suburban neighborhoods"
+  "note": "the hub of Spartanburg County, with everything from historic homes near Morgan Square and the colleges to large suburban neighborhoods",
+  "neighborhoods": [
+   "Downtown",
+   "Converse Heights",
+   "Hampton Heights",
+   "Westgate",
+   "Reidville Road",
+   "Asheville Highway"
+  ]
  },
  {
   "name": "Fountain Inn",
