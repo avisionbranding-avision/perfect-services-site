@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T12:50:00Z",
+  "checkedAt": "2026-12-09T18:50:00Z",
   "overall": "ok",
   "checks": [
     {
@@ -36,7 +36,7 @@
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "ok",
-      "detail": "Posts do Google de hoje (09/12) gerados"
+      "detail": "Posts do Google de hoje (09/12) gerados (3)"
     },
     {
       "id": "greer_queue",
@@ -60,7 +60,7 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "760 URLs"
+      "detail": "760 URLs no sitemap"
     },
     {
       "id": "gtm",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-09T18:50:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-09T12:50:00Z",
       "overall": "ok",
@@ -369,11 +374,6 @@
     },
     {
       "at": "2026-11-29T00:50:00Z",
-      "overall": "warning",
-      "summary": "Aviso: temas de Greer acabando (4 dias); 6 cidades e 3 diretórios verificados"
-    },
-    {
-      "at": "2026-11-28T21:50:00Z",
       "overall": "warning",
       "summary": "Aviso: temas de Greer acabando (4 dias); 6 cidades e 3 diretórios verificados"
     }
