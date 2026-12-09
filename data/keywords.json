@@ -78,5 +78,30 @@
   "taylors-sc": 10,
   "mauldin-sc": 10
  },
- "cityVolumeNote": "Busca mensal de '<serviço de limpeza> <cidade> sc' (house cleaning, cleaning services, maid service, cleaning company). Use para priorizar páginas e a expansão de cidades: maior volume primeiro."
+ "cityVolumeNote": "Busca mensal de '<serviço de limpeza> <cidade> sc' (house cleaning, cleaning services, maid service, cleaning company). Use para priorizar páginas e a expansão de cidades: maior volume primeiro.",
+ "serviceOrder": [
+  "house-cleaning",
+  "commercial-office-cleaning",
+  "deep-cleaning",
+  "move-in-move-out-cleaning",
+  "one-time-cleaning",
+  "airbnb-vacation-rental-cleaning",
+  "apartment-condo-cleaning",
+  "post-construction-cleaning",
+  "eco-friendly-green-cleaning",
+  "brazilian-house-cleaning"
+ ],
+ "serviceOrderNote": "Ordem dos serviços por volume (WordStream SC: 'house cleaning' e variações 1.000-1.900/mês; 'office cleaners near me' 590/mês; deep cleaning e move-out bem menores). O 1º serviço entra em metade dos posts do Google; os outros revezam nesta ordem. Atualize quando o volume mudar.",
+ "gbpServiceMix": [
+  "deep-cleaning",
+  "commercial-office-cleaning",
+  "move-in-move-out-cleaning",
+  "one-time-cleaning",
+  "airbnb-vacation-rental-cleaning",
+  "apartment-condo-cleaning",
+  "post-construction-cleaning",
+  "eco-friendly-green-cleaning",
+  "brazilian-house-cleaning"
+ ],
+ "gbpServiceMixNote": "Serviços que revezam com house cleaning nos posts do Google (house cleaning entra em 1 de cada 2 posts de cada cidade). Ordem = mais busca primeiro; a rotina de SEO pode reordenar quando o volume mudar."
 }

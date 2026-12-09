@@ -197,27 +197,56 @@ export function baseQueue() {
   return out;
 }
 
-// Google Business Profile (GBP) daily post plan: one post a day, published by hand at 10h (São Paulo).
-// Each post promotes ONE indexable page of the site and links to it (same topic, same facts), so the post and the
-// page reinforce each other. Cities follow monthly search volume (data/keywords.json cityVolume): in every 7 days
-// Greenville (880/mo) gets 3 posts, Spartanburg (320) 2, Greer (110) 1 and the smaller core cities share 1.
-// Services follow volume too: house cleaning every other day, the other services in turn (office and deep cleaning first).
+// Google Business Profile (GBP) post plan: site.gbpDailyPosts posts a day, published by hand from 10h (São Paulo).
+// Each post promotes ONE indexable page (core city x service) and links to it, so post and page say the same thing.
+// The schedule is driven by data/keywords.json, refreshed weekly by the SEO routine:
+// - cities: weekly slots in proportion to cityVolume (monthly searches); Greer, the profile's own city, gets at least 1;
+//   core cities with too little volume for a slot of their own share one slot, a different one each week;
+// - services: house cleaning in every other post of a city, gbpServiceMix in turn in between.
+// When the volumes change, the next week's calendar changes with them; nothing else needs editing.
 const GBP_ANGLES = ['tip', 'checklist', 'free-estimate', 'season', 'question', 'why-us', 'before-you-book'];
-const GBP_CITY_WEEK = ['greenville-sc', 'spartanburg-sc', 'greenville-sc', 'greer-sc', 'greenville-sc', 'spartanburg-sc', null];
-const GBP_SMALL = ['simpsonville-sc', 'taylors-sc', 'mauldin-sc'];
-const GBP_SVC_ROTATION = ['deep-cleaning', 'commercial-office-cleaning', 'move-in-move-out-cleaning', 'one-time-cleaning', 'airbnb-vacation-rental-cleaning',
-  'apartment-condo-cleaning', 'post-construction-cleaning', 'eco-friendly-green-cleaning', 'brazilian-house-cleaning'];
+const dayIndex = (day) => Math.max(0, Math.floor((Date.parse(`${day}T00:00:00Z`) - Date.parse(`${site.gbpStart || site.launchDate}T00:00:00Z`)) / 86400000));
+function gbpWeek(w, perDay) {
+  const slots = 7 * perDay;
+  const core = cities.filter((c) => (site.coreCities || []).includes(c.slug));
+  const total = core.reduce((t, c) => t + cityVolume(c), 0) || 1;
+  const big = core.filter((c) => cityVolume(c) / total * slots >= 0.75 || c.isBase);
+  const small = core.filter((c) => !big.includes(c)).sort(byVolume);
+  const units = slots - (small.length ? 1 : 0);
+  const bigTotal = big.reduce((t, c) => t + Math.max(cityVolume(c), 1), 0);
+  const raw = big.map((c) => ({ c, x: Math.max(cityVolume(c), 1) / bigTotal * units }));
+  raw.forEach((r) => { r.n = Math.max(1, Math.floor(r.x)); });
+  let left = units - raw.reduce((t, r) => t + r.n, 0);
+  raw.slice().sort((a, b) => (b.x - b.n) - (a.x - a.n)).forEach((r) => { if (left > 0) { r.n += 1; left -= 1; } });
+  while (left < 0) { const r = raw.slice().sort((a, b) => b.n - a.n)[0]; r.n -= 1; left += 1; }
+  const counts = raw.map((r) => ({ c: r.c, n: r.n }));
+  if (small.length) counts.push({ c: small[w % small.length], n: 1 });
+  // Smooth weighted round-robin: spreads each city's posts across the week instead of bunching them.
+  const cur = counts.map(() => 0); const tot = counts.reduce((t, r) => t + r.n, 0); const seq = [];
+  for (let i = 0; i < tot; i++) {
+    counts.forEach((r, j) => { cur[j] += r.n; });
+    let best = 0; cur.forEach((v, j) => { if (v > cur[best]) best = j; });
+    cur[best] -= tot; seq.push(counts[best].c);
+  }
+  return seq;
+}
 export function gbpPlan(day) {
   const n = Number(site.gbpDailyPosts || 0);
   if (!n) return [];
-  const d = Math.max(0, Math.floor((Date.parse(`${day}T00:00:00Z`) - Date.parse(`${site.gbpStart || site.launchDate}T00:00:00Z`)) / 86400000));
+  const d = dayIndex(day);
+  const w = Math.floor(d / 7);
+  const week = gbpWeek(w, n);
+  const mix = (keywords.gbpServiceMix && keywords.gbpServiceMix.length ? keywords.gbpServiceMix : services.map((s) => s.slug).filter((x) => x !== 'house-cleaning'));
   const out = [];
   for (let i = 0; i < n; i++) {
-    const k = d * n + i;
-    const citySlug = GBP_CITY_WEEK[k % 7] || GBP_SMALL[Math.floor(k / 7) % GBP_SMALL.length];
-    const c = cities.find((x) => x.slug === citySlug) || cities.find((x) => x.isBase);
-    const svcSlug = k % 2 === 0 ? 'house-cleaning' : GBP_SVC_ROTATION[Math.floor(k / 2) % GBP_SVC_ROTATION.length];
+    const slot = (d % 7) * n + i;
+    const c = week[slot] || cities.find((x) => x.isBase);
+    // how many times this city appeared before in the plan (all previous weeks + this week), for the service rotation
+    const before = week.slice(0, slot).filter((x) => x.slug === c.slug).length + w * week.filter((x) => x.slug === c.slug).length;
+    let svcSlug = before % 2 === 0 ? 'house-cleaning' : mix[Math.floor(before / 2) % mix.length];
+    if (out.some((p) => p.city === c.slug && p.service === svcSlug)) svcSlug = mix[(Math.floor(before / 2) + 1) % mix.length];
     const s = services.find((x) => x.slug === svcSlug) || services[0];
+    const k = d * n + i;
     const angle = GBP_ANGLES[k % GBP_ANGLES.length];
     const book = angle === 'free-estimate' || k % 7 === 5;
     const id = `${day}-${i + 1}`;
@@ -233,6 +262,15 @@ export function gbpPlan(day) {
       keyword: `${kws[k % kws.length]} ${c.name} ${c.st}`,
       relatedKeywords: relatedKeywords(s.slug),
     });
+  }
+  return out;
+}
+// The next `days` days of the plan, for the panel's calendar.
+export function gbpSchedule(from, days = 14) {
+  const out = [];
+  for (let i = 0; i < days; i++) {
+    const day = new Date(Date.parse(`${from}T12:00:00Z`) + i * 86400000).toISOString().slice(0, 10);
+    gbpPlan(day).forEach((p) => out.push({ date: day, id: p.id, cityName: p.cityName, serviceName: p.serviceName, button: p.button, page: p.page, keyword: p.keyword, searchVolume: p.searchVolume }));
   }
   return out;
 }

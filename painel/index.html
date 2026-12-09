@@ -416,9 +416,14 @@ footer{color:var(--muted);font-size:.78rem;padding-block:0 30px}
         <p class="note">Cada post já vem com o texto, o botão, o link da página certa (serviço + cidade) e a foto. Publique em <b>business.google.com</b> → <b>Adicionar atualização</b>, depois marque <b>Publicado</b> aqui.</p>
         <div id="gmnToday" class="gposts"><div class="empty">Os posts de hoje aparecem aqui depois da execução diária (7h de Greer).</div></div>
       </section>
+      <section class="card" id="gmn-agenda">
+        <h2>Cronograma: próximos 14 dias</h2>
+        <p class="note">2 posts por dia, publicar a partir das 10h. A cidade e a página de cada post seguem o volume de busca (atualizado toda segunda-feira); quando o volume muda, este cronograma muda sozinho. Texto e imagem de cada dia aparecem acima às 7h.</p>
+        <div class="table-wrap"><table><thead><tr><th>Dia</th><th>#</th><th>Cidade</th><th>Serviço / página</th><th>Botão</th><th>Busca/mês</th></tr></thead><tbody id="gmnAgenda"></tbody></table></div>
+      </section>
       <section class="card" id="gmn-pendentes" hidden>
         <h2>Posts de dias anteriores ainda não publicados</h2>
-        <p class="note">Publique estes primeiro, do mais antigo para o mais novo. No máximo 3 a 4 por dia, para o Google não segurar o perfil.</p>
+        <p class="note">Publique estes primeiro, do mais antigo para o mais novo. No máximo 2 a 3 por dia além dos de hoje, para o Google não segurar o perfil.</p>
         <div id="gmnPending" class="gposts"></div>
       </section>
     </div>
@@ -844,6 +849,11 @@ footer{color:var(--muted);font-size:.78rem;padding-block:0 30px}
     const todays = posts.filter((p) => p.date === latest);
     const older = posts.filter((p) => p.date !== latest && !posted[p.id]).reverse();
     $('gmnToday').replaceChildren(...(todays.length ? todays.map((p) => postCard(p, posted, toggle)) : [el('div', { class: 'empty', text: 'Os posts de hoje aparecem aqui depois da execução diária (7h de Greer).' })]));
+    const ag = g.schedule || [];
+    $('gmnAgenda').replaceChildren(...ag.map((r) => el('tr', { class: posted[r.id] ? 'done' : '' },
+      el('td', { text: r.date.split('-').reverse().slice(0, 2).join('/') }), el('td', { text: r.id.slice(-1) }),
+      el('td', { text: r.cityName }), el('td', {}, el('a', { href: r.page, target: '_blank', rel: 'noopener', text: r.serviceName })),
+      el('td', { text: BUTTON_PT[r.button] || r.button }), el('td', { text: r.searchVolume ? nf.format(r.searchVolume) : '–' }))));
     $('gmn-pendentes').hidden = !older.length;
     $('gmnPending').replaceChildren(...older.slice(0, 12).map((p) => postCard(p, posted, toggle)));
     const left = todays.filter((p) => !posted[p.id]).length;

@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  ROOT, site, services, cities, cityBySlug, serviceBySlug, nearby, hash, pick, rotate, shuffle,
+  ROOT, site, services, cities, gbpSchedule, cityBySlug, serviceBySlug, nearby, hash, pick, rotate, shuffle,
   fill, loadPosts, IMAGE_LABELS, slugify, allEligibleCities, topicQueue, baseQueue,
 } from './lib.mjs';
 
@@ -984,6 +984,6 @@ writeStatus(n);
     description: trim(`${s.summary} Serving Greer and the Upstate within 30 miles. Free estimates.`, 300),
     link: `${D}/services/${s.slug}/`,
   }));
-  fs.writeFileSync(path.join(ROOT, 'data', 'gbp.json'), `${JSON.stringify({ generatedAt: new Date().toISOString(), dailyPosts: site.gbpDailyPosts || 0, services: gbpServices, posts: out }, null, 1)}\n`);
+  fs.writeFileSync(path.join(ROOT, 'data', 'gbp.json'), `${JSON.stringify({ generatedAt: new Date().toISOString(), dailyPosts: site.gbpDailyPosts || 0, schedule: gbpSchedule(TODAY, 14), services: gbpServices, posts: out }, null, 1)}\n`);
 })();
 console.log(`Built ${n} URLs: ${services.length} services x ${cities.length} released cities (of ${allEligibleCities.length}), ${posts.length} posts.`);

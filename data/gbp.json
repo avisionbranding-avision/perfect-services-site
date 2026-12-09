@@ -1,6 +1,288 @@
 {
- "generatedAt": "2026-12-09T15:12:14.019Z",
- "dailyPosts": 1,
+ "generatedAt": "2026-12-09T16:53:12.584Z",
+ "dailyPosts": 2,
+ "schedule": [
+  {
+   "date": "2026-12-09",
+   "id": "2026-12-09-1",
+   "cityName": "Greenville, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
+   "keyword": "cleaning services Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-09",
+   "id": "2026-12-09-2",
+   "cityName": "Greenville, SC",
+   "serviceName": "Brazilian House Cleaning",
+   "button": "Book",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/brazilian-house-cleaning/",
+   "keyword": "Brazilian house cleaning Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-1",
+   "cityName": "Simpsonville, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/simpsonville-sc/house-cleaning/",
+   "keyword": "home cleaning services Simpsonville SC",
+   "searchVolume": 90
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-2",
+   "cityName": "Spartanburg, SC",
+   "serviceName": "Post-Construction Cleaning",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/spartanburg-sc/post-construction-cleaning/",
+   "keyword": "post construction cleaning Spartanburg SC",
+   "searchVolume": 320
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-1",
+   "cityName": "Greenville, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
+   "keyword": "cleaning company Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-2",
+   "cityName": "Greenville, SC",
+   "serviceName": "Deep Cleaning",
+   "button": "Book",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/deep-cleaning/",
+   "keyword": "cleaning services Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-12",
+   "id": "2026-12-12-1",
+   "cityName": "Taylors, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/taylors-sc/house-cleaning/",
+   "keyword": "cleaning services Taylors SC",
+   "searchVolume": 10
+  },
+  {
+   "date": "2026-12-12",
+   "id": "2026-12-12-2",
+   "cityName": "Greenville, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
+   "keyword": "house cleaning services Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-13",
+   "id": "2026-12-13-1",
+   "cityName": "Spartanburg, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Book",
+   "page": "https://perfectservicespaintingcleaning.com/areas/spartanburg-sc/house-cleaning/",
+   "keyword": "home cleaning services Spartanburg SC",
+   "searchVolume": 320
+  },
+  {
+   "date": "2026-12-13",
+   "id": "2026-12-13-2",
+   "cityName": "Greenville, SC",
+   "serviceName": "Commercial & Office Cleaning",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/commercial-office-cleaning/",
+   "keyword": "office cleaning Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-14",
+   "id": "2026-12-14-1",
+   "cityName": "Greenville, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
+   "keyword": "cleaning company Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-14",
+   "id": "2026-12-14-2",
+   "cityName": "Spartanburg, SC",
+   "serviceName": "Eco-Friendly Green Cleaning",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/spartanburg-sc/eco-friendly-green-cleaning/",
+   "keyword": "eco friendly cleaning Spartanburg SC",
+   "searchVolume": 320
+  },
+  {
+   "date": "2026-12-15",
+   "id": "2026-12-15-1",
+   "cityName": "Greenville, SC",
+   "serviceName": "Move-In & Move-Out Cleaning",
+   "button": "Book",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/move-in-move-out-cleaning/",
+   "keyword": "move out cleaning Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-15",
+   "id": "2026-12-15-2",
+   "cityName": "Greer, SC",
+   "serviceName": "Move-In & Move-Out Cleaning",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greer-sc/move-in-move-out-cleaning/",
+   "keyword": "move in cleaning service Greer SC",
+   "searchVolume": 110
+  },
+  {
+   "date": "2026-12-16",
+   "id": "2026-12-16-1",
+   "cityName": "Greenville, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
+   "keyword": "home cleaning services Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-16",
+   "id": "2026-12-16-2",
+   "cityName": "Greenville, SC",
+   "serviceName": "One-Time House Cleaning",
+   "button": "Book",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/one-time-cleaning/",
+   "keyword": "one time cleaning Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-17",
+   "id": "2026-12-17-1",
+   "cityName": "Simpsonville, SC",
+   "serviceName": "Move-In & Move-Out Cleaning",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/simpsonville-sc/move-in-move-out-cleaning/",
+   "keyword": "move in cleaning service Simpsonville SC",
+   "searchVolume": 90
+  },
+  {
+   "date": "2026-12-17",
+   "id": "2026-12-17-2",
+   "cityName": "Spartanburg, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/spartanburg-sc/house-cleaning/",
+   "keyword": "house cleaners Spartanburg SC",
+   "searchVolume": 320
+  },
+  {
+   "date": "2026-12-18",
+   "id": "2026-12-18-1",
+   "cityName": "Greenville, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
+   "keyword": "cleaning services Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-18",
+   "id": "2026-12-18-2",
+   "cityName": "Greenville, SC",
+   "serviceName": "Airbnb & Vacation Rental Cleaning",
+   "button": "Book",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/airbnb-vacation-rental-cleaning/",
+   "keyword": "Airbnb cleaning Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-19",
+   "id": "2026-12-19-1",
+   "cityName": "Mauldin, SC",
+   "serviceName": "Move-In & Move-Out Cleaning",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/mauldin-sc/move-in-move-out-cleaning/",
+   "keyword": "cleaning services Mauldin SC",
+   "searchVolume": 10
+  },
+  {
+   "date": "2026-12-19",
+   "id": "2026-12-19-2",
+   "cityName": "Greenville, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
+   "keyword": "residential cleaning Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-20",
+   "id": "2026-12-20-1",
+   "cityName": "Spartanburg, SC",
+   "serviceName": "Brazilian House Cleaning",
+   "button": "Book",
+   "page": "https://perfectservicespaintingcleaning.com/areas/spartanburg-sc/brazilian-house-cleaning/",
+   "keyword": "Brazilian house cleaning Spartanburg SC",
+   "searchVolume": 320
+  },
+  {
+   "date": "2026-12-20",
+   "id": "2026-12-20-2",
+   "cityName": "Greenville, SC",
+   "serviceName": "Apartment & Condo Cleaning",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/apartment-condo-cleaning/",
+   "keyword": "apartment cleaning Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-21",
+   "id": "2026-12-21-1",
+   "cityName": "Greenville, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
+   "keyword": "cleaning services Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-21",
+   "id": "2026-12-21-2",
+   "cityName": "Spartanburg, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/spartanburg-sc/house-cleaning/",
+   "keyword": "house cleaning services Spartanburg SC",
+   "searchVolume": 320
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2026-12-22-1",
+   "cityName": "Greenville, SC",
+   "serviceName": "Post-Construction Cleaning",
+   "button": "Book",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/post-construction-cleaning/",
+   "keyword": "post construction cleaning Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-22",
+   "id": "2026-12-22-2",
+   "cityName": "Greer, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greer-sc/house-cleaning/",
+   "keyword": "residential cleaning Greer SC",
+   "searchVolume": 110
+  }
+ ],
  "services": [
   {
    "name": "House Cleaning & Maid Service",

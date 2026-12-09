@@ -55,6 +55,16 @@ developers.google.com/search, support.google.com/business, web.dev).
      orders internal links, blog topics and Google Business Profile posts by `cityVolume`, so updating the volumes is
      enough to shift where the site pushes. A non-core city with more monthly volume than the smallest core city is a
      candidate to become core (one per week at most, with its own local facts; never mass pages): ask Gabriel first.
+   - **Google Business Profile posts follow the same data.** `gbpPlan` (scripts/lib.mjs) gives each core city weekly
+     post slots in proportion to `cityVolume` and rotates services by `gbpServiceMix` (data/keywords.json), 2 posts a day
+     (`gbpDailyPosts` in data/site.json), each linking to its city x service page. On Mondays, also check in WordStream
+     "deep cleaning / move out cleaning / office cleaning <top city> sc" and reorder `gbpServiceMix` by volume. The panel
+     (aba Google Meu Negócio > Cronograma) shows the next 14 days.
+   - **Check what was published.** In the profile (Posts), compare the posts published since yesterday with yesterday's
+     `content/gbp/<date>.json`. Tell Gabriel which post ids are still missing (cidade, serviço). Never publish for him
+     unless he asks in the chat; the images are uploaded by hand.
+   - When a page gets more search volume or impressions this week, improve that page first (title, first paragraph,
+     H2 with the growing term), then its posts carry the change automatically because they link to it.
    - "near me" terms (the biggest volumes) are decided mostly by the Google Business Profile: when they lead
      `focusToday`, the action for Gabriel is reviews, photos and a post, and the site action is the core city page.
 2. **Leads (Google Analytics 4).** Account "Perfect Services" (406098503), property "Perfect Services - Site"
