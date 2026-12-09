@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:50:00Z",
+  "updatedAt": "2026-12-09T21:50:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -326,63 +326,69 @@
     "wellford-sc": {
       "city": "Wellford, SC",
       "query": "house cleaning Wellford SC",
-      "checkedAt": "2026-12-08T21:45:00Z",
+      "checkedAt": "2026-12-09T21:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi: house cleaning em Wellford"
+          "title": "house cleaning"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com: house cleaning em Wellford"
+          "title": "House cleaning Wellford SC"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi: cleaning em Wellford"
+          "title": "cleaning"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: housekeeping em Wellford"
+          "title": "Housekeeping Wellford SC"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Wellford"
+          "title": "house cleaning Wellford SC"
         },
         {
           "pos": 6,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Range Hood Clean"
+          "title": "Range Hood Clean"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Wellford"
+          "title": "Cleaning lady Wellford SC"
         },
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: limpeza única"
+          "title": "Cleaning one time service"
         },
         {
           "pos": 9,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Maid Services"
+          "title": "Cleaning Maid Services Wellford SC"
         },
         {
           "pos": 10,
           "domain": "homeguide.com",
-          "title": "HomeGuide: Susvea's Naked Cleaning"
+          "title": "Susvea's Naked Cleaning"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios no topo (Angi, Care.com, HomeAdvisor), com empresas de nota 4,4 a 5,0 e poucas avaliações. Destacar na página de Wellford o que a equipe faz e o endereço de atendimento, e pedir avaliações do Google de clientes da região.",
+      "competitors": [
+        {
+          "pos": 9,
+          "domain": "homeguide.com",
+          "name": "Susvea's Naked Cleaning"
+        }
+      ],
+      "tip": "Só diretórios no topo; empresas locais aparecem com nota (ex.: 5,0 na Angi). Colocar avaliações do Google e um FAQ de preços na página de Wellford.",
       "error": null
     },
     "startex-sc": {
@@ -736,187 +742,193 @@
     "mauldin-sc": {
       "city": "Mauldin, SC",
       "query": "house cleaning Mauldin SC",
-      "checkedAt": "2026-12-08T21:45:00Z",
+      "checkedAt": "2026-12-09T21:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning em Mauldin"
+          "title": "House cleaning Mauldin SC"
         },
         {
           "pos": 2,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: limpeza única Mauldin"
+          "title": "Cleaning one time service"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi: Cleaning Maid Services Mauldin"
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 4,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: house cleaners em Mauldin"
+          "title": "13 house cleaners in your area"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Mauldin"
+          "domain": "bbb.org",
+          "title": "cleaning services"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Mauldin"
+          "title": "Cleaning lady Mauldin SC"
         },
         {
           "pos": 7,
-          "domain": "bbb.org",
-          "title": "BBB: cleaning services Mauldin"
+          "domain": "care.com",
+          "title": "Housekeeping Mauldin SC"
         },
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Mauldin"
+          "title": "house cleaning Mauldin SC"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com: housekeeping página 2"
+          "title": "Housekeeping Mauldin SC page 2"
         },
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Mauldin"
+          "title": "Housekeepers Mauldin SC"
         }
       ],
       "competitors": [],
-      "tip": "Mauldin é cidade principal e o topo é só diretórios; Thumbtack mostra 26 profissionais 5 estrelas e Angi nota 4,6 com 549 avaliações. A página de Mauldin precisa de prova social (avaliações do Google) e preço inicial visível para competir.",
+      "tip": "Topo dominado por Care.com, Angi, Thumbtack e BBB, sem empresa local própria. Página de Mauldin com preço inicial, avaliações e FAQ local tem espaço para aparecer.",
       "error": null
     },
     "travelers-rest-sc": {
       "city": "Travelers Rest, SC",
       "query": "house cleaning Travelers Rest SC",
-      "checkedAt": "2026-12-08T21:45:00Z",
+      "checkedAt": "2026-12-09T21:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Travelers Rest"
+          "title": "House cleaning Travelers Rest SC"
         },
         {
           "pos": 2,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning Travelers Rest"
+          "title": "House Cleaning"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Travelers Rest"
+          "title": "Housekeeping Travelers Rest SC page 2"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: housekeeping página 2"
+          "title": "Housekeeping Travelers Rest SC"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady página 2"
+          "title": "Cleaning lady Travelers Rest SC page 2"
         },
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB: Cleaning Services"
+          "title": "Cleaning Services"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady página 3"
+          "title": "Cleaning lady Travelers Rest SC page 3"
         },
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Range Hood Clean"
+          "title": "Range Hood Clean"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com: housekeepers"
+          "title": "Housekeepers Travelers Rest SC"
         },
         {
           "pos": 10,
           "domain": "angi.com",
-          "title": "Angi: cleaning Travelers Rest"
+          "title": "cleaning"
         }
       ],
       "competitors": [],
-      "tip": "Topo de Care.com e BBB; Angi mostra nota 4,6 em 541 avaliações. Na página de Travelers Rest, citar o serviço, a área atendida e avaliações reais para se destacar de perfis individuais.",
+      "tip": "Só diretórios (Care.com e BBB) no topo; nenhuma empresa local de limpeza. Boa chance: reforçar a página de Travelers Rest com avaliações, preço e links para os serviços.",
       "error": null
     },
     "campobello-sc": {
       "city": "Campobello, SC",
       "query": "house cleaning Campobello SC",
-      "checkedAt": "2026-12-08T21:45:00Z",
+      "checkedAt": "2026-12-09T21:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Campobello"
+          "title": "House cleaning Campobello SC"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Campobello"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: limpeza única Campobello"
+          "title": "Cleaning one time service"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Campobello"
+          "title": "Housekeeping Campobello SC"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Campobello"
+          "title": "house cleaning Campobello SC"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Campobello"
+          "title": "Cleaning lady Campobello SC"
         },
         {
           "pos": 7,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: House Cleaning"
+          "title": "House Cleaning"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Campobello"
+          "title": "Housekeepers Campobello SC"
         },
         {
           "pos": 9,
           "domain": "angi.com",
-          "title": "Angi: cleaning Campobello"
+          "title": "cleaning"
         },
         {
           "pos": 10,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: Jackie cleaning service"
+          "title": "Jackie cleaning service"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios e profissionais individuais; ninguém local forte aparece. Página de Campobello com preço inicial, serviços e FAQ local tem boa chance de entrar entre os resultados.",
+      "competitors": [
+        {
+          "pos": 10,
+          "domain": "thumbtack.com",
+          "name": "Jackie cleaning service"
+        }
+      ],
+      "tip": "Só diretórios e perfis individuais no topo. Destacar na página de Campobello a proximidade de Greer, o orçamento grátis e as avaliações do Google.",
       "error": null
     },
     "moore-sc": {
@@ -2153,63 +2165,63 @@
     "gray-court-sc": {
       "city": "Gray Court, SC",
       "query": "house cleaning Gray Court SC",
-      "checkedAt": "2026-12-08T21:45:00Z",
+      "checkedAt": "2026-12-09T21:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning em Gray Court"
+          "title": "House Cleaning"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: house cleaning em Gray Court"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com: house cleaning em Gray Court"
+          "title": "gray court sc"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady em Gray Court"
+          "title": "Cleaning lady Gray Court SC"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi: cleaning em Gray Court"
+          "title": "cleaning"
         },
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB: Cleaning Services Gray Court"
+          "title": "Cleaning Services"
         },
         {
           "pos": 7,
           "domain": "bbb.org",
-          "title": "BBB: Estate Cleaning Services"
+          "title": "Estate Cleaning Services"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com: move-out em Gray Court"
+          "title": "Move-out cleaning Gray Court SC"
         },
         {
           "pos": 9,
           "domain": "bbb.org",
-          "title": "BBB: Maid Service Gray Court"
+          "title": "Maid Service"
         },
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "BBB: Floor Cleaning"
+          "title": "Floor Cleaning"
         }
       ],
       "competitors": [],
-      "tip": "Topo só de diretórios (BBB, Angi, Care.com); a busca não mostrou empresa local forte. Reforçar a página de Gray Court com serviços, área atendida e telefone, e completar o perfil no BBB e no Angi.",
+      "tip": "Só diretórios (BBB, Angi, Care.com) no topo, sem empresa local. Página de Gray Court com serviços de saída de imóvel, preço e avaliações pode ganhar espaço.",
       "error": null
     },
     "pelzer-sc": {
@@ -2593,7 +2605,7 @@
     "pickens-sc": {
       "city": "Pickens, SC",
       "query": "house cleaning Pickens SC",
-      "checkedAt": "2026-12-08T18:50:00Z",
+      "checkedAt": "2026-12-09T21:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2620,7 +2632,7 @@
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "House Cleaning (1.224 resultados)"
+          "title": "House Cleaning"
         },
         {
           "pos": 6,
@@ -2635,7 +2647,7 @@
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Housekeeping services Pickens SC page 2"
+          "title": "Housekeeping services Pickens SC"
         },
         {
           "pos": 9,
@@ -2655,7 +2667,7 @@
           "name": "Southern Cleaning Services Upstate LLC"
         }
       ],
-      "tip": "Nenhuma empresa local própria aparece no topo, só diretórios (Care.com, Angi, Thumbtack, BBB); uma página de Pickens com serviços, área atendida e orçamento grátis pode entrar entre os resultados.",
+      "tip": "Só diretórios e uma empresa local (Southern Cleaning Services Upstate, no Thumbtack) aparecem; a Angi mostra nota média 4,5. Reforçar a página de Pickens com avaliações reais do Google e preço de partida para disputar o topo.",
       "error": null
     },
     "liberty-sc": {

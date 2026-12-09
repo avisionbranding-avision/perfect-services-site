@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-09T18:50:00Z",
+  "checkedAt": "2026-12-09T21:50:00Z",
   "overall": "ok",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "760 páginas geradas"
+      "detail": "515 páginas geradas"
     },
     {
       "id": "links",
@@ -60,7 +60,7 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "760 URLs no sitemap"
+      "detail": "515 URLs no mapa do site"
     },
     {
       "id": "gtm",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-09T21:50:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-09T18:50:00Z",
       "overall": "ok",
@@ -371,11 +376,6 @@
       "at": "2026-11-29T03:50:00Z",
       "overall": "warning",
       "summary": "Tudo certo, exceto: temas de Greer acabando (4 dias)"
-    },
-    {
-      "at": "2026-11-29T00:50:00Z",
-      "overall": "warning",
-      "summary": "Aviso: temas de Greer acabando (4 dias); 6 cidades e 3 diretórios verificados"
     }
   ]
 }
