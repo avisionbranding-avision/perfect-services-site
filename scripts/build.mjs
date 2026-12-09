@@ -176,7 +176,7 @@ function footerServices() {
 function layout({ title, description, canonical, image = 'open-floor-plan-greer.jpg', jsonld = [], body, current = '', type = 'website', robots = '' }) {
   title = fitTitle(title);
   description = fitDesc(description);
-  const nav = [['/services/', 'Services', 'services'], ['/areas/', 'Areas', 'areas'], ['/#method', 'Brazilian method', ''], ['/blog', 'Blog', 'blog'], ['/faq/', 'FAQ', 'faq']];
+  const nav = [['/services/', 'Services', 'services'], ['/areas/', 'Areas', 'areas'], ['/#method', 'Brazilian method', ''], ['/blog', 'Blog', 'blog'], ['/faq/', 'FAQ', 'faq'], ['/awards/', 'Best in Greer ★', 'award']];
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -201,7 +201,7 @@ ${jsonld.length ? `<script type="application/ld+json">${JSON.stringify({ '@conte
 ${ANALYTICS}
 </head>
 <body>
-<div class="strip"><div class="wrap"><div><span>Call <a href="tel:${site.phone.replace(/-/g, '')}">${site.phoneDisplay}</a></span><span>Text <a href="sms:${site.sms}">${site.smsDisplay}</a></span></div><span>★★★★★ 5-star house cleaning in Greer and the Upstate</span></div></div>
+<div class="strip"><div class="wrap"><div><span>Call <a href="tel:${site.phone.replace(/-/g, '')}">${site.phoneDisplay}</a></span><span>Text <a href="sms:${site.sms}">${site.smsDisplay}</a></span></div><span><a href="/awards/" style="color:inherit">★ Named Best Cleaners in Greer · Nov 2026</a></span></div></div>
 <header><div class="wrap">
   <a class="brand" href="/" aria-label="Perfect Services house cleaning home"><img src="/images/logo.png" alt="Perfect Services cleaning company logo" width="150" height="70"></a>
   <nav class="main" aria-label="Main"><ul>${nav.map(([h, t, k]) => `<li><a href="${h}"${k && k === current ? ' aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul></nav>
@@ -699,29 +699,47 @@ ${own.length ? `<h2 style="margin-bottom:24px">Latest from ${esc(city.name)}</h2
 const AWARD = { name: 'Best Cleaners in Greer', month: 'November 2026', by: 'BusinessRate', seal: 'best-cleaners-greer-2026.svg' };
 const RV = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'reviews.json'), 'utf8')); } catch { return { rating: 5, total: 14 }; } })();
 function buildAwards() {
-  const items = [['Home', '/'], ['Award', null]];
-  const seal = (cls = 'aw-seal', lazy = '') => `<img class="${cls}" src="/images/${AWARD.seal}" alt="${AWARD.name}, ${AWARD.month}, ${AWARD.by} Award winner: Perfect Services Painting &amp; Cleaning" width="320" height="360"${lazy}>`;
+  // Institutional page for the BusinessRate award. Keywords (WordStream / Google Ads data, Dec 2026): the city cluster
+  // "house cleaning / cleaning company / maid service greer sc" and, in SC, "best cleaning services near me" (110/mo),
+  // "best house cleaning companies near me" (110), "local house cleaning services" (70), "professional cleaning company" (50).
+  const items = [['Home', '/'], ['Best Cleaners in Greer', null]];
+  const seal = (cls = 'aw-seal') => `<img class="${cls}" src="/images/${AWARD.seal}" alt="${AWARD.name}, ${AWARD.month}, ${AWARD.by} Award winner: Perfect Services Painting &amp; Cleaning" width="320" height="360">`;
   const revs = REVIEWS.map((r) => `<figure class="rv"><div class="rv-h"><span class="av" aria-hidden="true">${esc(r.who[0])}</span><div><cite>${esc(r.who)}</cite><span class="stars" aria-label="5 stars">★★★★★</span> <small>Google review</small></div></div><blockquote>${esc(r.text)}</blockquote></figure>`).join('');
+  const faqs = [
+    ['What award did Perfect Services win?', `Perfect Services Painting &amp; Cleaning was named the ${AWARD.name} for ${AWARD.month} by ${AWARD.by}. The award letter says it was based on verified data from Google Reviews, and that it was earned by customer feedback, not by application or nomination.`],
+    ['Why is Perfect Services one of the best house cleaning companies in Greer?', `Clients rate us ${RV.rating.toFixed(1)} stars on Google (${RV.total} reviews). The owners, Regiani and Tony, clean the homes themselves with a Brazilian detail-first method: every surface is hand-wiped, including the baseboards, door frames and corners a rushed clean skips.`],
+    ['Do you only clean in Greer?', `No. Greer is our home base and where the award was given. The same team offers house cleaning in Greenville, Spartanburg, Simpsonville, Taylors, Mauldin and other Upstate communities within about 30 miles.`],
+    ['Is Perfect Services a local cleaning company?', 'Yes. We are a locally owned, Brazilian-owned cleaning company based in Greer, SC. You talk to the owners directly, not to a call center or a franchise office.'],
+    ['How do I book the award-winning team?', `Request a free in-home estimate with the form on our home page, call ${site.phoneDisplay} or text ${site.smsDisplay}. We visit, walk through your home with you and build a cleaning plan made for it, with no commitment.`],
+  ];
   write('awards/index.html', layout({
-    title: 'Best Cleaners in Greer, SC (November 2026) | Perfect Services',
-    description: `Perfect Services was named the Best Cleaners in Greer for November 2026 by BusinessRate, based on verified Google reviews (${RV.rating.toFixed(1)}★, ${RV.total} reviews). Free estimate.`,
-    canonical: '/awards/', image: 'perfect-services-team.jpg', current: '',
-    jsonld: [{ '@type': 'WebPage', name: `${AWARD.name}, ${AWARD.month}`, url: `${D}/awards/`, about: BUSINESS, primaryImageOfPage: `${D}/images/${AWARD.seal}` }, crumbsLD(items)],
-    body: `<section class="aw-hero"><div class="wrap"><div>${crumbs(items)}<span class="aw-kicker" style="display:block;margin-top:18px">${AWARD.by} Award · ${AWARD.month}</span><h1>Named the Best Cleaners in Greer, SC</h1><p class="sub">Perfect Services Painting &amp; Cleaning was named the Best Cleaners in Greer for ${AWARD.month}, an award based on verified data from our Google reviews. It was earned by what our clients say, not by application or nomination.</p><div class="hero-actions"><a class="btn btn-white" href="/#estimate">Get my free estimate</a><a class="btn btn-ghost" href="tel:${site.phone.replace(/-/g, '')}">${PHONE_SVG} ${site.phoneDisplay}</a></div></div>${seal()}</div></section>
+    title: 'Best House Cleaning in Greer, SC | Award-Winning Cleaners',
+    description: 'Named the Best Cleaners in Greer (Nov 2026, BusinessRate) from verified Google reviews. 5-star, local, Brazilian-owned house cleaning. Free estimate.',
+    canonical: '/awards/', image: 'perfect-services-team.jpg', current: 'award',
+    jsonld: [{ '@type': 'AboutPage', name: `Best Cleaners in Greer, SC: ${AWARD.month} award`, url: `${D}/awards/`, about: BUSINESS, mainEntity: BUSINESS, primaryImageOfPage: `${D}/images/${AWARD.seal}`, image: [`${D}/images/best-cleaners-greer-2026-letter.jpg`, `${D}/images/perfect-services-team.jpg`] }, crumbsLD(items), faqLD(faqs)],
+    body: `<section class="aw-hero"><div class="wrap"><div>${crumbs(items)}<span class="aw-kicker" style="display:block;margin-top:18px">${AWARD.by} Award · ${AWARD.month}</span><h1>Best Cleaners in Greer, SC</h1><p class="sub">Perfect Services Painting &amp; Cleaning was named the Best Cleaners in Greer for ${AWARD.month}, based on verified data from our Google reviews. Award-winning, local house cleaning by Regiani and Tony, earned by what our clients say, not by application or nomination.</p><ul class="facts"><li>${RV.rating.toFixed(1)}★ on Google (${RV.total} reviews)</li><li>Locally owned in Greer</li><li>Free in-home estimate</li></ul><div class="hero-actions"><a class="btn btn-white" href="/#estimate">Get my free estimate</a><a class="btn btn-ghost" href="tel:${site.phone.replace(/-/g, '')}">${PHONE_SVG} ${site.phoneDisplay}</a></div></div>${seal()}</div></section>
 <section class="lp"><div class="wrap">
-<h2>What the award means</h2>
-<div class="aw-facts"><div><b>${RV.rating.toFixed(1)} ★</b>Average rating from ${RV.total} Google reviews. BusinessRate scores local businesses from verified Google review data.</div><div><b>Greer, SC</b>Our home base. The award compares cleaning companies in Greer, where Regiani and Tony live and work.</div><div><b>${AWARD.month}</b>Awarded by ${AWARD.by}, by letter to Perfect Services Painting &amp; Cleaning in Greer.</div></div>
+<h2>An award earned by real Google reviews</h2>
+<p class="lead">BusinessRate scores local businesses from verified Google review data. In ${AWARD.month} it named Perfect Services the best cleaning company in Greer, our home base.</p>
+<div class="aw-facts"><div><b>${RV.rating.toFixed(1)} ★</b>Average rating from ${RV.total} Google reviews, the data the award is based on.</div><div><b>Greer, SC</b>The award compares cleaning companies in Greer, where Regiani and Tony live and work.</div><div><b>${AWARD.month}</b>Awarded by ${AWARD.by}, by letter to Perfect Services Painting &amp; Cleaning.</div></div>
 </div></section>
 <section class="lp alt"><div class="wrap cols"><div class="prose">
-<h2>The people behind the award</h2>
-<p>Perfect Services is Regiani and Tony, a Brazilian cleaning team based in Greer. Every home gets the same detail-first method that our clients write about: baseboards, door frames, behind the toilet and the corners a rushed clean skips.</p>
-<p>You talk to the team directly, in person. The free estimate visit is where we walk through your home with you and build your cleaning plan, with no commitment.</p>
-<p><a class="blue-link" href="${site.googleBusinessProfile}" target="_blank" rel="noopener">Read all ${RV.total} reviews on Google →</a></p>
-</div><figure class="team-local"><img src="/images/perfect-services-team.jpg" alt="Regiani and Tony, the award-winning Perfect Services cleaning team in Greer, SC" width="768" height="1024" loading="lazy"><figcaption><strong>Regiani and Tony.</strong> Best Cleaners in Greer, ${AWARD.month}.</figcaption></figure></div></section>
-<section class="lp"><div class="wrap"><h2>What clients say after the job is done</h2><div class="aw-row aw-row3">${revs}</div></div></section>
-<section class="lp alt"><div class="wrap"><h2>The same award-winning team in your city</h2><p class="lead">The award is for Greer, our home base. The same team, checklist and method serve these Upstate cities every week.</p><ul class="aw-cities">${coreByVol().map((c) => `<li><a href="${cityServiceUrl(c, services[0])}">House cleaning in ${esc(c.full)}<small>${c.isBase ? 'Our home base' : `${c.distRound} miles from Greer`}</small></a></li>`).join('')}</ul><p style="margin-top:16px"><a class="blue-link" href="/areas/">See all ${cities.length} areas we serve →</a></p></div></section>
+<h2>The award letter</h2>
+<p>This is the letter we received from ${AWARD.by}: “Perfect Services Painting &amp; Cleaning has been named the Best Cleaners in Greer for November 2026, an honor based on verified data from Google Reviews.” Personal details on the letter are blurred.</p>
+<p>The letter also says it best: the award was earned “not by application or nomination, but by the authentic feedback of your own customers.” Every one of those reviews came from a real home we cleaned.</p>
+<p><a class="blue-link" href="${site.googleBusinessProfile}" target="_blank" rel="noopener">Read the Google reviews behind the award →</a></p>
+</div><figure class="team-local"><img src="/images/best-cleaners-greer-2026-letter.jpg" alt="BusinessRate award letter naming Perfect Services Painting &amp; Cleaning the Best Cleaners in Greer for November 2026" width="900" height="1204" loading="lazy"><figcaption><strong>BusinessRate award letter.</strong> Best Cleaners in Greer, ${AWARD.month}.</figcaption></figure></div></section>
+<section class="lp"><div class="wrap cols"><div class="prose">
+<h2>Local, professional house cleaning by the owners</h2>
+<p>Perfect Services is Regiani and Tony, a Brazilian-owned, local cleaning company based in Greer. There is no franchise office and no rotating crew: the owners clean your home, and you talk to them directly.</p>
+<p>Our Brazilian detail-first method is the reason clients write about us. Every surface is hand-wiped, including the baseboards, door frames, behind the toilet and the corners a rushed clean skips. Every visit follows a written room-by-room checklist, and we bring all supplies.</p>
+<ul class="aw-list"><li><a href="/areas/greer-sc/house-cleaning/">Recurring house cleaning</a> (weekly, every two weeks or monthly)</li><li><a href="/services/deep-cleaning/">Deep cleaning</a> and <a href="/services/move-in-move-out-cleaning/">move-in and move-out cleaning</a></li><li><a href="/services/airbnb-vacation-rental-cleaning/">Airbnb turnovers</a> and <a href="/services/commercial-office-cleaning/">office cleaning</a></li></ul>
+</div><figure class="team-local"><img src="/images/perfect-services-team.jpg" alt="Regiani and Tony, the award-winning Perfect Services house cleaning team in Greer, SC" width="768" height="1024" loading="lazy"><figcaption><strong>Regiani and Tony.</strong> Best Cleaners in Greer, ${AWARD.month}.</figcaption></figure></div></section>
+<section class="lp alt"><div class="wrap"><h2>What clients say after the job is done</h2><div class="aw-row aw-row3">${revs}</div></div></section>
+<section class="lp"><div class="wrap"><h2>Award-winning cleaning services near you</h2><p class="lead">The award is for Greer, our home base. The same team, checklist and method serve these Upstate cities every week, ordered by how many people search for house cleaning there.</p><ul class="aw-cities">${coreByVol().map((c) => `<li><a href="${cityServiceUrl(c, services[0])}">House cleaning in ${esc(c.full)}<small>${c.isBase ? 'Our home base' : `${c.distRound} miles from Greer`}</small></a></li>`).join('')}</ul><p style="margin-top:16px"><a class="blue-link" href="/areas/">See all ${cities.length} areas we serve →</a></p></div></section>
+<section class="lp alt"><div class="wrap prose">${faqHTML(faqs, 'Questions about the award')}</div></section>
 <section class="lp"><div class="wrap">${cta()}</div></section>`,
-  }), { priority: 0.6 });
+  }), { priority: 0.8 });
 }
 // ---------- FAQ hub ----------
 function buildFaq() {
