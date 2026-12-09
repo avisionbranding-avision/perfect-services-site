@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-09T09:50:00Z",
-  "overall": "error",
+  "checkedAt": "2026-12-09T12:50:00Z",
+  "overall": "ok",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "757 páginas geradas"
+      "detail": "760 páginas geradas"
     },
     {
       "id": "links",
@@ -18,25 +18,25 @@
       "id": "posts_json",
       "label": "Artigos",
       "status": "ok",
-      "detail": "638 arquivos de artigos válidos"
+      "detail": "640 arquivos de artigos válidos"
     },
     {
       "id": "daily_run",
       "label": "Rotina diária",
-      "status": "error",
-      "detail": "Rotina diária de ontem (08/12) não publicou: último commit \"Daily articles\" foi em 07/12. Verificar a rotina das 7h (a de hoje roda às 10:00 UTC)."
+      "status": "ok",
+      "detail": "Rotina de hoje (09/12) publicou às 10:02 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
-      "status": "warning",
-      "detail": "Nenhum artigo de 08/12 publicado; último dia com artigos foi 07/12 (esperado 2 por dia)"
+      "status": "ok",
+      "detail": "2 artigos de hoje publicados"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
-      "status": "warning",
-      "detail": "Posts do Google de 08/12 não foram gerados (último: 07/12)"
+      "status": "ok",
+      "detail": "Posts do Google de hoje (09/12) gerados"
     },
     {
       "id": "greer_queue",
@@ -60,7 +60,7 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "757 URLs"
+      "detail": "760 URLs"
     },
     {
       "id": "gtm",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-09T12:50:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo; rotina diária voltou a publicar hoje"
+    },
     {
       "at": "2026-12-09T09:50:00Z",
       "overall": "error",
@@ -371,11 +376,6 @@
       "at": "2026-11-28T21:50:00Z",
       "overall": "warning",
       "summary": "Aviso: temas de Greer acabando (4 dias); 6 cidades e 3 diretórios verificados"
-    },
-    {
-      "at": "2026-11-28T18:55:00Z",
-      "overall": "warning",
-      "summary": "Aviso: temas de Greer acabando; 3 títulos encurtados; 6 cidades e 3 diretórios verificados"
     }
   ]
 }

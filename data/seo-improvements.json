@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T09:50:00Z",
-  "now": "Revisei as dicas de 6 cidades (Hendersonville, Greer, Duncan, Lyman, Spartanburg, Tryon): só diretórios e franquias aparecem, nenhuma melhoria nova; a rotina diária de 08/12 continua sem publicar e a de 09/12 roda às 10:00 UTC.",
+  "updatedAt": "2026-12-09T12:50:00Z",
+  "now": "Revisei as dicas de 6 cidades (Saluda, Reidville, Five Forks, Pauline, Columbus, Easley): só diretórios e franquias no topo, nenhuma melhoria nova; rotina diária voltou a publicar hoje.",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -1337,14 +1337,14 @@
       "title": "Conferir por que a rotina diária das 7h não publicou em 08/12",
       "area": "tecnico",
       "owner": "voce",
-      "status": "aberta",
+      "status": "feita",
       "priority": 1,
       "page": "https://perfectservicespaintingcleaning.com/blog/",
       "why": "Nenhum commit \"Daily articles\" e nenhum artigo ou post do Google datado de hoje às 18:50 UTC.",
       "action": "Abrir a rotina diária no Claude Code, ver o erro da última execução e rodar de novo.",
       "foundAt": "2026-12-08",
-      "doneAt": null,
-      "result": null
+      "doneAt": "2026-12-09T12:50:00Z",
+      "result": "Rotina diária publicou normalmente em 09/12 (2 artigos às 10:02 UTC)."
     }
   ]
 }
