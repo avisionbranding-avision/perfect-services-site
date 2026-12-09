@@ -43,7 +43,30 @@ const fitDescParts = (...parts) => {
   for (const t of tries) { const d = t.map((k) => ps[k]).join(' '); if (d.length <= DESC_MAX) return d; }
   return trim(ps[0], DESC_MAX);
 };
-const fitDesc = (d) => { const t = String(d).replace(/\s+/g, ' ').trim(); if (t.length <= DESC_MAX) return t; const sents = t.match(/[^.!?]+[.!?]+/g) || [t]; return fitDescParts(sents.map((x) => x.trim())); };
+// Pick the longest set of whole sentences that fits (a contiguous run, or the first sentence plus one other), so a short
+// question hook like "Selling in Greer, SC?" never ends up as the whole snippet. If even that is short, cut at a clause.
+const fitDesc = (d) => {
+  const t = String(d).replace(/\s+/g, ' ').trim();
+  if (t.length <= DESC_MAX) return t;
+  const sents = (t.match(/[^.!?]+[.!?]+/g) || [t]).map((x) => x.trim());
+  const cands = [];
+  for (let i = 0; i < sents.length; i++) for (let j = i + 1; j <= sents.length; j++) cands.push(sents.slice(i, j).join(' '));
+  for (let k = 2; k < sents.length; k++) cands.push(`${sents[0]} ${sents[k]}`);
+  const best = cands.filter((c) => c.length <= DESC_MAX).sort((a, b) => b.length - a.length)[0] || '';
+  // Keep the hook (it usually carries the city) when the rest can be cut at a clause and still fits.
+  if (sents.length > 1 && !best.startsWith(sents[0])) {
+    const room = DESC_MAX - sents[0].length - 2;
+    const rest = sents.slice(1).join(' ').slice(0, room);
+    const at = Math.max(rest.lastIndexOf(', '), rest.lastIndexOf(' and '));
+    const lead = at > 40 ? `${sents[0]} ${rest.slice(0, at).replace(/[\s,:;]+$/, '')}.` : '';
+    if (lead.length >= 100) return lead;
+  }
+  if (best.length >= 100) return best;
+  const cut = t.slice(0, DESC_MAX - 1);
+  const at = Math.max(cut.lastIndexOf(', '), cut.lastIndexOf(': '), cut.lastIndexOf('; '));
+  const clause = at > 100 ? `${cut.slice(0, at).replace(/[\s,:;]+$/, '')}.` : '';
+  return clause.length > best.length ? clause : best || trim(t, DESC_MAX);
+};
 const STARS = '5★ Google reviews';
 // One short, concrete line per service for search snippets (what the client gets, in plain words).
 const PITCH = {
@@ -387,7 +410,7 @@ function buildAreas() {
       body: `<section class="page-hero"><div class="wrap">${crumbs(items2)}<span class="tag">${city.isBase ? 'Our home base' : `${city.distRound} miles from Greer`}</span><h1>Cleaning services in ${esc(city.full)}</h1><p class="sub">Brazilian-style house cleaning, maid service and commercial cleaning for homes and businesses in ${esc(city.name)}. Every corner, every visit.</p><ul class="facts"><li>${esc(city.county)}</li><li>ZIP ${esc(city.zips.join(', '))}</li><li>Free in-home estimate</li></ul><div class="hero-actions"><a class="btn btn-white" href="/#estimate">Get my free estimate</a></div></div></section>
 <section class="lp"><div class="wrap cols"><div class="prose"><p>${esc(localParagraph(city, null, seed))}</p>${isCore(city) ? `<p>For regular cleaning of your home, see our <a href="${cityServiceUrl(city, services[0])}">house cleaning services in ${esc(city.full)}</a>. This page lists every cleaning service we offer in ${esc(city.name)}.</p>` : ''}<p>${esc(pick(services[0].intro, seed))}</p><h2>Cleaning services in ${esc(city.name)}</h2><p>Choose the service that fits your home or business. Each one has its own checklist, price factors and answers for ${esc(city.name)} clients.</p></div>
 <aside class="side-facts"><h3>${esc(city.full)} service area</h3>${cityFacts(city)}<div class="map-box"><iframe title="Map of ${esc(city.full)}" loading="lazy" src="https://maps.google.com/maps?q=${encodeURIComponent(city.full)}&z=12&output=embed"></iframe></div><a class="btn btn-blue" href="/#estimate">Get my free estimate</a></aside></div>
-<div class="wrap"><div class="cards">${services.map((s) => svcCard(s, cityServiceUrl(city, s), city)).join('')}</div></div></section>
+<div class="wrap"><div class="cards">${services.map((s) => (isCore(city) ? svcCard(s, cityServiceUrl(city, s), city) : svcCard(s, serviceUrl(s), null))).join('')}</div></div></section>
 ${isCore(city) ? `${teamBlock(city, seed)}\n` : ''}<section class="lp alt"><div class="wrap"><h2>Homes we clean around ${esc(city.name)}</h2>${gallery(imgs, null, city, seed)}</div></section>
 <section class="lp"><div class="wrap prose">${faqHTML(faqs, `Cleaning FAQ: ${city.full}`)}${faqMore()}</div></section>
 <section class="lp alt"><div class="wrap"><h2>Nearby areas we serve</h2>${cityLinks(nearby(city, 9), cityUrl, (c) => `Cleaning services ${esc(c.full)}`)}</div></section>
