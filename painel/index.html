@@ -207,6 +207,7 @@ footer{color:var(--muted);font-size:.78rem;padding-block:0 30px}
 .kit .btn{grid-row:1 / span 2;grid-column:2;align-self:center}
 @media (max-width:560px){.insp li{grid-template-columns:auto minmax(0,1fr)}.insp .acts{grid-column:1 / -1;justify-content:flex-start}}
 .subnav{display:flex;gap:8px;flex-wrap:wrap}.subnav a{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.84rem;text-decoration:none;color:inherit;background:var(--card, #fff)}
+.gday{border:1px solid var(--line,#ddd);border-radius:12px;margin:10px 0;padding:6px 12px}.gday summary{cursor:pointer;font-weight:700;padding:6px 0}
 </style>
 </head>
 <body>
@@ -416,9 +417,14 @@ footer{color:var(--muted);font-size:.78rem;padding-block:0 30px}
         <p class="note">Cada post já vem com o texto, o botão, o link da página certa (serviço + cidade) e a foto. Publique em <b>business.google.com</b> → <b>Adicionar atualização</b>, depois marque <b>Publicado</b> aqui.</p>
         <div id="gmnToday" class="gposts"><div class="empty">Os posts de hoje aparecem aqui depois da execução diária (7h de Greer).</div></div>
       </section>
+      <section class="card" id="gmn-proximos">
+        <h2>Próximos dias: texto, keyword e link prontos</h2>
+        <p class="note">Cada post já tem a descrição, a keyword, o botão, o link da página e a imagem. A imagem dos próximos dias fica disponível quando o dia chegar perto (gerada junto com o texto).</p>
+        <div id="gmnUpcoming"></div>
+      </section>
       <section class="card" id="gmn-agenda">
         <h2>Cronograma: próximos 14 dias</h2>
-        <p class="note">2 posts por dia, publicar a partir das 10h. A cidade e a página de cada post seguem o volume de busca (atualizado toda segunda-feira); quando o volume muda, este cronograma muda sozinho. Texto e imagem de cada dia aparecem acima às 7h.</p>
+        <p class="note">3 posts por dia, publicar a partir das 10h. A cidade e a página de cada post seguem o volume de busca (atualizado toda segunda-feira); quando o volume muda, este cronograma muda sozinho. Texto e imagem de cada dia aparecem acima às 7h.</p>
         <div class="table-wrap"><table><thead><tr><th>Dia</th><th>#</th><th>Cidade</th><th>Serviço / página</th><th>Botão</th><th>Busca/mês</th></tr></thead><tbody id="gmnAgenda"></tbody></table></div>
       </section>
       <section class="card" id="gmn-pendentes" hidden>
@@ -835,6 +841,7 @@ footer{color:var(--muted);font-size:.78rem;padding-block:0 30px}
       el('h3', { text: p.title }),
       el('div', { class: 'txt', text: p.text }),
       el('div', { class: 'acts' }, copyText, el('a', { class: 'btn', href: p.image, download: `perfect-services-${p.id}.jpg`, text: 'Baixar imagem' }), mark),
+      p.keyword ? field('Keyword', p.keyword) : el('span'),
       field('Botão', BUTTON_PT[p.button] || p.button, el('span')),
       field('Link', p.link),
       p.page ? field('Página do site', p.page) : el('span'),
@@ -845,9 +852,19 @@ footer{color:var(--muted);font-size:.78rem;padding-block:0 30px}
     const posted = store.get(LS_GBP, {});
     const toggle = (id) => { const d = store.get(LS_GBP, {}); if (d[id]) delete d[id]; else d[id] = localDay(); store.set(LS_GBP, d); renderGmn(); };
     const posts = g.posts || [];
-    const latest = posts.length ? posts[0].date : null;
+    const latest = localDay();
     const todays = posts.filter((p) => p.date === latest);
-    const older = posts.filter((p) => p.date !== latest && !posted[p.id]).reverse();
+    const older = posts.filter((p) => p.date < latest && !posted[p.id]).reverse();
+    const upcoming = posts.filter((p) => p.date > latest).sort((a, b) => (a.id < b.id ? -1 : 1));
+    const days = [...new Set(upcoming.map((p) => p.date))];
+    $('gmnUpcoming').replaceChildren(...(days.length ? days.map((day, i) => {
+      const box = el('details', { class: 'gday' });
+      if (i === 0) box.open = true;
+      const [y, m, dd] = day.split('-');
+      box.append(el('summary', { text: `${dd}/${m} · ${upcoming.filter((p) => p.date === day).length} posts` }),
+        el('div', { class: 'gposts' }, ...upcoming.filter((p) => p.date === day).map((p) => postCard(p, posted, toggle))));
+      return box;
+    }) : [el('div', { class: 'empty', text: 'Os próximos dias aparecem aqui (a rotina das 7h mantém 7 dias prontos).' })]));
     $('gmnToday').replaceChildren(...(todays.length ? todays.map((p) => postCard(p, posted, toggle)) : [el('div', { class: 'empty', text: 'Os posts de hoje aparecem aqui depois da execução diária (7h de Greer).' })]));
     const ag = g.schedule || [];
     $('gmnAgenda').replaceChildren(...ag.map((r) => el('tr', { class: posted[r.id] ? 'done' : '' },

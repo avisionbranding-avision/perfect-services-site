@@ -202,7 +202,7 @@ export function baseQueue() {
 // The schedule is driven by data/keywords.json, refreshed weekly by the SEO routine:
 // - cities: weekly slots in proportion to cityVolume (monthly searches); Greer, the profile's own city, gets at least 1;
 //   core cities with too little volume for a slot of their own share one slot, a different one each week;
-// - services: house cleaning in every other post of a city, gbpServiceMix in turn in between.
+// - services: 2 of every 3 posts are house cleaning; every 3rd post takes the next item of gbpServiceMix.
 // When the volumes change, the next week's calendar changes with them; nothing else needs editing.
 const GBP_ANGLES = ['tip', 'checklist', 'free-estimate', 'season', 'question', 'why-us', 'before-you-book'];
 const dayIndex = (day) => Math.max(0, Math.floor((Date.parse(`${day}T00:00:00Z`) - Date.parse(`${site.gbpStart || site.launchDate}T00:00:00Z`)) / 86400000));
@@ -241,10 +241,10 @@ export function gbpPlan(day) {
   for (let i = 0; i < n; i++) {
     const slot = (d % 7) * n + i;
     const c = week[slot] || cities.find((x) => x.isBase);
-    // how many times this city appeared before in the plan (all previous weeks + this week), for the service rotation
-    const before = week.slice(0, slot).filter((x) => x.slug === c.slug).length + w * week.filter((x) => x.slug === c.slug).length;
-    let svcSlug = before % 2 === 0 ? 'house-cleaning' : mix[Math.floor(before / 2) % mix.length];
-    if (out.some((p) => p.city === c.slug && p.service === svcSlug)) svcSlug = mix[(Math.floor(before / 2) + 1) % mix.length];
+    // 2 of every 3 posts are house cleaning (almost all the volume); every 3rd post rotates gbpServiceMix.
+    const g = d * n + i;
+    let svcSlug = g % 3 !== 2 ? 'house-cleaning' : mix[Math.floor(g / 3) % mix.length];
+    if (out.some((p) => p.city === c.slug && p.service === svcSlug)) svcSlug = mix[(Math.floor(g / 3) + 1) % mix.length];
     const s = services.find((x) => x.slug === svcSlug) || services[0];
     const k = d * n + i;
     const angle = GBP_ANGLES[k % GBP_ANGLES.length];

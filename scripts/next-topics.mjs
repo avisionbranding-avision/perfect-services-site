@@ -36,9 +36,13 @@ const expand = (t) => {
 };
 
 // Google Business Profile posts for today (written to content/gbp/<date>.json)
+// Keep a 7-day buffer: the panel shows the posts (text, keyword, link) a week ahead. Each run writes the first
+// day in [today, today+6] that has no file yet (normally today+6).
 const today = new Date().toISOString().slice(0, 10);
-const gbpFile = `content/gbp/${today}.json`;
-const gbpToday = fs.existsSync(path.join(ROOT, gbpFile)) ? [] : gbpPlan(today).map((g) => {
+const gbpDay = [...Array(7).keys()].map((k) => new Date(Date.parse(`${today}T12:00:00Z`) + k * 86400000).toISOString().slice(0, 10))
+  .find((d) => !fs.existsSync(path.join(ROOT, `content/gbp/${d}.json`)));
+const gbpFile = gbpDay ? `content/gbp/${gbpDay}.json` : null;
+const gbpToday = !gbpDay ? [] : gbpPlan(gbpDay).map((g) => {
   const c = cityBySlug[g.city]; const s = serviceBySlug[g.service];
   const article = posts.find((p) => p.city === g.city && p.service === g.service && !p.legacy);
   return { ...g, cityFacts: { county: c.county, zips: c.zips, roads: c.roads, note: c.note, milesFromGreer: c.distRound }, serviceFacts: { includes: s.includes, idealFor: s.idealFor, summary: s.summary }, relatedArticle: article ? { title: article.title, url: `${site.domain}/blog/${article.slug}.html` } : null };
@@ -46,6 +50,7 @@ const gbpToday = fs.existsSync(path.join(ROOT, gbpFile)) ? [] : gbpPlan(today).m
 
 console.log(JSON.stringify({
   gbpFile: gbpToday.length ? gbpFile : null,
+  gbpDate: gbpToday.length ? gbpDay : null,
   gbpToday,
   remainingInQueue: queue.length,
   greerRemainingPerService: Object.fromEntries(Object.keys(base).map((k, i) => [k, baseRemaining[i].length])),

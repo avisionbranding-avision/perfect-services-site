@@ -1,5 +1,5 @@
 {
- "_source": "Pesquisa de 2026-12-09. Volume relativo: Google Trends, região Greenville-Spartanburg-Asheville-Anderson, últimos 12 meses (média, 'cleaning services' = 46). Demanda onde o site já aparece: Search Console, 28 dias (impressões). Keyword Planner indisponível: a conta Google Ads ainda não foi criada. Volume mensal absoluto (2026-12-09): WordStream Free Keyword Tool (dados do Google Ads), estado SC e cidades; o Google agrupa variações próximas no mesmo número.",
+ "_source": "Pesquisa de 2026-12-09. Volume relativo: Google Trends, região Greenville-Spartanburg-Asheville-Anderson, últimos 12 meses (média, 'cleaning services' = 46). Demanda onde o site já aparece: Search Console, 28 dias (impressões). Keyword Planner indisponível: a conta Google Ads ainda não foi criada. Volume mensal absoluto (2026-12-09): WordStream Free Keyword Tool (dados do Google Ads), estado SC e cidades; o Google agrupa variações próximas no mesmo número. Atualizado 2026-12-09 (tarde): termos por serviço em Greenville e Spartanburg.",
  "trendsAverage": {
   "cleaning services": 46,
   "house cleaning": 17,
@@ -45,8 +45,8 @@
    "cleaning services"
   ],
   "commercial-office-cleaning": [
-   "office cleaning",
    "commercial cleaning services",
+   "office cleaning",
    "cleaning company"
   ],
   "move-in-move-out-cleaning": [
@@ -93,15 +93,42 @@
  ],
  "serviceOrderNote": "Ordem dos serviços por volume (WordStream SC: 'house cleaning' e variações 1.000-1.900/mês; 'office cleaners near me' 590/mês; deep cleaning e move-out bem menores). O 1º serviço entra em metade dos posts do Google; os outros revezam nesta ordem. Atualize quando o volume mudar.",
  "gbpServiceMix": [
+  "commercial-office-cleaning",
   "deep-cleaning",
   "commercial-office-cleaning",
   "move-in-move-out-cleaning",
+  "commercial-office-cleaning",
   "one-time-cleaning",
+  "commercial-office-cleaning",
   "airbnb-vacation-rental-cleaning",
+  "commercial-office-cleaning",
   "apartment-condo-cleaning",
   "post-construction-cleaning",
   "eco-friendly-green-cleaning",
   "brazilian-house-cleaning"
  ],
- "gbpServiceMixNote": "Serviços que revezam com house cleaning nos posts do Google (house cleaning entra em 1 de cada 2 posts de cada cidade). Ordem = mais busca primeiro; a rotina de SEO pode reordenar quando o volume mudar."
+ "gbpServiceMixNote": "Serviços que revezam com house cleaning nos posts do Google (house cleaning entra em 1 de cada 2 posts de cada cidade). Ordem = mais busca primeiro; a rotina de SEO pode reordenar quando o volume mudar.",
+ "cityTermsVolume": {
+  "greenville-sc": {
+   "house cleaning / cleaning services / maid service / cleaning company (grupo)": 880,
+   "cleaners in greenville sc": 140,
+   "greenville cleaning company / services": 90,
+   "commercial cleaning services greenville sc": 50,
+   "commercial cleaning company greenville sc": 50,
+   "commercial cleaning greenville sc": 30,
+   "office cleaning greenville sc": 30,
+   "move out cleaning greenville sc": 10,
+   "deep cleaning greenville sc": 0
+  },
+  "spartanburg-sc": {
+   "house cleaning / cleaning services / maid services / cleaning companies (grupo)": 320
+  },
+  "greer-sc": {
+   "house cleaning / maid service greer sc (grupo)": 110
+  },
+  "simpsonville-sc": {
+   "house cleaning / cleaning services simpsonville sc (grupo)": 90
+  }
+ },
+ "gbpHouseShare": "2 de cada 3 posts são house cleaning (quase todo o volume); o 3º reveza gbpServiceMix, com commercial/office a cada 2 (Greenville ~170 buscas/mês somando commercial e office)."
 }

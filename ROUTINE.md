@@ -32,14 +32,14 @@ How to use it:
 
 ## Google Business Profile posts (every day)
 
-**One post a day, published by hand at 10h (São Paulo).** `gbpPlan` (scripts/lib.mjs) picks the page by monthly search
+**Three posts a day, published by hand from 10h (São Paulo), written 7 days ahead.** `next-topics` returns `gbpFile`/`gbpDate` for the first day of the next 7 that has no file yet (normally today + 6), so the panel always shows a week of posts (keyword, text, link) before they are due. `gbpPlan` (scripts/lib.mjs) picks the page by monthly search
 volume (Greenville most, then Spartanburg, Greer and the smaller core cities; house cleaning every other day). The post
 promotes that ONE page and its button links to it, so post and page say the same thing:
 - Read the item's `page` first (`areas/<city>/<service>/index.html` in this repo): use 2 concrete facts that are on that
   page (items from its checklist, an FAQ answer, the free estimate visit, Regiani and Tony), never facts that are not there.
 - `title`: max 58 characters, built around the item's `keyword` idea (for example "Home cleaning services in Greenville").
 - Keep the item's `button`, `link`, `page`, `photo` and `image` exactly as given.
-- After writing the file, run `node scripts/gbp-images.mjs <YYYY-MM-DD>`: it renders `images/gbp/<id>.jpg` (photo, title,
+- After writing the file, run `node scripts/gbp-images.mjs <gbpDate>`: it renders `images/gbp/<id>.jpg` (photo, title,
   city, free estimate, award seal). Commit those images with the post file. The owner downloads the image from the panel
   (aba Google Meu Negócio > Baixar imagem), copies the text and publishes.
 
@@ -68,7 +68,7 @@ promotes that ONE page and its button links to it, so post and page say the same
 ```
 
 Rules for the post text (Google Business Profile policy and local SEO):
-- 120 to 220 words, plain text, American English, no hashtags, no emoji walls (one emoji at most).
+- 110 to 180 words, plain text, American English, no hashtags, no emoji walls (one emoji at most).
 - Mention the service and the city naturally in the first sentence, and the keyword once. When it reads naturally, also use one of `relatedKeywords` (the highest-volume searches in the Upstate, from data/keywords.json), for example "cleaning services in Taylors". Mention one or two concrete details from `cityFacts` (county, ZIP, a main road) or `serviceFacts` (what is included, who it is for).
 - Follow the item's `angle`: `tip` (one practical tip), `checklist` (3–5 short lines), `free-estimate` (how the free in-home estimate works: book it, the team visits, sees the space and builds your cleaning plan, no commitment; never mention photos-for-price or same-day pricing), `season` (what the current season means for cleaning in the Upstate), `question` (answer one common question), `why-us` (Brazilian detail-first method, local Greer team), `before-you-book` (what to prepare).
 - Do NOT put phone numbers, prices, discounts, URLs or email addresses in the text (Google rejects posts with phone numbers and links in the text). The `link` goes in the post's button.
