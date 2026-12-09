@@ -854,10 +854,11 @@ footer{color:var(--muted);font-size:.78rem;padding-block:0 30px}
     const posts = g.posts || [];
     const latest = localDay();
     const todays = posts.filter((p) => p.date === latest);
-    const older = posts.filter((p) => p.date < latest && !posted[p.id]).reverse();
+    const since2 = (() => { const d = new Date(); d.setDate(d.getDate() - 2); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; })();
+    const older = posts.filter((p) => p.date < latest && p.date >= since2 && !posted[p.id]).reverse();
     const upcoming = posts.filter((p) => p.date > latest).sort((a, b) => (a.id < b.id ? -1 : 1));
-    const days = [...new Set(upcoming.map((p) => p.date))];
-    $('gmnUpcoming').replaceChildren(...(days.length ? days.map((day, i) => {
+    const upDays = [...new Set(upcoming.map((p) => p.date))];
+    $('gmnUpcoming').replaceChildren(...(upDays.length ? upDays.map((day, i) => {
       const box = el('details', { class: 'gday' });
       if (i === 0) box.open = true;
       const [y, m, dd] = day.split('-');
