@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T00:50:00Z",
+  "checkedAt": "2026-12-09T03:50:00Z",
   "overall": "error",
   "checks": [
     {
@@ -24,7 +24,7 @@
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "error",
-      "detail": "Rotina diária de ontem (08/12) não publicou: nenhum commit \"Daily articles\" desde 07/12. Verificar a rotina das 7h."
+      "detail": "Rotina diária de ontem (08/12) não publicou: último commit \"Daily articles\" foi em 07/12. Verificar a rotina das 7h (a de hoje roda às 10:00 UTC)."
     },
     {
       "id": "daily_count",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-09T03:50:00Z",
+      "overall": "error",
+      "summary": "Rotina diária de 08/12 não publicou; resto ok"
+    },
     {
       "at": "2026-12-09T00:50:00Z",
       "overall": "error",
@@ -371,11 +376,6 @@
       "at": "2026-11-28T12:45:00Z",
       "overall": "warning",
       "summary": "Rotina diária voltou (32 artigos); site e links ok; 6 cidades e 3 diretórios verificados; 3 títulos encurtados"
-    },
-    {
-      "at": "2026-11-28T09:45:00Z",
-      "overall": "error",
-      "summary": "Rotina diária ainda sem artigos desde 26/11; site e links ok; 6 cidades e 3 diretórios verificados; nada corrigido"
     }
   ]
 }
