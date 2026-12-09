@@ -209,3 +209,74 @@ footer a:hover{color:var(--cyan)}
 .mid-cta .mc-actions{display:flex;flex-direction:column;align-items:center;gap:6px}
 .mid-cta .mc-tel{font-size:.9rem;color:var(--blue);font-weight:600}
 @media (max-width:680px){.mid-cta{padding:18px}.mid-cta .mc-actions,.mid-cta .btn{width:100%}}
+
+/* ===== award: Best Cleaners in Greer, November 2026 (BusinessRate) ===== */
+.aw{padding:96px 0;background:#F4F7FA}
+.aw-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.aw-title{font-size:clamp(1.9rem,4vw,3rem);line-height:1.02;text-transform:uppercase;max-width:none;letter-spacing:-.01em}
+.aw-title span{display:block;font-weight:700;color:#6B7580;letter-spacing:.02em}
+.aw-title b{display:block;font-weight:900;color:var(--blue)}
+.aw-rating{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.aw-rating b{font:300 3.4rem/1 var(--display);color:#3C4650}
+.aw-rating small{display:block;color:var(--muted);font-size:.85rem}
+.aw-card{position:relative;overflow:hidden;border-radius:22px;background:linear-gradient(100deg,#062A48 0%,#0B3F6E 48%,rgba(11,63,110,.55) 100%);color:#fff;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;min-height:400px;isolation:isolate}
+.aw-card .aw-bg{position:absolute;inset:0 0 0 auto;width:58%;height:100%;object-fit:cover;object-position:center 22%;z-index:-1;opacity:.5;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+.aw-copy{padding:48px 0 48px 52px}
+.aw-kicker{display:inline-block;font:800 .78rem/1 var(--display);letter-spacing:.18em;text-transform:uppercase;color:#F2C95C}
+.aw-big{font:300 clamp(2.4rem,5.4vw,4.2rem)/.98 var(--display);text-transform:uppercase;margin:14px 0 6px;letter-spacing:-.02em}
+.aw-big b{display:block;font-weight:900;color:var(--cyan)}
+.aw-date{font:700 1rem/1.3 var(--display);color:#F2C95C;letter-spacing:.06em;text-transform:uppercase}
+.aw-copy p.aw-txt{color:#D7E5F2;max-width:44ch;margin:16px 0 26px;font-size:1.02rem}
+.aw-seal{width:min(300px,80%);justify-self:center;filter:drop-shadow(0 22px 40px rgba(0,0,0,.45));transform:rotate(-4deg)}
+.aw-row{display:grid;grid-template-columns:260px repeat(3,1fr);gap:16px;margin-top:20px;align-items:stretch}
+.aw-video{border-radius:18px;overflow:hidden;background:var(--black);margin:0}
+.aw-video video{width:100%;height:100%;min-height:300px;max-height:460px;object-fit:cover;display:block}
+.aw-row .rv{display:flex;flex-direction:column;position:relative}
+.aw-row .rv blockquote{font-size:.95rem}
+.g-ico{position:absolute;top:18px;right:18px;width:20px;height:20px}
+.aw-cta{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:28px}
+.aw-pill{display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:8px 14px 8px 8px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;font:700 .9rem/1.2 var(--body)}
+.aw-pill img{width:34px;height:auto}
+.aw-pill:hover{background:rgba(255,255,255,.22)}
+.aw-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.aw-facts div{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:24px}
+.aw-facts b{display:block;font:900 1.9rem/1 var(--display);color:var(--blue);margin-bottom:8px}
+.aw-hero{background:linear-gradient(120deg,#062A48,#0B4A82 60%,#4B2F6E);color:#fff;padding:64px 0 76px}
+.aw-hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.aw-hero .crumbs,.aw-hero .crumbs a{color:#CFE3F3}
+.aw-hero h1{color:#fff;font-size:clamp(2.3rem,5.4vw,4rem);font-weight:900;max-width:16ch;margin-top:14px}
+.aw-hero p.sub{color:#DCE9F5;font-size:1.12rem;max-width:56ch;margin-top:18px}
+.aw-hero .aw-seal{width:min(320px,90%)}
+.aw-cities{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;list-style:none;margin-top:22px}
+.aw-cities a{display:block;padding:18px 20px;border-radius:16px;background:#fff;border:1.5px solid var(--line);text-decoration:none;font-weight:700;color:var(--blue-deep)}
+.aw-cities a small{display:block;font-weight:500;color:var(--muted);font-size:.85rem}
+.aw-cities a:hover{border-color:var(--blue)}
+@media (max-width:980px){
+  .aw-card{grid-template-columns:1fr;min-height:0}
+  .aw-card .aw-bg{width:100%;opacity:.28;-webkit-mask-image:none;mask-image:none}
+  .aw-copy{padding:36px 24px 8px}
+  .aw-seal{width:220px;margin:8px 0 36px}
+  .aw-row{grid-template-columns:1fr 1fr}
+  .aw-video{grid-row:span 2}
+  .aw-hero .wrap{grid-template-columns:1fr}
+  .aw-facts,.aw-cities{grid-template-columns:1fr}
+}
+@media (max-width:620px){
+  .aw{padding:64px 0}
+  .aw-row{grid-template-columns:1fr}
+  .aw-video{grid-row:auto}
+  .aw-video video{max-height:520px}
+}
+.aw .rv,.aw-row .rv{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:22px 24px;margin:0}
+.aw-row .rv-h{display:flex;align-items:center;gap:12px;padding-right:22px}
+.aw-row .rv .av{width:42px;height:42px;border-radius:50%;background:var(--purple);color:#fff;display:grid;place-items:center;font:800 1rem var(--display);flex:none}
+.aw-row .rv cite{font-style:normal;font-weight:700;display:block}
+.aw-row .rv small{color:var(--muted);font-size:.82rem}
+.aw-row .stars{color:#F2B01E;letter-spacing:2px}
+.aw-row .rv blockquote{margin-top:12px;line-height:1.6}
+.aw-video{display:flex}
+.aw-video video{max-height:none}
+@media (max-width:980px){.aw-card .aw-bg{opacity:.16}}
+@media (max-width:620px){.aw-video video{max-height:560px}}
+.aw-row.aw-row3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:980px){.aw-row.aw-row3{grid-template-columns:1fr}}

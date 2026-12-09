@@ -208,7 +208,7 @@ ${body}
 </main>
 <footer><div class="wrap">
   <div><img src="/images/logo.png" alt="Perfect Services" loading="lazy"><p>Brazilian-style house cleaning, maid service and commercial cleaning in Greer, South Carolina, and ${cities.length} surrounding communities.</p>
-  <ul style="margin-top:16px"><li><a href="tel:${site.phone.replace(/-/g, '')}">${site.phoneDisplay}</a></li><li><a href="sms:${site.sms}">${site.smsDisplay} (text)</a></li><li><a href="mailto:${site.email}">${site.email}</a></li><li>${site.baseCity}, ${site.baseState} ${site.baseZip}</li><li>Open every day, 9 AM to 6 PM</li></ul></div>
+  <ul style="margin-top:16px"><li><a href="tel:${site.phone.replace(/-/g, '')}">${site.phoneDisplay}</a></li><li><a href="sms:${site.sms}">${site.smsDisplay} (text)</a></li><li><a href="mailto:${site.email}">${site.email}</a></li><li>${site.baseCity}, ${site.baseState} ${site.baseZip}</li><li>Open every day, 9 AM to 6 PM</li><li><a href="/awards/">Best Cleaners in Greer, Nov 2026</a></li></ul></div>
   ${footerServices()}
   <div class="f-guides"><h3>Areas we serve</h3><ul>${cities.slice(0, 12).map((c) => `<li><a href="${cityUrl(c)}">House cleaning ${esc(c.full)}</a></li>`).join('')}<li><a href="/areas/">All ${cities.length} areas</a></li></ul></div>
   <p class="copy">© ${TODAY.slice(0, 4)} Perfect Services. House cleaning in Greer, SC and the Upstate. <a href="${site.instagram}" target="_blank" rel="noopener">Instagram @perfectservices</a></p>
@@ -539,7 +539,7 @@ function buildCityService(city, svc) {
     description: fitDescParts(`${svc.short} in ${city.full}, ${STARS}.`, PITCH[svc.slug], `Free in-home estimate: ${TEL}.`, `Free estimate, no commitment.`),
     canonical: cityServiceUrl(city, svc), image: imgs[0], current: 'areas',
     jsonld: [{ '@type': 'Service', name: `${svc.name} in ${city.full}`, serviceType: svc.name, description: svc.summary, provider: BUSINESS, areaServed: { '@type': 'City', name: city.full }, url: `${D}${cityServiceUrl(city, svc)}` }, crumbsLD(items), faqLD(faqs)],
-    body: `<section class="page-hero"><div class="wrap">${crumbs(items)}<span class="tag">${esc(svc.category)} · ${esc(city.name)}</span><h1>${esc(h1)}</h1><p class="sub">${coreHouse ? `Home cleaning services in ${esc(city.name)} from a local cleaning company: recurring, deep and move-out residential cleaning. ` : ''}${esc(svc.summary)} Serving ${esc(city.name)} and ${esc(city.county)} from our base in Greer.</p><ul class="facts"><li>ZIP ${esc(city.zips.join(', '))}</li><li>${city.isBase ? 'Local Greer team' : `${city.distRound} mi from Greer`}</li><li>Free in-home estimate</li>${isCore(city) ? '<li>Locally owned in Greer</li><li>We bring all supplies</li>' : ''}</ul><div class="hero-actions"><a class="btn btn-white" href="#book">Get my free estimate</a><a class="btn btn-ghost" href="tel:${site.phone.replace(/-/g, '')}">${PHONE_SVG} ${site.phoneDisplay}</a></div></div></section>
+    body: `<section class="page-hero"><div class="wrap">${crumbs(items)}<span class="tag">${esc(svc.category)} · ${esc(city.name)}</span><h1>${esc(h1)}</h1><p class="sub">${coreHouse ? `Home cleaning services in ${esc(city.name)} from a local cleaning company: recurring, deep and move-out residential cleaning. ` : ''}${esc(svc.summary)} Serving ${esc(city.name)} and ${esc(city.county)} from our base in Greer.</p><ul class="facts"><li>ZIP ${esc(city.zips.join(', '))}</li><li>${city.isBase ? 'Local Greer team' : `${city.distRound} mi from Greer`}</li><li>Free in-home estimate</li>${isCore(city) ? '<li>Locally owned in Greer</li><li>We bring all supplies</li><li><a href="/awards/" style="color:inherit">Best Cleaners in Greer award, Nov 2026</a></li>' : ''}</ul><div class="hero-actions"><a class="btn btn-white" href="#book">Get my free estimate</a><a class="btn btn-ghost" href="tel:${site.phone.replace(/-/g, '')}">${PHONE_SVG} ${site.phoneDisplay}</a></div></div></section>
 <section class="lp"><div class="wrap cols"><div class="prose">
 <p>${esc(pick(svc.intro, seed))}</p>
 <p>${esc(localParagraph(city, svc, seed >> 3))}</p>
@@ -688,6 +688,35 @@ ${own.length ? `<h2 style="margin-bottom:24px">Latest from ${esc(city.name)}</h2
   });
 }
 
+
+// ---------- award page: Best Cleaners in Greer, November 2026 (BusinessRate letter, based on Google reviews) ----------
+const AWARD = { name: 'Best Cleaners in Greer', month: 'November 2026', by: 'BusinessRate', seal: 'best-cleaners-greer-2026.svg' };
+const RV = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'reviews.json'), 'utf8')); } catch { return { rating: 5, total: 14 }; } })();
+function buildAwards() {
+  const items = [['Home', '/'], ['Award', null]];
+  const seal = (cls = 'aw-seal', lazy = '') => `<img class="${cls}" src="/images/${AWARD.seal}" alt="${AWARD.name}, ${AWARD.month}, ${AWARD.by} Award winner: Perfect Services Painting &amp; Cleaning" width="320" height="360"${lazy}>`;
+  const revs = REVIEWS.map((r) => `<figure class="rv"><div class="rv-h"><span class="av" aria-hidden="true">${esc(r.who[0])}</span><div><cite>${esc(r.who)}</cite><span class="stars" aria-label="5 stars">★★★★★</span> <small>Google review</small></div></div><blockquote>${esc(r.text)}</blockquote></figure>`).join('');
+  write('awards/index.html', layout({
+    title: 'Best Cleaners in Greer, SC (November 2026) | Perfect Services',
+    description: `Perfect Services was named the Best Cleaners in Greer for November 2026 by BusinessRate, based on verified Google reviews (${RV.rating.toFixed(1)}★, ${RV.total} reviews). Free estimate.`,
+    canonical: '/awards/', image: 'perfect-services-team.jpg', current: '',
+    jsonld: [{ '@type': 'WebPage', name: `${AWARD.name}, ${AWARD.month}`, url: `${D}/awards/`, about: BUSINESS, primaryImageOfPage: `${D}/images/${AWARD.seal}` }, crumbsLD(items)],
+    body: `<section class="aw-hero"><div class="wrap"><div>${crumbs(items)}<span class="aw-kicker" style="display:block;margin-top:18px">${AWARD.by} Award · ${AWARD.month}</span><h1>Named the Best Cleaners in Greer, SC</h1><p class="sub">Perfect Services Painting &amp; Cleaning was named the Best Cleaners in Greer for ${AWARD.month}, an award based on verified data from our Google reviews. It was earned by what our clients say, not by application or nomination.</p><div class="hero-actions"><a class="btn btn-white" href="/#estimate">Get my free estimate</a><a class="btn btn-ghost" href="tel:${site.phone.replace(/-/g, '')}">${PHONE_SVG} ${site.phoneDisplay}</a></div></div>${seal()}</div></section>
+<section class="lp"><div class="wrap">
+<h2>What the award means</h2>
+<div class="aw-facts"><div><b>${RV.rating.toFixed(1)} ★</b>Average rating from ${RV.total} Google reviews. BusinessRate scores local businesses from verified Google review data.</div><div><b>Greer, SC</b>Our home base. The award compares cleaning companies in Greer, where Regiani and Tony live and work.</div><div><b>${AWARD.month}</b>Awarded by ${AWARD.by}, by letter to Perfect Services Painting &amp; Cleaning in Greer.</div></div>
+</div></section>
+<section class="lp alt"><div class="wrap cols"><div class="prose">
+<h2>The people behind the award</h2>
+<p>Perfect Services is Regiani and Tony, a Brazilian cleaning team based in Greer. Every home gets the same detail-first method that our clients write about: baseboards, door frames, behind the toilet and the corners a rushed clean skips.</p>
+<p>You talk to the team directly, in person. The free estimate visit is where we walk through your home with you and build your cleaning plan, with no commitment.</p>
+<p><a class="blue-link" href="${site.googleBusinessProfile}" target="_blank" rel="noopener">Read all ${RV.total} reviews on Google →</a></p>
+</div><figure class="team-local"><img src="/images/perfect-services-team.jpg" alt="Regiani and Tony, the award-winning Perfect Services cleaning team in Greer, SC" width="768" height="1024" loading="lazy"><figcaption><strong>Regiani and Tony.</strong> Best Cleaners in Greer, ${AWARD.month}.</figcaption></figure></div></section>
+<section class="lp"><div class="wrap"><h2>What clients say after the job is done</h2><div class="aw-row aw-row3">${revs}</div></div></section>
+<section class="lp alt"><div class="wrap"><h2>The same award-winning team in your city</h2><p class="lead">The award is for Greer, our home base. The same team, checklist and method serve these Upstate cities every week.</p><ul class="aw-cities">${cities.filter(isCore).map((c) => `<li><a href="${cityServiceUrl(c, services[0])}">House cleaning in ${esc(c.full)}<small>${c.isBase ? 'Our home base' : `${c.distRound} miles from Greer`}</small></a></li>`).join('')}</ul><p style="margin-top:16px"><a class="blue-link" href="/areas/">See all ${cities.length} areas we serve →</a></p></div></section>
+<section class="lp"><div class="wrap">${cta()}</div></section>`,
+  }), { priority: 0.6 });
+}
 // ---------- FAQ hub ----------
 function buildFaq() {
   const index = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
@@ -749,6 +778,7 @@ function patchExisting() {
   const ipath = path.join(ROOT, 'index.html');
   let index = fs.readFileSync(ipath, 'utf8');
   index = fixNav(index);
+  index = index.replace(/<small data-rv-total>\d+ reviews on Google<\/small>/, `<small data-rv-total>${RV.total} reviews on Google</small>`);
   index = index.replace(/<div class="svc-body"><h3>(.*?)<\/h3><p>(.*?)<\/p><a href="[^"]*">[^<]*<\/a><\/div>/g, (m, h, p) => (svcMap[h] ? `<div class="svc-body"><h3>${h}</h3><p>${p}</p><a href="${serviceUrl(serviceBySlug[svcMap[h]])}">See ${h.toLowerCase()} →</a></div>` : m));
   index = index.replace(/<ul class="city-list">[\s\S]*?<\/ul>(?:\s*<p class="core-links">[\s\S]*?<\/p>)?(\s*<a class="btn btn-blue" href="#estimate")/, `<ul class="city-list">${cities.slice(0, 12).map((c) => `<li><a href="${cityUrl(c)}" style="text-decoration:none">${esc(c.name)}<small>${c.isBase ? esc(c.zips.join(', ')) : `${c.distRound} mi · ${esc(c.st)}`}</small></a></li>`).join('')}<li><a href="/areas/" style="text-decoration:none;color:var(--blue)">${cities.length > 12 ? `+ ${cities.length - 12} more areas` : 'All areas we serve'}<small>See the full list</small></a></li></ul>\n      <p class="core-links" style="margin-top:18px">House cleaning near you: ${cities.filter(isCore).map((c) => `<a class="blue-link" href="${cityServiceUrl(c, services[0])}">house cleaning in ${esc(c.full)}</a>`).join(', ')}.</p>$1`);
   index = index.replace(/"areaServed":\[[\s\S]*?\],\n/, `"areaServed":${JSON.stringify(cities.map((c) => ({ '@type': 'City', name: c.full })))},\n`);
@@ -829,6 +859,7 @@ buildAreas();
 buildPosts();
 buildBlogIndex();
 buildFaq();
+buildAwards();
 build404();
 const n = buildSitemap();
 prettyLinks();
