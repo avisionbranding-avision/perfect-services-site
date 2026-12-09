@@ -45,8 +45,10 @@ developers.google.com/search, support.google.com/business, web.dev).
      `totals` and `queries` into `previous`, then write today's totals and the top queries as
      `[query, clicks, impressions, position]` (at least the top 50).
    - **Every Monday (or when `volumeUpdated` is older than 7 days)**, refresh monthly volume, free, no account:
-     `https://www.wordstream.com/keywords` (Google Ads data). Run "house cleaning" with State = South Carolina, and
-     "house cleaning <city> sc" with United States for each core city plus Easley, Five Forks and Boiling Springs.
+     `https://www.wordstream.com/keywords` (Google Ads data). Run "house cleaning" with State = South Carolina, then the
+     broad seed "cleaning <city> sc" (United States) for each core city plus Easley, Five Forks and Boiling Springs: one
+     search returns the 25 biggest cleaning terms of that city. For the top 2 cities also run "commercial cleaning <city> sc"
+     and "move out cleaning <city> sc". Save city totals in `cityVolume` and the terms in `cityTermsVolume`.
      Write the results to `data/keywords.json` (`googleAdsVolumeSC`, `cityVolume`) and add the date to `_source`.
      Google groups close variants (maid service = cleaning services = cleaning company) into one number.
    - Run `node scripts/keyword-priorities.mjs`. It ranks city pages and terms by volume × (gap between our position and
@@ -60,6 +62,9 @@ developers.google.com/search, support.google.com/business, web.dev).
      (`gbpDailyPosts` in data/site.json), each linking to its city x service page. On Mondays, also check in WordStream
      "deep cleaning / move out cleaning / office cleaning <top city> sc" and reorder `gbpServiceMix` by volume. The panel
      (aba Google Meu Negócio > Cronograma) shows the next 14 days.
+   - **Google Business Profile edits are paused** until the owner completes the video verification Google asked for on
+     2026-12-09 (category, description and service areas are pending). Do not edit the profile's information; only read it
+     (posts published, reviews) and remind Gabriel once a week in the report.
    - **Check what was published.** In the profile (Posts), compare the posts published since yesterday with yesterday's
      `content/gbp/<date>.json`. Tell Gabriel which post ids are still missing (cidade, serviço). Never publish for him
      unless he asks in the chat; the images are uploaded by hand.
