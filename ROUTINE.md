@@ -56,7 +56,7 @@ How to use it:
 
 Rules for the post text (Google Business Profile policy and local SEO):
 - 120 to 220 words, plain text, American English, no hashtags, no emoji walls (one emoji at most).
-- Mention the service and the city naturally in the first sentence, and the keyword once. Mention one or two concrete details from `cityFacts` (county, ZIP, a main road) or `serviceFacts` (what is included, who it is for).
+- Mention the service and the city naturally in the first sentence, and the keyword once. When it reads naturally, also use one of `relatedKeywords` (the highest-volume searches in the Upstate, from data/keywords.json), for example "cleaning services in Taylors". Mention one or two concrete details from `cityFacts` (county, ZIP, a main road) or `serviceFacts` (what is included, who it is for).
 - Follow the item's `angle`: `tip` (one practical tip), `checklist` (3–5 short lines), `free-estimate` (how the free in-home estimate works: book it, the team visits, sees the space and builds your cleaning plan, no commitment; never mention photos-for-price or same-day pricing), `season` (what the current season means for cleaning in the Upstate), `question` (answer one common question), `why-us` (Brazilian detail-first method, local Greer team), `before-you-book` (what to prepare).
 - Do NOT put phone numbers, prices, discounts, URLs or email addresses in the text (Google rejects posts with phone numbers and links in the text). The `link` goes in the post's button.
 - End with one call to action that matches the button, such as "Tap Learn more to see what's included in Taylors."
@@ -84,7 +84,7 @@ Rules for the post text (Google Business Profile policy and local SEO):
 ## Writing rules
 
 - Write 900 to 1,300 words in American English. Use a helpful, expert, friendly tone, written for homeowners, not for search engines.
-- Use the main keyword in the title, the first paragraph and one H2. Use related keywords naturally. Never repeat a keyword unnaturally or list keywords.
+- Use the main keyword in the title, the first paragraph and one H2. Use related keywords naturally. Put one or two of the topic's `relatedKeywords` (highest-volume Upstate searches, data/keywords.json) in an H2 or the first paragraph, written naturally with the city, and list them in `keywords`. Never repeat a keyword unnaturally or list keywords.
 - Include 4 to 6 H2 sections. Include at least one checklist (`<ul>`) and, when it fits, one `<table>`.
 - Make the article specific to the city. Use the facts given: county, ZIP codes, roads, distance from Greer and the local note. You may mention well-known, verifiable local context, such as Upstate pollen season in spring, red clay, humid summers, and holiday and moving seasons.
 - **Never invent facts**: no made-up prices, statistics, events, news, reviews, customer names, awards, certifications or neighborhoods. For prices, explain the factors and link to the free estimate.

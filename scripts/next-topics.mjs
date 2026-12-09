@@ -4,7 +4,7 @@
 //   plus, when greerDailyPerService is set, that many topics per service for the base city (Greer).
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, site, topicQueue, baseQueue, gbpPlan, cityBySlug, serviceBySlug, nearby, loadPosts, ALL_IMAGES } from './lib.mjs';
+import { ROOT, site, topicQueue, baseQueue, gbpPlan, cityBySlug, serviceBySlug, nearby, loadPosts, ALL_IMAGES, relatedKeywords } from './lib.mjs';
 
 const n = Number(process.argv[2] || site.dailyPosts || 4);
 const posts = loadPosts();
@@ -30,6 +30,7 @@ const expand = (t) => {
       nearbyCityPages: nearby(c, 3).map((x) => `/areas/${x.slug}/${s.slug}/`),
       existingPosts: posts.filter((p) => p.service === s.slug).slice(0, 3).map((p) => `/blog/${p.slug}.html`),
     },
+    relatedKeywords: relatedKeywords(s.slug),
     allowedImages: ALL_IMAGES,
   };
 };

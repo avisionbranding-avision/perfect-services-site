@@ -8,6 +8,9 @@ const readJSON = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 
 export const site = readJSON('data/site.json');
 export const services = readJSON('data/services.json');
+// Keyword research (Google Trends + Search Console), see data/keywords.json
+export const keywords = readJSON('data/keywords.json');
+export const relatedKeywords = (svcSlug) => keywords.byService[svcSlug] || keywords.priority.slice(0, 3);
 const allCities = readJSON('data/cities.json');
 
 export const slugify = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
@@ -200,7 +203,8 @@ export function gbpPlan(day) {
   if (!n) return [];
   const d = Math.max(0, Math.floor((Date.parse(`${day}T00:00:00Z`) - Date.parse(`${site.gbpStart || site.launchDate}T00:00:00Z`)) / 86400000));
   const base = cities.find((c) => c.isBase);
-  const others = cities.filter((c) => !c.isBase);
+  // Posts link only to pages Google may index (core cities), where the search volume is.
+  const others = cities.filter((c) => !c.isBase && (!site.coreCities || site.coreCities.includes(c.slug)));
   const pairs = [];
   for (let r = 0; r < services.length; r++) others.forEach((c, ci) => pairs.push([c, services[(ci + r) % services.length]]));
   const plan = [[base, services[d % services.length]]];
@@ -211,7 +215,8 @@ export function gbpPlan(day) {
     angle: GBP_ANGLES[(d + i) % GBP_ANGLES.length],
     link: `${site.domain}/areas/${c.slug}/${s.slug}/?utm_source=google&utm_medium=gbp_post&utm_campaign=${s.slug}&utm_content=${c.slug}`,
     image: `${site.domain}/images/${pick(s.images, hash(`${day}|${i}`))}`,
-    keyword: `${s.keywords[0]} ${c.name} ${c.st}`,
+    keyword: `${(keywords.byService[s.slug] || [s.keywords[0]])[(d + i) % (keywords.byService[s.slug] || [s.keywords[0]]).length]} ${c.name} ${c.st}`,
+    relatedKeywords: relatedKeywords(s.slug),
   }));
 }
 
