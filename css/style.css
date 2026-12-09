@@ -284,3 +284,4 @@ footer a:hover{color:var(--cyan)}
 .aw-hero .facts li{background:rgba(255,255,255,.14);border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:600}
 .aw-hero .hero-actions{margin-top:26px}
 .aw-list{margin:14px 0 0 20px}.aw-list li{margin:6px 0}
+.team-local.aw-letter img{aspect-ratio:auto;height:auto;object-fit:contain}
