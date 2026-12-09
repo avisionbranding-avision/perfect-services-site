@@ -829,9 +829,10 @@ footer{color:var(--muted);font-size:.78rem;padding-block:0 30px}
       el('div', { class: 'top' }, el('span', { class: 'where', text: `${p.cityName} · ${p.serviceName}` }), el('span', { class: 'pill', 'data-s': isDone ? 'ok' : 'warning', text: isDone ? 'Publicado' : 'A publicar' })),
       el('h3', { text: p.title }),
       el('div', { class: 'txt', text: p.text }),
-      el('div', { class: 'acts' }, copyText, el('a', { class: 'btn', href: p.image, target: '_blank', rel: 'noopener', text: 'Abrir foto' }), mark),
+      el('div', { class: 'acts' }, copyText, el('a', { class: 'btn', href: p.image, download: `perfect-services-${p.id}.jpg`, text: 'Baixar imagem' }), mark),
       field('Botão', BUTTON_PT[p.button] || p.button, el('span')),
       field('Link', p.link),
+      p.page ? field('Página do site', p.page) : el('span'),
       el('img', { class: 'thumb', src: p.image, alt: `Foto do post: ${p.serviceName} em ${p.cityName}`, loading: 'lazy' }));
   }
   function renderGmn() {

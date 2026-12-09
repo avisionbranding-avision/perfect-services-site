@@ -32,6 +32,17 @@ How to use it:
 
 ## Google Business Profile posts (every day)
 
+**One post a day, published by hand at 10h (São Paulo).** `gbpPlan` (scripts/lib.mjs) picks the page by monthly search
+volume (Greenville most, then Spartanburg, Greer and the smaller core cities; house cleaning every other day). The post
+promotes that ONE page and its button links to it, so post and page say the same thing:
+- Read the item's `page` first (`areas/<city>/<service>/index.html` in this repo): use 2 concrete facts that are on that
+  page (items from its checklist, an FAQ answer, the free estimate visit, Regiani and Tony), never facts that are not there.
+- `title`: max 58 characters, built around the item's `keyword` idea (for example "Home cleaning services in Greenville").
+- Keep the item's `button`, `link`, `page`, `photo` and `image` exactly as given.
+- After writing the file, run `node scripts/gbp-images.mjs <YYYY-MM-DD>`: it renders `images/gbp/<id>.jpg` (photo, title,
+  city, free estimate, award seal). Commit those images with the post file. The owner downloads the image from the panel
+  (aba Google Meu Negócio > Baixar imagem), copies the text and publishes.
+
 `next-topics` also returns `gbpToday` and `gbpFile`. When `gbpFile` is not null, write that file (`content/gbp/<YYYY-MM-DD>.json`) with one post per item, in this format:
 
 ```json
@@ -45,8 +56,10 @@ How to use it:
       "type": "Update",
       "title": "Short headline, max 58 characters",
       "text": "The post text (see rules)",
-      "button": "Learn more",
+      "button": "<the item's button, unchanged>",
       "link": "<the item's link, unchanged>",
+      "page": "<the item's page, unchanged>",
+      "photo": "<the item's photo, unchanged>",
       "image": "<the item's image, unchanged>",
       "keyword": "<the item's keyword>"
     }
@@ -61,7 +74,7 @@ Rules for the post text (Google Business Profile policy and local SEO):
 - Do NOT put phone numbers, prices, discounts, URLs or email addresses in the text (Google rejects posts with phone numbers and links in the text). The `link` goes in the post's button.
 - End with one call to action that matches the button, such as "Tap Learn more to see what's included in Taylors."
 - Never invent reviews, prices, statistics or awards. Every post must read differently from the posts of the last 30 days in `content/gbp/`.
-- `button`: "Learn more" for most angles, "Book" for `free-estimate`.
+- `button`: use the item's button ("Learn more" or "Book"); the plan already chose it.
 
 ## Article file format
 

@@ -197,31 +197,44 @@ export function baseQueue() {
   return out;
 }
 
-// Google Business Profile (GBP) daily post plan.
-// Post 1 every day is about Greer (where the profile is), cycling the 10 services.
-// The other posts walk every city x service pair, nearest cities first, so each region gets its turn.
+// Google Business Profile (GBP) daily post plan: one post a day, published by hand at 10h (São Paulo).
+// Each post promotes ONE indexable page of the site and links to it (same topic, same facts), so the post and the
+// page reinforce each other. Cities follow monthly search volume (data/keywords.json cityVolume): in every 7 days
+// Greenville (880/mo) gets 3 posts, Spartanburg (320) 2, Greer (110) 1 and the smaller core cities share 1.
+// Services follow volume too: house cleaning every other day, the other services in turn (office and deep cleaning first).
 const GBP_ANGLES = ['tip', 'checklist', 'free-estimate', 'season', 'question', 'why-us', 'before-you-book'];
+const GBP_CITY_WEEK = ['greenville-sc', 'spartanburg-sc', 'greenville-sc', 'greer-sc', 'greenville-sc', 'spartanburg-sc', null];
+const GBP_SMALL = ['simpsonville-sc', 'taylors-sc', 'mauldin-sc'];
+const GBP_SVC_ROTATION = ['deep-cleaning', 'commercial-office-cleaning', 'move-in-move-out-cleaning', 'one-time-cleaning', 'airbnb-vacation-rental-cleaning',
+  'apartment-condo-cleaning', 'post-construction-cleaning', 'eco-friendly-green-cleaning', 'brazilian-house-cleaning'];
 export function gbpPlan(day) {
   const n = Number(site.gbpDailyPosts || 0);
   if (!n) return [];
   const d = Math.max(0, Math.floor((Date.parse(`${day}T00:00:00Z`) - Date.parse(`${site.gbpStart || site.launchDate}T00:00:00Z`)) / 86400000));
-  const base = cities.find((c) => c.isBase);
-  // Posts link only to pages Google may index (core cities), where the search volume is.
-  const others = cities.filter((c) => !c.isBase && (!site.coreCities || site.coreCities.includes(c.slug)));
-  const weighted = [...others].sort(byVolume).flatMap((c) => Array(Math.max(1, Math.min(4, Math.round(cityVolume(c) / 100)))).fill(c));
-  const pairs = [];
-  for (let r = 0; r < services.length; r++) weighted.forEach((c, ci) => pairs.push([c, services[(ci + r) % services.length]]));
-  const plan = [[base, services[d % services.length]]];
-  for (let k = 0; k < n - 1 && pairs.length; k++) plan.push(pairs[(d * (n - 1) + k) % pairs.length]);
-  return plan.map(([c, s], i) => ({
-    id: `${day}-${i + 1}`,
-    city: c.slug, cityName: c.full, service: s.slug, serviceName: s.name,
-    angle: GBP_ANGLES[(d + i) % GBP_ANGLES.length],
-    link: `${site.domain}/areas/${c.slug}/${s.slug}/?utm_source=google&utm_medium=gbp_post&utm_campaign=${s.slug}&utm_content=${c.slug}`,
-    image: `${site.domain}/images/${pick(s.images, hash(`${day}|${i}`))}`,
-    keyword: `${(keywords.byService[s.slug] || [s.keywords[0]])[(d + i) % (keywords.byService[s.slug] || [s.keywords[0]]).length]} ${c.name} ${c.st}`,
-    relatedKeywords: relatedKeywords(s.slug),
-  }));
+  const out = [];
+  for (let i = 0; i < n; i++) {
+    const k = d * n + i;
+    const citySlug = GBP_CITY_WEEK[k % 7] || GBP_SMALL[Math.floor(k / 7) % GBP_SMALL.length];
+    const c = cities.find((x) => x.slug === citySlug) || cities.find((x) => x.isBase);
+    const svcSlug = k % 2 === 0 ? 'house-cleaning' : GBP_SVC_ROTATION[Math.floor(k / 2) % GBP_SVC_ROTATION.length];
+    const s = services.find((x) => x.slug === svcSlug) || services[0];
+    const angle = GBP_ANGLES[k % GBP_ANGLES.length];
+    const book = angle === 'free-estimate' || k % 7 === 5;
+    const id = `${day}-${i + 1}`;
+    const kws = keywords.byService[s.slug] || [s.keywords[0]];
+    out.push({
+      id, city: c.slug, cityName: c.full, service: s.slug, serviceName: s.name, angle,
+      searchVolume: cityVolume(c),
+      page: `${site.domain}/areas/${c.slug}/${s.slug}/`,
+      button: book ? 'Book' : 'Learn more',
+      link: `${site.domain}/areas/${c.slug}/${s.slug}/?utm_source=google&utm_medium=gbp_post&utm_campaign=${s.slug}&utm_content=${c.slug}${book ? '#book' : ''}`,
+      photo: pick(s.images, hash(`${day}|${i}`)),
+      image: `${site.domain}/images/gbp/${id}.jpg`,
+      keyword: `${kws[k % kws.length]} ${c.name} ${c.st}`,
+      relatedKeywords: relatedKeywords(s.slug),
+    });
+  }
+  return out;
 }
 
 // Topic queue for the daily article routine
