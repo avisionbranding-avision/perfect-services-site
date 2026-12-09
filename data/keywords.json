@@ -1,5 +1,5 @@
 {
- "_source": "Pesquisa de 2026-12-09. Volume relativo: Google Trends, região Greenville-Spartanburg-Asheville-Anderson, últimos 12 meses (média, 'cleaning services' = 46). Demanda onde o site já aparece: Search Console, 28 dias (impressões). Keyword Planner indisponível: a conta Google Ads ainda não foi criada.",
+ "_source": "Pesquisa de 2026-12-09. Volume relativo: Google Trends, região Greenville-Spartanburg-Asheville-Anderson, últimos 12 meses (média, 'cleaning services' = 46). Demanda onde o site já aparece: Search Console, 28 dias (impressões). Keyword Planner indisponível: a conta Google Ads ainda não foi criada. Volume mensal absoluto (2026-12-09): WordStream Free Keyword Tool (dados do Google Ads), estado SC e cidades; o Google agrupa variações próximas no mesmo número.",
  "trendsAverage": {
   "cleaning services": 46,
   "house cleaning": 17,
@@ -22,11 +22,61 @@
   "residential cleaning service near me": 54,
   "house cleaners near me": 52
  },
- "priority": ["cleaning services", "house cleaning services", "home cleaning services", "cleaning company", "residential cleaning", "house cleaners"],
+ "priority": [
+  "cleaning services",
+  "house cleaning services",
+  "home cleaning services",
+  "cleaning company",
+  "residential cleaning",
+  "house cleaners"
+ ],
  "byService": {
-  "house-cleaning": ["cleaning services", "house cleaning services", "home cleaning services", "residential cleaning", "cleaning company", "house cleaners"],
-  "deep-cleaning": ["deep cleaning services", "deep house cleaning", "cleaning services"],
-  "commercial-office-cleaning": ["office cleaning", "commercial cleaning services", "cleaning company"],
-  "move-in-move-out-cleaning": ["move out cleaning", "move in cleaning service", "cleaning services"]
- }
+  "house-cleaning": [
+   "cleaning services",
+   "house cleaning services",
+   "home cleaning services",
+   "residential cleaning",
+   "cleaning company",
+   "house cleaners"
+  ],
+  "deep-cleaning": [
+   "deep cleaning services",
+   "deep house cleaning",
+   "cleaning services"
+  ],
+  "commercial-office-cleaning": [
+   "office cleaning",
+   "commercial cleaning services",
+   "cleaning company"
+  ],
+  "move-in-move-out-cleaning": [
+   "move out cleaning",
+   "move in cleaning service",
+   "cleaning services"
+  ]
+ },
+ "googleAdsVolumeSC": {
+  "cleaning services near me": 1900,
+  "maid service near me": 1900,
+  "home cleaners near me": 1900,
+  "residential cleaners near me": 1900,
+  "house cleaning services near me": 1000,
+  "house cleaning services": 1000,
+  "home cleaning services": 1000,
+  "house cleaners near me": 1000,
+  "residential cleaning services near me": 1000,
+  "housekeeping": 880,
+  "house cleaning": 590,
+  "office cleaners near me": 590
+ },
+ "cityVolume": {
+  "greenville-sc": 880,
+  "spartanburg-sc": 320,
+  "greer-sc": 110,
+  "simpsonville-sc": 90,
+  "easley-sc": 30,
+  "taylors-sc": 10,
+  "mauldin-sc": 10
+ },
+ "cityVolumeNote": "Busca mensal de '<serviço de limpeza> <cidade> sc' (house cleaning, cleaning services, maid service, cleaning company). Use para priorizar páginas e a expansão de cidades: maior volume primeiro."
 }
