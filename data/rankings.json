@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:50:00Z",
+  "updatedAt": "2026-12-10T15:50:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -83,63 +83,89 @@
     "taylors-sc": {
       "city": "Taylors, SC",
       "query": "house cleaning Taylors SC",
-      "checkedAt": "2026-12-09T18:50:00Z",
+      "checkedAt": "2026-12-10T15:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "Care.com house cleaning Taylors"
+          "domain": "angi.com",
+          "title": "Top 10 Best House cleaners in Taylors"
         },
         {
           "pos": 2,
-          "domain": "bbb.org",
-          "title": "BBB: 1,238 results for House Cleaning"
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Taylors"
         },
         {
           "pos": 3,
-          "domain": "angi.com",
-          "title": "Angi cleaning Taylors"
+          "domain": "yelp.com",
+          "title": "House Cleaning Services near Taylors"
         },
         {
           "pos": 4,
-          "domain": "angi.com",
-          "title": "Angi house cleaning Taylors"
+          "domain": "yelp.com",
+          "title": "Home Cleaning near Taylors"
         },
         {
           "pos": 5,
-          "domain": "match.angi.com",
-          "title": "Compare Quotes from House Cleaning Services"
+          "domain": "castle-keepers.com",
+          "title": "Taylors House Cleaning & Maid Services"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com housekeeping Taylors"
+          "domain": "gototalcarecleaning.com",
+          "title": "House Cleaning Taylors"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com cleaning lady Taylors"
+          "domain": "busybeezcleaning.com",
+          "title": "House Cleaning Services in Taylors"
         },
         {
           "pos": 8,
-          "domain": "homeadvisor.com",
-          "title": "Walls Ceilings Clean"
+          "domain": "blessedmaidcleaning.com",
+          "title": "Cleaning Services in Taylors"
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com page 2"
+          "domain": "spotlessmagicworld.com",
+          "title": "Cleaning Services in Taylors"
         },
         {
           "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com housekeeping page 2"
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Taylors"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios (Care.com, BBB, Angi) aparecem; destacar na página de Taylors a nota do Google, o orçamento grátis e os bairros atendidos para se diferenciar das listas genéricas.",
+      "competitors": [
+        {
+          "pos": 2,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
+        },
+        {
+          "pos": 5,
+          "domain": "castle-keepers.com",
+          "name": "Castle Keepers"
+        },
+        {
+          "pos": 6,
+          "domain": "gototalcarecleaning.com",
+          "name": "TotalCare Cleaning"
+        },
+        {
+          "pos": 7,
+          "domain": "busybeezcleaning.com",
+          "name": "Busy Beez Cleaning"
+        },
+        {
+          "pos": 8,
+          "domain": "blessedmaidcleaning.com",
+          "name": "Blessed Maid Cleaning"
+        }
+      ],
+      "tip": "TotalCare e Home Glow mostram preço inicial na página; incluir na página de Taylors uma faixa de preço por tipo de limpeza e o telefone bem visível.",
       "error": null
     },
     "duncan-sc": {
@@ -275,63 +301,69 @@
     "wade-hampton-sc": {
       "city": "Wade Hampton, SC",
       "query": "house cleaning Wade Hampton SC",
-      "checkedAt": "2026-12-09T18:50:00Z",
+      "checkedAt": "2026-12-10T15:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "angi.com",
-          "title": "house cleaning (Hampton, SC)"
+          "domain": "yelp.com",
+          "title": "Top 10 House Cleaning Services in Wade Hampton"
         },
         {
           "pos": 2,
-          "domain": "care.com",
-          "title": "South Carolina Housekeeping Services"
+          "domain": "yelp.com",
+          "title": "Home Cleaning in Wade Hampton Blvd"
         },
         {
           "pos": 3,
-          "domain": "bark.com",
-          "title": "Bark cleaners Hampton"
+          "domain": "yelp.com",
+          "title": "Home Cleaning in Wade Hampton"
         },
         {
           "pos": 4,
-          "domain": "maids.com",
-          "title": "House Cleaning Services in South Carolina"
+          "domain": "aaarousse.com",
+          "title": "House Cleanout Services"
         },
         {
           "pos": 5,
-          "domain": "homeaglow.com",
-          "title": "Housekeeping Services in Hampton, SC"
+          "domain": "wikipedia.org",
+          "title": "Wade Hampton Hicks House"
         },
         {
           "pos": 6,
-          "domain": "maids.com",
-          "title": "House Cleaning Services in South Carolina"
+          "domain": "cleanquotenow.com",
+          "title": "House Cleaning in Wade Hampton"
         },
         {
           "pos": 7,
-          "domain": "homeaglow.com",
-          "title": "Deep Cleaning Services in Hampton, SC"
+          "domain": "wikipedia.org",
+          "title": "Hampton–Preston House"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "honea path sc"
+          "domain": "homepro-usa.com",
+          "title": "House Cleaning Services in Wade Hampton"
         },
         {
           "pos": 9,
-          "domain": "homeadvisor.com",
-          "title": "SC Professional Cleaning"
-        },
-        {
-          "pos": 10,
-          "domain": "bbb.org",
-          "title": "BBB: house cleaning Clemson"
+          "domain": "hellocleaners.us",
+          "title": "Pressure Washing in Wade Hampton"
         }
       ],
-      "competitors": [],
-      "tip": "A busca confunde Wade Hampton com Hampton, SC (outra cidade): quase nenhum resultado é local; reforçar na página 'Wade Hampton (Greenville County)' no título e no texto para capturar quem procura o bairro.",
+      "competitors": [
+        {
+          "pos": 6,
+          "domain": "cleanquotenow.com",
+          "name": "CleanQuoteNow"
+        },
+        {
+          "pos": 8,
+          "domain": "homepro-usa.com",
+          "name": "Home Pro USA"
+        }
+      ],
+      "tip": "Quase não há empresas locais no topo (só Yelp e agregadores): boa chance; reforçar a página de Wade Hampton com serviços, FAQ e preço médio para disputar o topo.",
       "error": null
     },
     "wellford-sc": {
@@ -405,63 +437,64 @@
     "startex-sc": {
       "city": "Startex, SC",
       "query": "house cleaning Startex SC",
-      "checkedAt": "2026-12-09T18:50:00Z",
+      "checkedAt": "2026-12-10T15:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "house cleaning"
+          "title": "Top 10 Best House cleaners in Startex"
         },
         {
           "pos": 2,
-          "domain": "care.com",
-          "title": "Care.com cleaning lady Startex"
+          "domain": "homeaglow.com",
+          "title": "House Cleaning Services in Startex"
         },
         {
           "pos": 3,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor house cleaning Startex"
+          "domain": "yelp.com",
+          "title": "Me & Mom Cleaning Services"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Care.com cleaning lady Startex"
+          "domain": "yelp.com",
+          "title": "House Cleaners near Startex"
         },
         {
           "pos": 5,
-          "domain": "angi.com",
-          "title": "Angi cleaning Startex"
+          "domain": "homeaglow.com",
+          "title": "Room Cleaning in Startex"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com housekeepers page 2"
+          "domain": "homeaglow.com",
+          "title": "Maid Services Startex"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com cleaning lady page 2"
+          "domain": "homeaglow.com",
+          "title": "House Cleaning in South Carolina"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com housekeepers page 3"
+          "domain": "angi.com",
+          "title": "Couch cleaners in Startex"
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com cleaning lady page 3"
-        },
-        {
-          "pos": 10,
-          "domain": "bbb.org",
-          "title": "BBB janitor Startex"
+          "domain": "goloadup.com",
+          "title": "Estate Cleanout in Startex"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios no topo, nenhuma empresa local; a página de Startex pode competir mostrando a proximidade com Greer, orçamento grátis e avaliações.",
+      "competitors": [
+        {
+          "pos": 3,
+          "domain": "yelp.com",
+          "name": "Me & Mom Cleaning Services"
+        }
+      ],
+      "tip": "O topo é só agregadores e Yelp; uma página de Startex com serviços, FAQ e avaliações pode ranquear. Citar bairros próximos (Duncan, Wellford) e o telefone na página.",
       "error": null
     },
     "reidville-sc": {
@@ -618,152 +651,177 @@
     "inman-sc": {
       "city": "Inman, SC",
       "query": "house cleaning Inman SC",
-      "checkedAt": "2026-12-09T18:50:00Z",
+      "checkedAt": "2026-12-10T15:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "Care.com house cleaning Inman"
+          "domain": "yelp.com",
+          "title": "Best 10 Home Cleaning near Inman"
         },
         {
           "pos": 2,
-          "domain": "angi.com",
-          "title": "Williams Family Solutions LLC"
+          "domain": "castle-keepers.com",
+          "title": "House Cleaning Services in Inman"
         },
         {
           "pos": 3,
-          "domain": "angi.com",
-          "title": "house cleaning"
+          "domain": "gototalcarecleaning.com",
+          "title": "House Cleaning Inman"
         },
         {
           "pos": 4,
-          "domain": "angi.com",
-          "title": "Angi cleaning Inman"
+          "domain": "thriveandshinemaids.com",
+          "title": "House Cleaning in Inman"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Care.com housekeeping Inman"
+          "domain": "milanamaid.com",
+          "title": "Cleaning Services in Inman"
         },
         {
           "pos": 6,
-          "domain": "maidpro.com",
-          "title": "MaidPro Inman, SC"
+          "domain": "gcssolutionsllc.com",
+          "title": "About GCS Solutions"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com housekeepers Inman"
+          "domain": "milanamaid.com",
+          "title": "Home Cleaning Services in Inman"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com page 3"
+          "domain": "grossbusterscleaningllc.com",
+          "title": "Residential Cleaning Services"
         },
         {
           "pos": 9,
-          "domain": "bbb.org",
-          "title": "BBB maid service Inman"
+          "domain": "gcssolutionsllc.com",
+          "title": "Professional Cleaning Services Inman"
         },
         {
           "pos": 10,
-          "domain": "match.angi.com",
-          "title": "Compare Quotes from Cleaning Services"
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Inman"
         }
       ],
       "competitors": [
         {
-          "pos": 6,
-          "domain": "maidpro.com",
-          "name": "MaidPro Inman (mostra 4,8 estrelas e 161 avaliações)"
+          "pos": 2,
+          "domain": "castle-keepers.com",
+          "name": "Castle Keepers"
         },
         {
-          "pos": 2,
-          "domain": "angi.com",
-          "name": "Williams Family Solutions LLC (empresa familiar local)"
+          "pos": 3,
+          "domain": "gototalcarecleaning.com",
+          "name": "TotalCare Cleaning"
+        },
+        {
+          "pos": 4,
+          "domain": "thriveandshinemaids.com",
+          "name": "Thrive & Shine Maids"
+        },
+        {
+          "pos": 5,
+          "domain": "milanamaid.com",
+          "name": "Milana Maid"
+        },
+        {
+          "pos": 6,
+          "domain": "gcssolutionsllc.com",
+          "name": "GCS Solutions"
         }
       ],
-      "tip": "A MaidPro mostra nota e contagem de avaliações na página; destacar nossa nota do Google e avaliações reais na página de Inman.",
+      "tip": "Milana Maid promete relatório com fotos e sem contrato; destacar na página de Inman o nosso método detalhista, estimativa grátis e avaliações 5 estrelas.",
       "error": null
     },
     "greenville-sc": {
       "city": "Greenville, SC",
       "query": "house cleaning Greenville SC",
-      "checkedAt": "2026-12-09T18:50:00Z",
+      "checkedAt": "2026-12-10T15:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "Care.com house cleaning Greenville"
+          "domain": "maidpro.com",
+          "title": "MaidPro Greenville"
         },
         {
           "pos": 2,
-          "domain": "homeadvisor.com",
-          "title": "Serving Greenville, SC and surrounding areas"
+          "domain": "mollymaid.com",
+          "title": "House Cleaning in Greenville"
         },
         {
           "pos": 3,
-          "domain": "thumbtack.com",
-          "title": "Check out 12 house cleaners in your area"
+          "domain": "thecleaningauthority.com",
+          "title": "Cleaning Service in Greenville"
         },
         {
           "pos": 4,
-          "domain": "bbb.org",
-          "title": "BBB: 1,247 results for House Cleaning"
+          "domain": "castle-keepers.com",
+          "title": "Castle Keepers House Cleaning"
         },
         {
           "pos": 5,
-          "domain": "angi.com",
-          "title": "house cleaning"
+          "domain": "busybeezcleaning.com",
+          "title": "House Cleaning in Greenville"
         },
         {
           "pos": 6,
-          "domain": "thecleaningauthority.com",
-          "title": "house cleaning"
+          "domain": "greenvillehousecleaning.com",
+          "title": "About Greenville House Cleaning"
         },
         {
           "pos": 7,
-          "domain": "thumbtack.com",
-          "title": "Check out 15 house cleaners in your area"
+          "domain": "chanelcleaningservicesllc.com",
+          "title": "House Cleaning Services Greenville 29605"
         },
         {
           "pos": 8,
-          "domain": "maidpro.com",
-          "title": "MaidPro Greer, SC"
+          "domain": "homemaid1.com",
+          "title": "Greenville House Cleaning Services"
         },
         {
           "pos": 9,
-          "domain": "angi.com",
-          "title": "A Little House Cleaning Service"
+          "domain": "squeakycleansc.com",
+          "title": "Window & House Cleaning Greenville"
         },
         {
           "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "House Cleaning"
+          "domain": "greencleanville.com",
+          "title": "Green Cleanville"
         }
       ],
       "competitors": [
         {
-          "pos": 6,
-          "domain": "thecleaningauthority.com",
-          "name": "The Cleaning Authority - East Greenville"
-        },
-        {
-          "pos": 8,
+          "pos": 1,
           "domain": "maidpro.com",
-          "name": "MaidPro Greer / MaidPro Greenville"
+          "name": "MaidPro"
         },
         {
-          "pos": 9,
-          "domain": "angi.com",
-          "name": "A Little House Cleaning Service"
+          "pos": 2,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
+        },
+        {
+          "pos": 3,
+          "domain": "thecleaningauthority.com",
+          "name": "The Cleaning Authority"
+        },
+        {
+          "pos": 4,
+          "domain": "castle-keepers.com",
+          "name": "Castle Keepers"
+        },
+        {
+          "pos": 5,
+          "domain": "busybeezcleaning.com",
+          "name": "Busy Beez Cleaning"
         }
       ],
-      "tip": "Franquias (Cleaning Authority, MaidPro, Merry Maids) disputam a cidade; para Greenville, destacar o atendimento familiar brasileiro, orçamento grátis e a proximidade com Greer.",
+      "tip": "Mercado dominado por franquias e empresas com muitas avaliações do Google; em Greenville, apostar em artigos específicos de bairro e na diferença brasileira, e mostrar avaliações reais na página.",
       "error": null
     },
     "mauldin-sc": {
@@ -2164,63 +2222,89 @@
     "easley-sc": {
       "city": "Easley, SC",
       "query": "house cleaning Easley SC",
-      "checkedAt": "2026-12-09T12:50:00Z",
+      "checkedAt": "2026-12-10T15:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "Care.com – house cleaning Easley SC"
+          "domain": "thumbtack.com",
+          "title": "Best House Cleaning Services in Easley"
         },
         {
           "pos": 2,
-          "domain": "bbb.org",
-          "title": "BBB – house cleaning Easley"
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Easley"
         },
         {
           "pos": 3,
-          "domain": "angi.com",
-          "title": "Angi – house cleaning Easley"
+          "domain": "yelp.com",
+          "title": "Home Cleaning in Easley"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Care.com – house cleaning Easley page 2"
+          "domain": "servpro.com",
+          "title": "Residential & Commercial Cleaning"
         },
         {
           "pos": 5,
-          "domain": "bbb.org",
-          "title": "BBB – maid service Easley"
+          "domain": "puregracecleaningco.com",
+          "title": "House Cleaning in Easley, SC"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com – housekeeping Easley"
+          "domain": "greenvilleclean.com",
+          "title": "House Cleaning in Easley, SC"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com – housekeeping Easley page 2"
+          "domain": "mymopps.com",
+          "title": "One-Time House Cleaning Greenville and Easley"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com – housekeepers Easley page 3"
+          "domain": "mymopps.com",
+          "title": "House Cleaning Services Easley"
         },
         {
           "pos": 9,
-          "domain": "thumbtack.com",
-          "title": "Thumbtack – house cleaners in Easley"
+          "domain": "mymopps.com",
+          "title": "Cleaning Services Easley SC"
         },
         {
           "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – house cleaning Easley SC"
+          "domain": "upstatecleaners.com",
+          "title": "Home Cleaning Services in Easley"
         }
       ],
-      "competitors": [],
-      "tip": "Diretórios ocupam todo o topo; na página de Easley, mostrar preço inicial, nota do Google e uma garantia de re-limpeza, como os concorrentes locais fazem.",
+      "competitors": [
+        {
+          "pos": 2,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
+        },
+        {
+          "pos": 5,
+          "domain": "puregracecleaningco.com",
+          "name": "Pure Grace Cleaning Co."
+        },
+        {
+          "pos": 6,
+          "domain": "greenvilleclean.com",
+          "name": "Greenville Clean"
+        },
+        {
+          "pos": 7,
+          "domain": "mymopps.com",
+          "name": "MyMopps"
+        },
+        {
+          "pos": 10,
+          "domain": "upstatecleaners.com",
+          "name": "Upstate Cleaners"
+        }
+      ],
+      "tip": "Greenville Clean mostra preço inicial e garantia de re-limpeza na página; destacar na página de Easley o que está incluso, a estimativa grátis e as avaliações do Google.",
       "error": null
     },
     "gray-court-sc": {
