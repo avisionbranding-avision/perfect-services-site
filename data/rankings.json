@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T06:45:00Z",
+  "updatedAt": "2026-12-10T09:50:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
       "city": "Greer, SC",
       "query": "house cleaning Greer SC",
-      "checkedAt": "2026-12-09T09:50:00Z",
+      "checkedAt": "2026-12-10T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -69,10 +69,15 @@
         {
           "pos": 6,
           "domain": "thecleaningauthority.com",
-          "name": "house cleaning"
+          "name": "The Cleaning Authority"
+        },
+        {
+          "pos": 12,
+          "domain": "thumbtack.com",
+          "name": "Angel Grove Cleaning LLC"
         }
       ],
-      "tip": "MaidPro (4,8 estrelas com 161 avaliações) e The Cleaning Authority dominam; mostrar na página de Greer a nota e avaliações reais do Google e destacar agendamento recorrente.",
+      "tip": "MaidPro (4,8 estrelas, 161 avaliações) e The Cleaning Authority (agendamento recorrente) lideram; mostrar na página de Greer a nota e avaliações reais do Google e destacar a limpeza recorrente.",
       "error": null
     },
     "taylors-sc": {
@@ -140,7 +145,7 @@
     "duncan-sc": {
       "city": "Duncan, SC",
       "query": "house cleaning Duncan SC",
-      "checkedAt": "2026-12-09T09:50:00Z",
+      "checkedAt": "2026-12-10T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -195,14 +200,20 @@
           "title": "Care.com logo"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios aparecem; há espaço para uma página de Duncan com preço de partida, perguntas frequentes e avaliações, perto de Greer (5 milhas).",
+      "competitors": [
+        {
+          "pos": 13,
+          "domain": "thumbtack.com",
+          "name": "To Have & To Hold Cleaners"
+        }
+      ],
+      "tip": "Diretórios dominam e o Angi mostra empresas locais com 4,5 a 4,9 estrelas; destacar na página de Duncan a nota e avaliações reais do Google e o orçamento grátis em casa.",
       "error": null
     },
     "lyman-sc": {
       "city": "Lyman, SC",
       "query": "house cleaning Lyman SC",
-      "checkedAt": "2026-12-09T09:50:00Z",
+      "checkedAt": "2026-12-10T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -233,13 +244,13 @@
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com logo"
+          "domain": "bbb.org",
+          "title": "maid service"
         },
         {
           "pos": 7,
-          "domain": "bbb.org",
-          "title": "maid service"
+          "domain": "care.com",
+          "title": "Care.com logo"
         },
         {
           "pos": 8,
@@ -248,8 +259,8 @@
         },
         {
           "pos": 9,
-          "domain": "homeadvisor.com",
-          "title": "c.house cleaning.lyman.SC. 12014"
+          "domain": "care.com",
+          "title": "Care.com logo"
         },
         {
           "pos": 10,
@@ -258,7 +269,7 @@
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios aparecem, nenhuma empresa local com site próprio; a página de Lyman pode competir com FAQ local, preço de partida e avaliações.",
+      "tip": "Só diretórios no topo; nenhuma empresa local própria de Lyman. Reforçar a página de Lyman com FAQ, preço inicial e proximidade (Greer fica a poucos minutos).",
       "error": null
     },
     "wade-hampton-sc": {
@@ -1504,7 +1515,7 @@
     "spartanburg-sc": {
       "city": "Spartanburg, SC",
       "query": "house cleaning Spartanburg SC",
-      "checkedAt": "2026-12-09T09:50:00Z",
+      "checkedAt": "2026-12-10T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1521,12 +1532,12 @@
         {
           "pos": 3,
           "domain": "thumbtack.com",
-          "title": "www.thumbtack.com"
+          "title": "Refreshly LLC"
         },
         {
           "pos": 4,
           "domain": "thecleaningauthority.com",
-          "title": "www.thecleaningauthority.com"
+          "title": "The Cleaning Authority Spartanburg"
         },
         {
           "pos": 5,
@@ -1561,17 +1572,17 @@
       ],
       "competitors": [
         {
-          "pos": 4,
-          "domain": "thecleaningauthority.com",
-          "name": "www.thecleaningauthority.com"
+          "pos": 3,
+          "domain": "thumbtack.com",
+          "name": "Refreshly LLC"
         },
         {
-          "pos": 5,
+          "pos": 4,
           "domain": "thecleaningauthority.com",
-          "name": "house cleaning"
+          "name": "The Cleaning Authority"
         }
       ],
-      "tip": "The Cleaning Authority aparece com páginas de Spartanburg e do condado; criar na página de Spartanburg um bloco claro de serviços recorrentes, preço de partida e avaliações.",
+      "tip": "The Cleaning Authority tem página própria para Spartanburg com agendamento recorrente; criar na página de Spartanburg um bloco de limpeza recorrente com FAQ de preços e orçamento grátis.",
       "error": null
     },
     "fountain-inn-sc": {
@@ -2525,63 +2536,63 @@
     "pacolet-sc": {
       "city": "Pacolet, SC",
       "query": "house cleaning Pacolet SC",
-      "checkedAt": "2026-12-09T06:50:00Z",
+      "checkedAt": "2026-12-10T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Pacolet"
+          "title": "Care.com logo"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi – house cleaning Pacolet"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com – housekeepers Pacolet"
+          "title": "Care.com logo"
         },
         {
           "pos": 4,
           "domain": "angi.com",
-          "title": "Angi – cleaning Pacolet"
+          "title": "angi.com"
         },
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "BBB – Janitor Pacolet"
+          "title": "www.bbb.org"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Pacolet"
+          "title": "Find Trusted Housekeeping Providers Near Me in Pacolet, SC"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com – cleaning lady Pacolet"
+          "title": "Find Trusted Cleaning Ladies Near Me in Pacolet, SC"
         },
         {
           "pos": 8,
           "domain": "bbb.org",
-          "title": "BBB – Maid Service Pacolet"
+          "title": "Showing: 131 results for Maid Service"
         },
         {
           "pos": 9,
           "domain": "bbb.org",
-          "title": "BBB – Wall Cleaning Pacolet"
+          "title": "Showing: 51 results for Wall Cleaning"
         },
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "BBB – Clean Up Services Pacolet"
+          "title": "Showing: 174 results for Clean Up Services"
         }
       ],
       "competitors": [],
-      "tip": "Poucos resultados locais e nenhum site de empresa; boa chance de aparecer. Reforçar a página de Pacolet com FAQ, serviços e avaliações, e linkar a partir dos artigos de Spartanburg County.",
+      "tip": "Só diretórios (Care.com, Angi, BBB) aparecem; nenhuma empresa local no topo. Pacolet é oportunidade aberta: a página da cidade precisa de FAQ, preço inicial e o perfil nos diretórios para competir.",
       "error": null
     },
     "pickens-sc": {
@@ -2717,7 +2728,7 @@
     "hendersonville-nc": {
       "city": "Hendersonville, NC",
       "query": "house cleaning Hendersonville NC",
-      "checkedAt": "2026-12-09T09:50:00Z",
+      "checkedAt": "2026-12-10T09:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2744,7 +2755,7 @@
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "c.house cleaning.hendersonville.NC. 12014"
+          "title": "house cleaning"
         },
         {
           "pos": 6,
@@ -2754,7 +2765,7 @@
         {
           "pos": 7,
           "domain": "merrymaids.com",
-          "title": "Merry Maids (Hendersonville)"
+          "title": "Open Accessibility Menu"
         },
         {
           "pos": 8,
@@ -2776,10 +2787,15 @@
         {
           "pos": 7,
           "domain": "merrymaids.com",
-          "name": "Merry Maids (Hendersonville)"
+          "name": "Merry Maids Hendersonville"
+        },
+        {
+          "pos": 15,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid Asheville/Hendersonville"
         }
       ],
-      "tip": "Os resultados são só diretórios (Care.com, Angi, HomeAdvisor, BBB) e franquias (Merry Maids, Molly Maid); reforçar na página de Hendersonville o preço por tipo de casa, avaliações do Google e a garantia, e completar os perfis de diretório.",
+      "tip": "Merry Maids e Molly Maid (franquias) aparecem com telefone e orçamento grátis; deixar o telefone (864) 399-5168 e o orçamento grátis visíveis no topo da página de Hendersonville.",
       "error": null
     }
   }
