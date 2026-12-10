@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T19:49:52.049Z",
+ "generatedAt": "2026-12-10T10:02:11.053Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 515,
+  "urls": 517,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": -135,
   "fixedPagesTotal": 531,
-  "posts": 650,
+  "posts": 652,
   "legacyPosts": 10,
-  "queueRemaining": 358,
+  "queueRemaining": 356,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -178,7 +178,7 @@
    "miles": 14,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 8
+   "posts": 9
   },
   {
    "name": "Berea",
@@ -258,7 +258,7 @@
    "miles": 17,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 8
+   "posts": 9
   },
   {
    "name": "Fountain Inn",
@@ -452,6 +452,22 @@
   }
  ],
  "recentPosts": [
+  {
+   "title": "Deep cleaning vs. regular cleaning in Spartanburg: what is the difference?",
+   "slug": "deep-cleaning-vs-regular-cleaning-in-spartanburg-what-is-the-difference",
+   "url": "https://perfectservicespaintingcleaning.com/blog/deep-cleaning-vs-regular-cleaning-in-spartanburg-what-is-the-difference",
+   "city": "Spartanburg, SC",
+   "service": "Deep cleaning",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "The three phases of post-construction cleaning in Simpsonville",
+   "slug": "the-three-phases-of-post-construction-cleaning-in-simpsonville",
+   "url": "https://perfectservicespaintingcleaning.com/blog/the-three-phases-of-post-construction-cleaning-in-simpsonville",
+   "city": "Simpsonville, SC",
+   "service": "Post-construction cleaning",
+   "date": "2026-12-10"
+  },
   {
    "title": "A guide to eco-friendly house cleaning in Taylors",
    "slug": "a-guide-to-eco-friendly-house-cleaning-in-taylors",
@@ -754,22 +770,6 @@
    "url": "https://perfectservicespaintingcleaning.com/blog/one-time-cleaning-for-allergy-sensitive-homes-in-greer",
    "city": "Greer, SC",
    "service": "One-time cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "One-time cleaning for homes near SC-14 in Greer",
-   "slug": "one-time-cleaning-for-homes-near-sc-14-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/one-time-cleaning-for-homes-near-sc-14-in-greer",
-   "city": "Greer, SC",
-   "service": "One-time cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Post-construction cleaning for allergy-sensitive homes in Greer",
-   "slug": "post-construction-cleaning-for-allergy-sensitive-homes-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/post-construction-cleaning-for-allergy-sensitive-homes-in-greer",
-   "city": "Greer, SC",
-   "service": "Post-construction cleaning",
    "date": "2026-12-02"
   }
  ],
@@ -1236,6 +1236,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/deep-cleaning-vs-regular-cleaning-in-spartanburg-what-is-the-difference",
+  "https://perfectservicespaintingcleaning.com/blog/the-three-phases-of-post-construction-cleaning-in-simpsonville",
   "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-taylors",
   "https://perfectservicespaintingcleaning.com/blog/holiday-cleaning-checklist-for-greenville-hosts",
   "https://perfectservicespaintingcleaning.com/blog/how-much-does-house-cleaning-cost-in-spartanburg-sc",
@@ -1291,14 +1293,14 @@
  ],
  "nextTopics": [
   {
-   "title": "Deep cleaning vs. regular cleaning in Spartanburg: what is the difference?",
+   "title": "Move-out cleaning checklist for Spartanburg renters",
    "city": "Spartanburg, SC",
-   "service": "Deep Cleaning"
+   "service": "Move-In & Move-Out Cleaning"
   },
   {
-   "title": "The three phases of post-construction cleaning in Simpsonville",
+   "title": "Office cleaning checklist for small businesses in Simpsonville",
    "city": "Simpsonville, SC",
-   "service": "Post-Construction Cleaning"
+   "service": "Commercial & Office Cleaning"
   }
  ]
 }
