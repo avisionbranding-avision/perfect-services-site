@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:50:00Z",
+  "updatedAt": "2026-12-10T12:50:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -467,54 +467,54 @@
     "reidville-sc": {
       "city": "Reidville, SC",
       "query": "house cleaning Reidville SC",
-      "checkedAt": "2026-12-09T12:50:00Z",
+      "checkedAt": "2026-12-10T12:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi – house cleaning Reidville"
+          "title": "house cleaning"
         },
         {
           "pos": 2,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – house cleaning Reidville SC"
+          "title": "c.house cleaning.reidville.SC. 12014"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – Dryer Vent Clean Reidville"
+          "title": "Dryer Vent Clean"
         },
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – powerwashing Reidville"
+          "title": "c.powerwashing.Reidville.SC. 14980"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – Post Construction Clean up Reidville"
+          "title": "Post Construction Clean up"
         },
         {
           "pos": 6,
-          "domain": "instaservice.com",
-          "title": "InstaService – Bedroom cleaning in Reidville"
+          "domain": "merrymaids.com",
+          "title": "Merry Maids of"
         },
         {
           "pos": 7,
-          "domain": "merrymaids.com",
-          "title": "Merry Maids – home cleaning Spartanburg area"
+          "domain": "instaservice.com",
+          "title": "Redefining Bedroom Cleaning Standards in Reidville, South Carolina"
         },
         {
           "pos": 8,
           "domain": "merrymaids.com",
-          "title": "Merry Maids – maid service Spartanburg area"
+          "title": "Merry Maids of"
         },
         {
           "pos": 9,
           "domain": "angi.com",
-          "title": "Angi – A Little House Cleaning Service"
+          "title": "A Little House Cleaning Service"
         },
         {
           "pos": 10,
@@ -524,79 +524,95 @@
       ],
       "competitors": [
         {
-          "pos": 7,
+          "pos": 1,
           "domain": "merrymaids.com",
-          "name": "Merry Maids"
+          "name": "Merry Maids (Spartanburg)"
         },
         {
-          "pos": 10,
+          "pos": 2,
           "domain": "maidpro.com",
-          "name": "MaidPro Greer"
+          "name": "MaidPro Greer (4,8 · 161 avaliações)"
+        },
+        {
+          "pos": 3,
+          "domain": "instaservice.com",
+          "name": "InstaService"
         }
       ],
-      "tip": "Franquias (Merry Maids, MaidPro) e diretórios dominam; destacar na página de Reidville a proximidade com Greer, preços iniciais e avaliações reais.",
+      "tip": "Franquias (Merry Maids, MaidPro) e diretórios dominam. Destacar na página de Reidville o atendimento local, orçamento grátis em casa e as avaliações 5 estrelas do Google.",
       "error": null
     },
     "five-forks-sc": {
       "city": "Five Forks, SC",
       "query": "house cleaning Five Forks SC",
-      "checkedAt": "2026-12-09T12:50:00Z",
+      "checkedAt": "2026-12-10T12:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi – house cleaning (Fork, SC)"
+          "title": "house cleaning"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi – cleaning (Fork, SC)"
+          "title": "www.angi.com"
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "BBB – maid service (Fork, SC)"
+          "title": "maid service"
         },
         {
           "pos": 4,
           "domain": "goloadup.com",
-          "title": "LoadUp – Five Forks Property Cleanup"
+          "title": "Five Forks Property Cleanup ~ South Carolina"
         },
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "BBB – house cleaning (Five Points)"
+          "title": "Cookies on BBB.org"
         },
         {
           "pos": 6,
           "domain": "angi.com",
-          "title": "Angi – house cleaning Conestee"
+          "title": "house cleaning"
         },
         {
           "pos": 7,
           "domain": "angi.com",
-          "title": "Angi – house cleaning Fairforest"
+          "title": "house cleaning"
         },
         {
           "pos": 8,
           "domain": "angi.com",
-          "title": "Angi – house cleaning Six Mile"
+          "title": "house cleaning"
         },
         {
           "pos": 9,
           "domain": "angi.com",
-          "title": "Angi – A Little House Cleaning Service"
+          "title": "A Little House Cleaning Service"
         },
         {
           "pos": 10,
           "domain": "maids.com",
-          "title": "Maids.com – House Cleaning Services in South Carolina"
+          "title": "House Cleaning Services in South Carolina"
         }
       ],
-      "competitors": [],
-      "tip": "Nenhuma empresa local aparece para Five Forks, só diretórios de cidades vizinhas; a página de Five Forks pode ocupar o espaço com endereço de atendimento (Greer/29651), preço inicial e FAQ local.",
+      "competitors": [
+        {
+          "pos": 1,
+          "domain": "maids.com",
+          "name": "Maids.com"
+        },
+        {
+          "pos": 2,
+          "domain": "thumbtack.com",
+          "name": "Sparkling Touch of SC LLC"
+        }
+      ],
+      "tip": "A busca devolve páginas de outras cidades (Fork, Conestee, Fairforest): quase nenhuma empresa disputa Five Forks. Oportunidade: título e FAQ da página de Five Forks citando bairros e a distância de Greer.",
       "error": null
     },
     "inman-sc": {
@@ -1774,7 +1790,7 @@
     "tryon-nc": {
       "city": "Tryon, NC",
       "query": "house cleaning Tryon NC",
-      "checkedAt": "2026-12-09T09:50:00Z",
+      "checkedAt": "2026-12-10T12:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1805,8 +1821,8 @@
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com logo"
+          "domain": "bbb.org",
+          "title": "maid service"
         },
         {
           "pos": 7,
@@ -1815,8 +1831,8 @@
         },
         {
           "pos": 8,
-          "domain": "bbb.org",
-          "title": "maid service"
+          "domain": "care.com",
+          "title": "Care.com logo"
         },
         {
           "pos": 9,
@@ -1829,8 +1845,24 @@
           "title": "Cookies on BBB.org"
         }
       ],
-      "competitors": [],
-      "tip": "Quase nenhuma empresa local aparece (Angi mostra só 1); oportunidade para a página de Tryon com serviços, área atendida e FAQ.",
+      "competitors": [
+        {
+          "pos": 1,
+          "domain": "angi.com",
+          "name": "Firefly Cleaning and Carpet Specialists (4,56 · 18 avaliações no Angi)"
+        },
+        {
+          "pos": 2,
+          "domain": "bbb.org",
+          "name": "Royalty Cleaning Services"
+        },
+        {
+          "pos": 3,
+          "domain": "care.com",
+          "name": "Miracle Working Clean LLC"
+        }
+      ],
+      "tip": "Só diretórios (Angi, Care.com, BBB) aparecem; ninguém tem página própria para Tryon. Reforçar na página de Tryon que atendemos a cidade, com FAQ e pedido de orçamento grátis, para ocupar esse espaço.",
       "error": null
     },
     "piedmont-sc": {
@@ -1898,91 +1930,112 @@
     "pauline-sc": {
       "city": "Pauline, SC",
       "query": "house cleaning Pauline SC",
-      "checkedAt": "2026-12-09T12:50:00Z",
+      "checkedAt": "2026-12-10T12:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi – house cleaning Pauline"
+          "title": "house cleaning"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Pauline"
+          "title": "Care.com logo"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi – cleaning Pauline"
+          "title": "www.angi.com"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com – housekeepers Pauline"
+          "title": "Care.com logo"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Pauline page 2"
+          "title": "Care.com logo"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com – cleaning lady Pauline"
+          "title": "Care.com logo"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com – housekeepers Pauline page 0"
+          "title": "Care.com logo"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com – housekeepers Pauline page 2"
+          "title": "Care.com logo"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com – housekeepers Pauline page 3"
+          "title": "Care.com logo"
         },
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "BBB – janitor Pauline"
+          "title": "www.bbb.org"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios (Angi, Care.com, BBB) no topo e nenhuma empresa própria; a página de Pauline deve ter conteúdo local único, preço inicial e avaliações para ganhar espaço.",
+      "competitors": [
+        {
+          "pos": 1,
+          "domain": "bbb.org",
+          "name": "Molly Maid of Greenville"
+        },
+        {
+          "pos": 2,
+          "domain": "bbb.org",
+          "name": "Dominion Clean"
+        },
+        {
+          "pos": 3,
+          "domain": "bbb.org",
+          "name": "Pristine Kingdom Cleaning"
+        },
+        {
+          "pos": 4,
+          "domain": "instaservice.com",
+          "name": "InstaService"
+        }
+      ],
+      "tip": "Só Angi, Care.com e BBB aparecem. Colocar na página de Pauline preço de partida por visita (se o dono aprovar), FAQ e avaliações do Google para se destacar dos diretórios.",
       "error": null
     },
     "saluda-nc": {
       "city": "Saluda, NC",
       "query": "house cleaning Saluda NC",
-      "checkedAt": "2026-12-09T12:50:00Z",
+      "checkedAt": "2026-12-10T12:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Saluda NC"
+          "title": "Care.com logo"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi – house cleaning Saluda"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com – housekeepers Saluda"
+          "title": "Care.com logo"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Saluda"
+          "title": "Care.com logo"
         },
         {
           "pos": 5,
@@ -1991,106 +2044,121 @@
         },
         {
           "pos": 6,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – house cleaning Saluda NC"
+          "domain": "angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 7,
-          "domain": "angi.com",
-          "title": "Angi – Compare quotes house cleaning"
+          "domain": "homeadvisor.com",
+          "title": "c.house cleaning.saluda.NC. 12014"
         },
         {
           "pos": 8,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor – House Cleaning Saluda"
+          "domain": "care.com",
+          "title": "Care.com logo"
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com – cleaning lady Saluda"
+          "domain": "homeadvisor.com",
+          "title": "House Cleaning"
         },
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Saluda page 2"
+          "title": "Care.com logo"
         }
       ],
       "competitors": [
         {
-          "pos": 5,
+          "pos": 1,
           "domain": "maidpro.com",
-          "name": "MaidPro"
+          "name": "MaidPro (Hendersonville)"
+        },
+        {
+          "pos": 2,
+          "domain": "angi.com",
+          "name": "Top Notch Cleaning Solutions (5,0 · 27 avaliações no Angi/HomeAdvisor)"
+        },
+        {
+          "pos": 3,
+          "domain": "angi.com",
+          "name": "Firefly Cleaning and Carpet Specialists"
         }
       ],
-      "tip": "Só diretórios e a MaidPro (de Hendersonville) aparecem; criar na página de Saluda um bloco claro de atendimento local com preço inicial e avaliações do Google.",
+      "tip": "MaidPro tem página própria para Saluda. Criar na nossa página de Saluda garantias, tipos de serviço e orçamento grátis claros para competir com a franquia.",
       "error": null
     },
     "columbus-nc": {
       "city": "Columbus, NC",
       "query": "house cleaning Columbus NC",
-      "checkedAt": "2026-12-09T12:50:00Z",
+      "checkedAt": "2026-12-10T12:50:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com – house cleaning Columbus NC"
+          "title": "columbus nc"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi – house cleaning Columbus NC"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Columbus page 2"
+          "title": "Care.com logo"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com – housekeeping Columbus"
+          "title": "Care.com logo"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com – cleaning lady Columbus"
+          "title": "Care.com logo"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com – housekeepers Columbus page 3"
+          "title": "Care.com logo"
         },
         {
           "pos": 7,
           "domain": "angi.com",
-          "title": "Angi – cleaning Columbus NC"
+          "title": "www.angi.com"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com – housekeepers Columbus"
+          "title": "Care.com logo"
         },
         {
           "pos": 9,
           "domain": "angi.com",
-          "title": "Angi – Helping Hands Cleaning & More"
+          "title": "Helping Hands Cleaning & More"
         },
         {
           "pos": 10,
           "domain": "angi.com",
-          "title": "Angi – house cleaning Columbia NC"
+          "title": "house cleaning"
         }
       ],
       "competitors": [
         {
-          "pos": 9,
+          "pos": 1,
+          "domain": "merrymaids.com",
+          "name": "Merry Maids (Columbus; a página não confirma Columbus, NC)"
+        },
+        {
+          "pos": 2,
           "domain": "angi.com",
-          "name": "Helping Hands Cleaning & More (listagem no Angi)"
+          "name": "Firefly Cleaning and Carpet Specialists"
         }
       ],
-      "tip": "Poucas empresas locais aparecem; reforçar a página de Columbus com os serviços, preço inicial e a distância até Greer, e pedir avaliações de clientes da região.",
+      "tip": "Resultados misturam outras cidades chamadas Columbus. Deixar claro no título e H1 da página \"Columbus, NC (Polk County)\" para capturar a busca local.",
       "error": null
     },
     "easley-sc": {

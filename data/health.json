@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-10T09:50:00Z",
+  "checkedAt": "2026-12-10T12:50:00Z",
   "overall": "ok",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "515 páginas geradas"
+      "detail": "517 páginas geradas"
     },
     {
       "id": "links",
@@ -18,25 +18,25 @@
       "id": "posts_json",
       "label": "Artigos",
       "status": "ok",
-      "detail": "640 arquivos de artigos válidos"
+      "detail": "642 arquivos de artigos válidos"
     },
     {
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Rotina de ontem (09/12) publicou às 10:02 UTC; a de hoje roda às 10:00 UTC"
+      "detail": "Rotina de hoje (10/12) publicou às 10:02 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "Aguardando a rotina de hoje (ontem: 2 artigos publicados)"
+      "detail": "2 artigos publicados hoje"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "ok",
-      "detail": "Posts do Google de ontem (09/12) gerados (3); os de hoje saem na rotina das 10:00 UTC"
+      "detail": "Posts do Google de hoje (10/12) gerados"
     },
     {
       "id": "greer_queue",
@@ -60,7 +60,7 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "515 URLs no mapa do site"
+      "detail": "517 URLs no sitemap"
     },
     {
       "id": "gtm",
@@ -72,11 +72,16 @@
       "id": "lead_form",
       "label": "Formulário de contato",
       "status": "ok",
-      "detail": "Formulário envia para /api/lead"
+      "detail": "Formulário envia para /api/lead no build do Cloudflare"
     }
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-10T12:50:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-10T09:50:00Z",
       "overall": "ok",
@@ -371,11 +376,6 @@
       "at": "2026-12-02T03:45:00Z",
       "overall": "error",
       "summary": "Rotina diária parada desde 28/11; avisos de artigos, posts do Google e temas de Greer"
-    },
-    {
-      "at": "2026-12-02T00:45:00Z",
-      "overall": "error",
-      "summary": "Rotina diária ainda parada desde 28/11; site sem erros de build ou links"
     }
   ]
 }
