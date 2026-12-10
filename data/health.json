@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T18:50:00Z",
+  "checkedAt": "2026-12-10T21:50:00Z",
   "overall": "ok",
   "checks": [
     {
@@ -75,8 +75,15 @@
       "detail": "Formulário envia para /api/lead no build do Cloudflare"
     }
   ],
-  "fixes": [],
+  "fixes": [
+    "Título de 1 artigo encurtado (Spartanburg), vale no deploy das 7h"
+  ],
   "history": [
+    {
+      "at": "2026-12-10T21:50:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo; 1 título corrigido"
+    },
     {
       "at": "2026-12-10T18:50:00Z",
       "overall": "ok",
@@ -371,11 +378,6 @@
       "at": "2026-12-02T12:50:00Z",
       "overall": "warning",
       "summary": "Rotina diária voltou; site sem erros; só resta aviso de temas de Greer (3 dias); 6 cidades e 3 diretórios verificados"
-    },
-    {
-      "at": "2026-12-02T09:50:00Z",
-      "overall": "error",
-      "summary": "Rotina diária ainda parada desde 28/11; site sem erros de build ou links; 6 cidades e 3 diretórios verificados"
     }
   ]
 }

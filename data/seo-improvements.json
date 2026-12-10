@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T18:50:00Z",
-  "now": "Revisei as dicas e os resultados de 6 cidades (Williamston, Campobello, Gray Court, Mauldin, Pickens, Travelers Rest), os links e o formulário /api/lead; nenhum problema novo e nenhuma correção automática pendente.",
+  "updatedAt": "2026-12-10T21:50:00Z",
+  "now": "Revisei os 652 artigos (títulos e descrições), os links, o GTM, o formulário /api/lead e as dicas de 6 cidades (Wellford, Moore, Berea, Parker, Gantt, Pelzer); 1 melhoria aplicada.",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -1345,6 +1345,20 @@
       "foundAt": "2026-12-08",
       "doneAt": "2026-12-09T12:50:00Z",
       "result": "Rotina diária publicou normalmente em 09/12 (2 artigos às 10:02 UTC)."
+    },
+    {
+      "id": "seo-titulo-spartanburg-deep-2026-12-10",
+      "title": "Encurtar o título do artigo 'Deep cleaning vs. regular cleaning in Spartanburg'",
+      "area": "conteudo",
+      "owner": "auto",
+      "status": "feita",
+      "priority": 3,
+      "page": "https://perfectservicespaintingcleaning.com/blog/deep-cleaning-vs-regular-cleaning-in-spartanburg-what-is-the-difference.html",
+      "why": "O título tinha 74 caracteres e seria cortado no Google.",
+      "action": "Título reduzido para menos de 65 caracteres, mantendo cidade e tema.",
+      "foundAt": "2026-12-10",
+      "doneAt": "2026-12-10T21:50:00Z",
+      "result": "Título passou de 74 para 65 caracteres; vale no deploy das 7h."
     }
   ]
 }
