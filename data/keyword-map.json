@@ -1,0 +1,430 @@
+{
+ "date": "2026-12-10",
+ "method": "Each query -> one owner page (core city x service, non-core city page, service hub, home for generic house cleaning and near me, blog for informational). estimateScore = impressions x intent weight x (CTR at #3 - CTR now). Services we do not offer are noise.",
+ "topPages": [
+  {
+   "page": "/",
+   "primary": {
+    "query": "cleaning services near me",
+    "volume": 1900,
+    "impressions": 129,
+    "position": 16.1
+   },
+   "queries": [
+    "perfect services cleaning",
+    "perfecto cleaning",
+    "cleaning services near me",
+    "house cleaning services",
+    "house cleaning services near me",
+    "home cleaning near me",
+    "cleaning services",
+    "home cleaning services",
+    "house cleaning near me",
+    "residential cleaning service near me",
+    "house cleaners near me",
+    "house cleaners"
+   ],
+   "impressions": 1163,
+   "estimateScore": 106.97,
+   "avgPosition": 18.6
+  },
+  {
+   "page": "/services/commercial-office-cleaning/",
+   "primary": {
+    "query": "office cleaning near me",
+    "volume": 0,
+    "impressions": 100,
+    "position": 62.6
+   },
+   "queries": [
+    "office cleaning near me",
+    "business cleaning services near me",
+    "office cleaning services near me",
+    "business cleaning companies near me"
+   ],
+   "impressions": 207,
+   "estimateScore": 20.49,
+   "avgPosition": 65.5
+  },
+  {
+   "page": "/services/move-in-move-out-cleaning/",
+   "primary": {
+    "query": "move in cleaning service near me",
+    "volume": 0,
+    "impressions": 18,
+    "position": 20.7
+   },
+   "queries": [
+    "move in cleaning service near me",
+    "move in cleaning service",
+    "move out cleaning services near me"
+   ],
+   "impressions": 51,
+   "estimateScore": 4.93,
+   "avgPosition": 21.6
+  },
+  {
+   "page": "/services/apartment-condo-cleaning/",
+   "primary": {
+    "query": "condo cleaning services",
+    "volume": 0,
+    "impressions": 20,
+    "position": 66.7
+   },
+   "queries": [
+    "condo cleaning services",
+    "apartment cleaning services near me"
+   ],
+   "impressions": 37,
+   "estimateScore": 3.66,
+   "avgPosition": 48
+  },
+  {
+   "page": "/services/one-time-cleaning/",
+   "primary": {
+    "query": "one time cleaning service near me",
+    "volume": 0,
+    "impressions": 17,
+    "position": 16
+   },
+   "queries": [
+    "one time cleaning service near me",
+    "one time cleaning service"
+   ],
+   "impressions": 32,
+   "estimateScore": 3.05,
+   "avgPosition": 19.1
+  },
+  {
+   "page": "/areas/spartanburg-sc/post-construction-cleaning/",
+   "primary": {
+    "query": "post construction cleanup spartanburg sc",
+    "volume": 0,
+    "impressions": 23,
+    "position": 56.2
+   },
+   "queries": [
+    "post construction cleanup spartanburg sc"
+   ],
+   "impressions": 23,
+   "estimateScore": 2.28,
+   "avgPosition": 56.2
+  },
+  {
+   "page": "/services/airbnb-vacation-rental-cleaning/",
+   "primary": {
+    "query": "vacation rental cleaning near me",
+    "volume": 0,
+    "impressions": 22,
+    "position": 82.2
+   },
+   "queries": [
+    "vacation rental cleaning near me"
+   ],
+   "impressions": 22,
+   "estimateScore": 2.18,
+   "avgPosition": 82.2
+  },
+  {
+   "page": "/areas/greenville-sc/eco-friendly-green-cleaning/",
+   "primary": {
+    "query": "maid services greenville",
+    "volume": 0,
+    "impressions": 10,
+    "position": 49.4
+   },
+   "queries": [
+    "maid services greenville",
+    "house cleaners greenville"
+   ],
+   "impressions": 18,
+   "estimateScore": 1.78,
+   "avgPosition": 48.9
+  },
+  {
+   "page": "/services/post-construction-cleaning/",
+   "primary": {
+    "query": "post construction cleaning",
+    "volume": 0,
+    "impressions": 16,
+    "position": 27.9
+   },
+   "queries": [
+    "post construction cleaning"
+   ],
+   "impressions": 16,
+   "estimateScore": 1.58,
+   "avgPosition": 27.9
+  },
+  {
+   "page": "/areas/greer-sc/house-cleaning/",
+   "primary": {
+    "query": "house cleaning greer sc",
+    "volume": 0,
+    "impressions": 7,
+    "position": 71.3
+   },
+   "queries": [
+    "house cleaning greer sc"
+   ],
+   "impressions": 7,
+   "estimateScore": 0.69,
+   "avgPosition": 71.3
+  },
+  {
+   "page": "/blog",
+   "primary": null,
+   "queries": [
+    "airbnb turnover checklist"
+   ],
+   "impressions": 27,
+   "estimateScore": 0.4,
+   "avgPosition": 57.7
+  }
+ ],
+ "almostPage1": [
+  {
+   "query": "cleaning services near me",
+   "clicks": 0,
+   "impressions": 129,
+   "position": 16.1,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": true,
+   "page": "/",
+   "estimateScore": 11.87
+  },
+  {
+   "query": "house cleaning services",
+   "clicks": 0,
+   "impressions": 115,
+   "position": 19.4,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": false,
+   "page": "/",
+   "estimateScore": 10.58
+  },
+  {
+   "query": "house cleaning services near me",
+   "clicks": 0,
+   "impressions": 104,
+   "position": 16,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": true,
+   "page": "/",
+   "estimateScore": 9.57
+  },
+  {
+   "query": "home cleaning near me",
+   "clicks": 0,
+   "impressions": 78,
+   "position": 15.8,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": true,
+   "page": "/",
+   "estimateScore": 7.18
+  },
+  {
+   "query": "cleaning services",
+   "clicks": 0,
+   "impressions": 77,
+   "position": 18.3,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": false,
+   "page": "/",
+   "estimateScore": 7.08
+  },
+  {
+   "query": "home cleaning services",
+   "clicks": 0,
+   "impressions": 76,
+   "position": 19.1,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": false,
+   "page": "/",
+   "estimateScore": 6.99
+  },
+  {
+   "query": "house cleaning near me",
+   "clicks": 0,
+   "impressions": 69,
+   "position": 19,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": true,
+   "page": "/",
+   "estimateScore": 6.35
+  },
+  {
+   "query": "house cleaners near me",
+   "clicks": 0,
+   "impressions": 53,
+   "position": 16.4,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": true,
+   "page": "/",
+   "estimateScore": 4.88
+  },
+  {
+   "query": "house cleaning",
+   "clicks": 0,
+   "impressions": 31,
+   "position": 16.9,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": false,
+   "page": "/",
+   "estimateScore": 2.85
+  },
+  {
+   "query": "home cleaners near me",
+   "clicks": 0,
+   "impressions": 24,
+   "position": 17.1,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": true,
+   "page": "/",
+   "estimateScore": 2.21
+  },
+  {
+   "query": "doff cleaning near me",
+   "clicks": 0,
+   "impressions": 24,
+   "position": 19.8,
+   "intent": "transactional",
+   "service": null,
+   "city": null,
+   "nearMe": true,
+   "page": "/",
+   "estimateScore": 2.21
+  },
+  {
+   "query": "weekly maid service",
+   "clicks": 0,
+   "impressions": 22,
+   "position": 15.2,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": false,
+   "page": "/",
+   "estimateScore": 2.02
+  },
+  {
+   "query": "maid services near me",
+   "clicks": 0,
+   "impressions": 22,
+   "position": 17.4,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": true,
+   "page": "/",
+   "estimateScore": 2.02
+  },
+  {
+   "query": "maid service near me",
+   "clicks": 0,
+   "impressions": 21,
+   "position": 18.3,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": true,
+   "page": "/",
+   "estimateScore": 1.93
+  },
+  {
+   "query": "housekeeping services near me",
+   "clicks": 0,
+   "impressions": 21,
+   "position": 18.5,
+   "intent": "transactional",
+   "service": "house-cleaning",
+   "city": null,
+   "nearMe": true,
+   "page": "/",
+   "estimateScore": 1.93
+  }
+ ],
+ "demandOutsideGreer": [
+  {
+   "city": "Greenville, SC",
+   "core": true,
+   "monthlyVolume": 880,
+   "impressions": 18,
+   "queries": 2,
+   "bestPosition": 48.2
+  },
+  {
+   "city": "Spartanburg, SC",
+   "core": true,
+   "monthlyVolume": 320,
+   "impressions": 23,
+   "queries": 1,
+   "bestPosition": 56.2
+  }
+ ],
+ "noise": {
+  "share": "10% of listed impressions",
+  "top": [
+   {
+    "query": "carpet cleaner tryon nc",
+    "impressions": 33,
+    "position": 71
+   },
+   {
+    "query": "hardwood floor cleaning greer sc",
+    "impressions": 30,
+    "position": 58.1
+   },
+   {
+    "query": "carpet cleaning tryon",
+    "impressions": 23,
+    "position": 52.9
+   },
+   {
+    "query": "carpet cleaning tryon nc",
+    "impressions": 23,
+    "position": 71.3
+   },
+   {
+    "query": "carpet cleaner tryon",
+    "impressions": 21,
+    "position": 65
+   },
+   {
+    "query": "carpet cleaning simpsonville sc",
+    "impressions": 21,
+    "position": 78.4
+   },
+   {
+    "query": "hardwood floor cleaning simpsonville sc",
+    "impressions": 19,
+    "position": 77.7
+   },
+   {
+    "query": "tile & grout cleaning simpsonville sc",
+    "impressions": 18,
+    "position": 75
+   }
+  ]
+ }
+}

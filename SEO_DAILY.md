@@ -35,6 +35,11 @@ developers.google.com/search, support.google.com/business, web.dev).
 
 ## Steps
 
+0. **Method.** Read `skills/seo-local-estimates/SKILL.md` and follow its pipeline (P1 demand -> P9 learn). Its
+   self-critique step (P7) is mandatory before any change ships. After saving Search Console data (step 1b), run
+   `node scripts/keyword-map.mjs`: it maps every query to the one page that should win it, scores each page by estimate
+   potential and lists demand outside Greer. On Mondays, also refresh `trendsDMA` in `data/keywords.json` from Google
+   Trends (region US-SC-567, past 30 days: which phrasing each city uses and what is rising).
 1. **Data (Chrome "GABRIEL", Search Console, property `sc-domain:perfectservicespaintingcleaning.com`, Google account avisionbranding@gmail.com).**
    - Performance > Search results, last 28 days: total clicks, impressions, CTR, position. Top 25 queries and top 25 pages.
    - Pages report: indexed, not indexed, and each reason with its count. Note any new reason.

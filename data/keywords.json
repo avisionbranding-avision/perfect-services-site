@@ -130,5 +130,26 @@
    "house cleaning / cleaning services simpsonville sc (grupo)": 90
   }
  },
- "gbpHouseShare": "2 de cada 3 posts são house cleaning (quase todo o volume); o 3º reveza gbpServiceMix, com commercial/office a cada 2 (Greenville ~170 buscas/mês somando commercial e office)."
+ "gbpHouseShare": "2 de cada 3 posts são house cleaning (quase todo o volume); o 3º reveza gbpServiceMix, com commercial/office a cada 2 (Greenville ~170 buscas/mês somando commercial e office).",
+ "trendsDMA": {
+  "date": "2026-12-10",
+  "region": "Greenville-Spartanburg SC-Asheville NC-Anderson SC (US-SC-567)",
+  "period": "past 30 days",
+  "note": "Relative interest only (0-100), not volume. Data is sparse: most days before Nov 26 are 0.",
+  "averageOrder": [
+   "cleaning services",
+   "house cleaning",
+   "deep cleaning",
+   "maid service",
+   "move out cleaning"
+  ],
+  "cityPhrase": {
+   "Taylors": "house cleaning",
+   "Asheville": "house cleaning",
+   "Greer": "house cleaning (about half cleaning services)",
+   "Spartanburg": "cleaning services",
+   "Woodruff": "cleaning services"
+  },
+  "action": "Spartanburg pages lead with \"cleaning services\"; Greer, Taylors and Greenville with \"house cleaning services\"."
+ }
 }
