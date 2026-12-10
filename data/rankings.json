@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:39:00Z",
+  "updatedAt": "2026-12-10T03:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -996,14 +996,14 @@
     "simpsonville-sc": {
       "city": "Simpsonville, SC",
       "query": "house cleaning Simpsonville SC",
-      "checkedAt": "2026-12-09T03:50:00Z",
+      "checkedAt": "2026-12-10T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaners em Simpsonville"
+          "title": "Care.com"
         },
         {
           "pos": 2,
@@ -1017,18 +1017,18 @@
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Care.com housekeeping Simpsonville"
+          "domain": "bbb.org",
+          "title": "Cleaning Services"
         },
         {
           "pos": 5,
-          "domain": "bbb.org",
-          "title": "BBB: Cleaning Services em Simpsonville"
+          "domain": "care.com",
+          "title": "Care.com"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com housekeepers Simpsonville"
+          "title": "Care.com"
         },
         {
           "pos": 7,
@@ -1048,7 +1048,7 @@
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Care.com cleaning lady Simpsonville"
+          "title": "Care.com"
         }
       ],
       "competitors": [
@@ -1058,7 +1058,7 @@
           "name": "MaidPro Simpsonville"
         }
       ],
-      "tip": "Os resultados são diretórios (Care.com, Angi, HomeAdvisor) e a franquia MaidPro, com notas e valores por hora visíveis. Na página de Simpsonville, mostrar nota do Google, avaliações e faixa de preço para competir com eles.",
+      "tip": "Só a franquia MaidPro aparece com site próprio; a página de Simpsonville deve destacar preço inicial claro, avaliações reais do Google e orçamento grátis para competir com ela.",
       "error": null
     },
     "berea-sc": {
@@ -1256,19 +1256,19 @@
     "roebuck-sc": {
       "city": "Roebuck, SC",
       "query": "house cleaning Roebuck SC",
-      "checkedAt": "2026-12-09T03:50:00Z",
+      "checkedAt": "2026-12-10T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com house cleaning Roebuck"
+          "title": "Care.com"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: house cleaning em Roebuck"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
@@ -1278,32 +1278,32 @@
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "house cleaning Roebuck SC"
+          "title": "house cleaning Roebuck"
         },
         {
           "pos": 5,
-          "domain": "angi.com",
-          "title": "Angi: cleaning Roebuck"
+          "domain": "care.com",
+          "title": "Care.com"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com cleaning lady"
+          "domain": "angi.com",
+          "title": "angi.com"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com cleaning lady (page 2)"
+          "title": "Care.com"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com move-out cleaning"
+          "title": "Care.com move-out"
         },
         {
           "pos": 9,
           "domain": "bbb.org",
-          "title": "BBB: janitor Roebuck"
+          "title": "bbb.org janitor"
         },
         {
           "pos": 10,
@@ -1312,45 +1312,45 @@
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios (Care.com, Angi, HomeAdvisor); nenhuma empresa local clara. A página de Roebuck pode ganhar com texto local, serviços e orçamento direto.",
+      "tip": "Só diretórios aparecem para Roebuck, sem concorrente local; vale reforçar a página de Roebuck com serviços, bairros atendidos e chamada para orçamento grátis.",
       "error": null
     },
     "boiling-springs-sc": {
       "city": "Boiling Springs, SC",
       "query": "house cleaning Boiling Springs SC",
-      "checkedAt": "2026-12-09T03:50:00Z",
+      "checkedAt": "2026-12-10T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Boiling Springs"
+          "title": "Care.com"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com housekeeping (page 2)"
+          "title": "Care.com"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com housekeeping"
+          "title": "Care.com"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com cleaning lady"
+          "title": "Care.com"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com housekeeping (page 3)"
+          "title": "Care.com"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com housekeepers"
+          "title": "Care.com"
         },
         {
           "pos": 7,
@@ -1365,7 +1365,7 @@
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com: custo de house cleaning"
+          "title": "Care.com cost"
         },
         {
           "pos": 10,
@@ -1373,57 +1373,51 @@
           "title": "Cleaning one time service"
         }
       ],
-      "competitors": [
-        {
-          "pos": 7,
-          "domain": "thumbtack.com",
-          "name": "Carolina Cleaning & Staging Service"
-        }
-      ],
-      "tip": "O topo é quase todo Care.com, que mostra valor por hora. Na página de Boiling Springs, deixar claro que atendemos a cidade e mostrar como pedir orçamento e o que está incluso.",
+      "competitors": [],
+      "tip": "A busca é dominada pelo Care.com, que mostra faixa de preço por hora; incluir uma estimativa de preço e perguntas frequentes na página de Boiling Springs ajuda a competir.",
       "error": null
     },
     "marietta-sc": {
       "city": "Marietta, SC",
       "query": "house cleaning Marietta SC",
-      "checkedAt": "2026-12-09T03:50:00Z",
+      "checkedAt": "2026-12-10T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi: house cleaning em Marietta"
+          "title": "house cleaning"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com house cleaning Marietta"
+          "title": "Care.com"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "house cleaning Marietta SC"
+          "title": "house cleaning Marietta"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com housekeeping (page 2)"
+          "title": "Care.com"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com housekeeping"
+          "title": "Care.com"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com cleaning lady"
+          "title": "Care.com"
         },
         {
           "pos": 7,
           "domain": "angi.com",
-          "title": "Angi: cleaning Marietta"
+          "title": "angi.com"
         },
         {
           "pos": 8,
@@ -1433,39 +1427,39 @@
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com cleaning lady (page 2)"
+          "title": "Care.com"
         },
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Care.com move-out cleaning"
+          "title": "Care.com move-out"
         }
       ],
       "competitors": [],
-      "tip": "Diretórios dominam e a busca mistura Marietta (GA) com outras empresas. Na página de Marietta, deixar claro 'Marietta, SC' (perto de Greer) para não confundir com Marietta, GA.",
+      "tip": "Há mistura com Marietta, GA nos resultados (The Cleaning Authority, Merry Maids); deixar claro \"Marietta, SC, Greenville County\" no título e no texto da página.",
       "error": null
     },
     "landrum-sc": {
       "city": "Landrum, SC",
       "query": "house cleaning Landrum SC",
-      "checkedAt": "2026-12-09T03:50:00Z",
+      "checkedAt": "2026-12-10T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com house cleaning Landrum"
+          "title": "Care.com"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: house cleaning em Landrum"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com housekeepers"
+          "title": "Housekeeping Providers in Landrum, SC"
         },
         {
           "pos": 4,
@@ -1474,37 +1468,37 @@
         },
         {
           "pos": 5,
+          "domain": "care.com",
+          "title": "Care.com"
+        },
+        {
+          "pos": 6,
           "domain": "homeadvisor.com",
           "title": "Cleaning one time service"
         },
         {
-          "pos": 6,
+          "pos": 7,
+          "domain": "care.com",
+          "title": "Care.com"
+        },
+        {
+          "pos": 8,
           "domain": "match.angi.com",
           "title": "Compare Quotes from House Cleaning Services"
         },
         {
-          "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com cleaning lady"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com housekeepers"
-        },
-        {
           "pos": 9,
-          "domain": "angi.com",
-          "title": "Angi: cleaning Landrum"
+          "domain": "care.com",
+          "title": "Care.com"
         },
         {
           "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "House Cleaning"
+          "domain": "angi.com",
+          "title": "angi.com"
         }
       ],
       "competitors": [],
-      "tip": "Angi, HomeAdvisor e Care.com dominam, com nota média e número de avaliações. Mostrar na página de Landrum a nota do Google e avaliações reais, e citar bairros e ruas atendidos.",
+      "tip": "Só diretórios aparecem para Landrum; uma página local com serviços, avaliações do Google e orçamento grátis pode entrar no topo, já que não há empresa local com site próprio.",
       "error": null
     },
     "spartanburg-sc": {
@@ -2655,69 +2649,63 @@
     "liberty-sc": {
       "city": "Liberty, SC",
       "query": "house cleaning Liberty SC",
-      "checkedAt": "2026-12-09T00:50:00Z",
+      "checkedAt": "2026-12-10T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Housekeeping in Liberty, SC | Care.com"
+          "title": "Care.com logo"
         },
         {
           "pos": 2,
           "domain": "thumbtack.com",
-          "title": "CrystalClear Cleaning Co. - Liberty, SC"
+          "title": "CrystalClear Cleaning Co (Thumbtack)"
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "Maid service - Liberty SC | BBB"
+          "title": "maid service"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Housekeeping Liberty SC (page 3)"
+          "title": "Care.com logo"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Cleaning lady Liberty SC"
+          "title": "Care.com logo"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Housekeepers Liberty SC"
+          "title": "Care.com logo"
         },
         {
           "pos": 7,
           "domain": "angi.com",
-          "title": "Cleaning companies in Liberty, SC | Angi"
+          "title": "angi.com"
         },
         {
           "pos": 8,
           "domain": "bbb.org",
-          "title": "Cleaning services Liberty SC | BBB"
+          "title": "Cleaning Services"
         },
         {
           "pos": 9,
           "domain": "bbb.org",
-          "title": "Commercial cleaning Liberty SC | BBB"
+          "title": "Commercial Cleaning Services"
         },
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Housekeepers Liberty SC page 2"
+          "title": "liberty sc page2"
         }
       ],
-      "competitors": [
-        {
-          "pos": 2,
-          "domain": "thumbtack.com",
-          "name": "CrystalClear Cleaning Co."
-        }
-      ],
-      "tip": "Só diretórios e uma empresa de uma pessoa (CrystalClear, Thumbtack) aparecem; a página de Liberty pode destacar equipe, seguro e orçamento grátis, que a Thumbtack não mostra.",
+      "competitors": [],
+      "tip": "Os resultados são só diretórios (Care.com, Thumbtack, BBB, Angi) e nenhuma empresa local com site próprio; uma página de Liberty com serviços, área atendida e pedido de orçamento grátis tem chance real de aparecer.",
       "error": null
     },
     "hendersonville-nc": {
