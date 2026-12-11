@@ -1,37 +1,7 @@
 {
- "generatedAt": "2026-12-10T18:30:29.389Z",
+ "generatedAt": "2026-12-11T10:02:33.648Z",
  "dailyPosts": 3,
  "schedule": [
-  {
-   "date": "2026-12-10",
-   "id": "2026-12-10-1",
-   "cityName": "Simpsonville, SC",
-   "serviceName": "House Cleaning & Maid Service",
-   "button": "Book",
-   "page": "https://perfectservicespaintingcleaning.com/areas/simpsonville-sc/house-cleaning/",
-   "keyword": "residential cleaning Simpsonville SC",
-   "searchVolume": 90
-  },
-  {
-   "date": "2026-12-10",
-   "id": "2026-12-10-2",
-   "cityName": "Greenville, SC",
-   "serviceName": "House Cleaning & Maid Service",
-   "button": "Learn more",
-   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
-   "keyword": "cleaning company Greenville SC",
-   "searchVolume": 880
-  },
-  {
-   "date": "2026-12-10",
-   "id": "2026-12-10-3",
-   "cityName": "Taylors, SC",
-   "serviceName": "One-Time House Cleaning",
-   "button": "Learn more",
-   "page": "https://perfectservicespaintingcleaning.com/areas/taylors-sc/one-time-cleaning/",
-   "keyword": "one time cleaning Taylors SC",
-   "searchVolume": 10
-  },
   {
    "date": "2026-12-11",
    "id": "2026-12-11-1",
@@ -421,6 +391,36 @@
    "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/one-time-cleaning/",
    "keyword": "one time cleaning Greenville SC",
    "searchVolume": 880
+  },
+  {
+   "date": "2026-12-24",
+   "id": "2026-12-24-1",
+   "cityName": "Simpsonville, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Book",
+   "page": "https://perfectservicespaintingcleaning.com/areas/simpsonville-sc/house-cleaning/",
+   "keyword": "residential cleaning Simpsonville SC",
+   "searchVolume": 90
+  },
+  {
+   "date": "2026-12-24",
+   "id": "2026-12-24-2",
+   "cityName": "Greenville, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
+   "keyword": "cleaning company Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2026-12-24",
+   "id": "2026-12-24-3",
+   "cityName": "Taylors, SC",
+   "serviceName": "Commercial & Office Cleaning",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/taylors-sc/commercial-office-cleaning/",
+   "keyword": "cleaning company Taylors SC",
+   "searchVolume": 10
   }
  ],
  "services": [
@@ -476,6 +476,57 @@
   }
  ],
  "posts": [
+  {
+   "date": "2026-12-17",
+   "id": "2026-12-17-1",
+   "city": "simpsonville-sc",
+   "cityName": "Simpsonville, SC",
+   "service": "house-cleaning",
+   "serviceName": "House Cleaning & Maid Service",
+   "type": "Update",
+   "title": "How the free estimate works in Simpsonville",
+   "text": "Looking for cleaning services in Simpsonville SC and not sure what to expect? Here is how it works with Perfect Services.\n\nYou book a free in-home estimate. Our team visits your home, walks through the kitchen, bathrooms and living areas, and sees the space for ourselves, whether it is a newer two-story near Fairview Rd or a smaller townhome. Then we build a cleaning plan for your home and your schedule: weekly, biweekly or monthly maid service.\n\nA regular visit covers kitchen counters, sink and stovetop, bathrooms top to bottom, floors vacuumed and mopped by hand, dusting, and baseboards and door frames touched up on a rotation. The visit is free and there is no commitment.\n\nTap Book to request your free estimate in Simpsonville.",
+   "button": "Book",
+   "link": "https://perfectservicespaintingcleaning.com/areas/simpsonville-sc/house-cleaning/?utm_source=google&utm_medium=gbp_post&utm_campaign=house-cleaning&utm_content=simpsonville-sc#book",
+   "page": "https://perfectservicespaintingcleaning.com/areas/simpsonville-sc/house-cleaning/",
+   "photo": "carpet-hallway-vacuum-lines.jpg",
+   "image": "https://perfectservicespaintingcleaning.com/images/gbp/2026-12-17-1.jpg",
+   "keyword": "cleaning services Simpsonville SC"
+  },
+  {
+   "date": "2026-12-17",
+   "id": "2026-12-17-2",
+   "city": "greenville-sc",
+   "cityName": "Greenville, SC",
+   "service": "house-cleaning",
+   "serviceName": "House Cleaning & Maid Service",
+   "type": "Update",
+   "title": "Holiday-ready house cleaning in Greenville",
+   "text": "The week before guests arrive is when house cleaning services in Greenville SC fill up, and a downtown condo near Main Street and a house off I-385 face the same problem: too many surfaces and not enough evenings.\n\nA recurring visit takes care of the base so you only have to tidy. Kitchen counters, sink and stovetop are sanitized, bathrooms are cleaned top to bottom, floors are vacuumed and mopped by hand, and shelves and furniture are dusted. Beds are made, trash is emptied and light switches and door handles are wiped, the spots every guest touches.\n\nOur team is based in Greer, about 11 miles from Greenville, and every plan starts with a free in-home estimate, no commitment. Booking early in December makes the schedule easier.\n\nTap Learn more to see our house cleaning in Greenville.",
+   "button": "Learn more",
+   "link": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/?utm_source=google&utm_medium=gbp_post&utm_campaign=house-cleaning&utm_content=greenville-sc",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
+   "photo": "kitchen-dining-greer.jpg",
+   "image": "https://perfectservicespaintingcleaning.com/images/gbp/2026-12-17-2.jpg",
+   "keyword": "house cleaning services Greenville SC"
+  },
+  {
+   "date": "2026-12-17",
+   "id": "2026-12-17-3",
+   "city": "mauldin-sc",
+   "cityName": "Mauldin, SC",
+   "service": "brazilian-house-cleaning",
+   "serviceName": "Brazilian House Cleaning",
+   "type": "Update",
+   "title": "What makes Brazilian house cleaning different",
+   "text": "What is Brazilian house cleaning, and why do Mauldin families ask for it? In short, it is the detail-first method: every surface is wiped by hand, not just sprayed, and the corners are not skipped.\n\nIn a typical home that means baseboards and corners cleaned by hand, small items and furniture moved so the floor under them gets cleaned too, and door frames, switches and handles detailed. Bathrooms are scrubbed including grout and the toilet base, the kitchen is degreased around the stovetop and hood, and floors are hand-washed along the walls. A final walk-through follows the room checklist.\n\nIt suits homeowners who were let down by rushed cleaning and homes with hardwood, tile and grout. Mauldin is about 12 miles from our base in Greer, and every plan starts with a free in-home estimate.\n\nTap Learn more to see Brazilian house cleaning in Mauldin.",
+   "button": "Learn more",
+   "link": "https://perfectservicespaintingcleaning.com/areas/mauldin-sc/brazilian-house-cleaning/?utm_source=google&utm_medium=gbp_post&utm_campaign=brazilian-house-cleaning&utm_content=mauldin-sc",
+   "page": "https://perfectservicespaintingcleaning.com/areas/mauldin-sc/brazilian-house-cleaning/",
+   "photo": "dining-room-hardwood-greer.jpg",
+   "image": "https://perfectservicespaintingcleaning.com/images/gbp/2026-12-17-3.jpg",
+   "keyword": "Brazilian house cleaning Mauldin SC"
+  },
   {
    "date": "2026-12-16",
    "id": "2026-12-16-1",
