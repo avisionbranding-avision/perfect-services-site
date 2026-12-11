@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-11T09:40:00Z",
+  "checkedAt": "2026-12-11T12:45:00Z",
   "overall": "ok",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "517 páginas geradas"
+      "detail": "519 páginas geradas"
     },
     {
       "id": "links",
@@ -18,25 +18,25 @@
       "id": "posts_json",
       "label": "Artigos",
       "status": "ok",
-      "detail": "642 arquivos de artigos válidos"
+      "detail": "654 arquivos de artigos válidos"
     },
     {
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Rotina de ontem (10/12) publicou às 10:02 UTC; a de hoje roda às 10:00 UTC"
+      "detail": "Rotina de hoje publicou às 10:02 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "2 artigos de ontem (10/12); hoje ainda não rodou"
+      "detail": "2 artigos de hoje (11/12)"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "ok",
-      "detail": "Posts do Google de ontem (10/12) gerados; os de hoje saem às 10:00 UTC"
+      "detail": "Posts do Google de hoje (11/12) gerados"
     },
     {
       "id": "greer_queue",
@@ -60,7 +60,7 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "517 URLs, igual ao esperado"
+      "detail": "519 URLs, igual ao esperado"
     },
     {
       "id": "gtm",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-11T12:45:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-11T09:40:00Z",
       "overall": "ok",
@@ -369,11 +374,6 @@
     },
     {
       "at": "2026-12-03T03:55:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo; 6 cidades e 3 diretórios verificados"
-    },
-    {
-      "at": "2026-12-03T00:45:00Z",
       "overall": "ok",
       "summary": "Tudo certo; 6 cidades e 3 diretórios verificados"
     }
