@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:35:00Z",
+  "updatedAt": "2026-12-12T21:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -1018,79 +1018,89 @@
     "simpsonville-sc": {
       "city": "Simpsonville, SC",
       "query": "house cleaning Simpsonville SC",
-      "checkedAt": "2026-12-12T00:35:00Z",
+      "checkedAt": "2026-12-12T21:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "Care.com: house cleaning in Simpsonville"
-        },
-        {
-          "pos": 2,
           "domain": "maidpro.com",
           "title": "MaidPro Simpsonville, SC"
         },
         {
+          "pos": 2,
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Simpsonville, SC"
+        },
+        {
           "pos": 3,
-          "domain": "angi.com",
-          "title": "Angi: house cleaning quotes in Simpsonville"
+          "domain": "yelp.com",
+          "title": "Best 10 Home Cleaning in Simpsonville, SC"
         },
         {
           "pos": 4,
-          "domain": "bbb.org",
-          "title": "BBB: cleaning services in Simpsonville"
+          "domain": "busybeezcleaning.com",
+          "title": "House Cleaning in Simpsonville, SC"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping in Simpsonville"
+          "domain": "freshstartcleaninggreenvillesc.com",
+          "title": "Residential Cleaning"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers in Simpsonville"
+          "domain": "cleaningbymel.com",
+          "title": "Home Cleaning Services in Simpsonville"
         },
         {
           "pos": 7,
-          "domain": "angi.com",
-          "title": "Angi: maid service quotes in Simpsonville"
+          "domain": "uplifthomecleaning.com",
+          "title": "House Cleaning in Simpsonville, SC"
         },
         {
           "pos": 8,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: one-time cleaning in Simpsonville"
+          "domain": "greencleanville.com",
+          "title": "Green Cleanville"
         },
         {
           "pos": 9,
-          "domain": "thumbtack.com",
-          "title": "Purely Cleaning Solutions (Thumbtack)"
+          "domain": "upstatedreamcleaners.com",
+          "title": "Upstate Dream Clean"
         },
         {
           "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady in Simpsonville"
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Simpsonville, SC"
         }
       ],
       "competitors": [
         {
-          "pos": 2,
+          "pos": 1,
           "domain": "maidpro.com",
-          "name": "MaidPro Simpsonville"
+          "name": "MaidPro"
         },
         {
-          "pos": 9,
-          "domain": "thumbtack.com",
-          "name": "Purely Cleaning Solutions"
+          "pos": 2,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
         },
         {
-          "pos": 14,
-          "domain": "care.com",
-          "name": "Greenjoy Cleaning"
+          "pos": 4,
+          "domain": "busybeezcleaning.com",
+          "name": "Busy Beez Cleaning"
+        },
+        {
+          "pos": 5,
+          "domain": "freshstartcleaninggreenvillesc.com",
+          "name": "Fresh Start Cleaning and Organizing"
+        },
+        {
+          "pos": 6,
+          "domain": "cleaningbymel.com",
+          "name": "Cleaning by Mel"
         }
       ],
-      "tip": "A franquia MaidPro aparece em 2º; na página de Simpsonville destacar o atendimento local e familiar, preço por visita e avaliações reais do Google.",
+      "tip": "Duas franquias (MaidPro e Molly Maid) lideram, e a Home Glow mostra preço inicial na página ($179 padrão, $249 profunda). Na página de Simpsonville, mostrar preço inicial, avaliações do Google e a equipe local para competir com as franquias.",
       "error": null
     },
     "berea-sc": {
@@ -1597,74 +1607,89 @@
     "fountain-inn-sc": {
       "city": "Fountain Inn, SC",
       "query": "house cleaning Fountain Inn SC",
-      "checkedAt": "2026-12-12T00:35:00Z",
+      "checkedAt": "2026-12-12T21:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "Care.com: house cleaning in Fountain Inn"
+          "domain": "angi.com",
+          "title": "Top 10 Best House cleaners in Fountain Inn, SC"
         },
         {
           "pos": 2,
-          "domain": "bbb.org",
-          "title": "BBB: house cleaning in Fountain Inn"
+          "domain": "care.com",
+          "title": "House Cleaning Services in Fountain Inn, SC"
         },
         {
           "pos": 3,
-          "domain": "angi.com",
-          "title": "Angi: house cleaning quotes in Fountain Inn"
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Fountain Inn, SC"
         },
         {
           "pos": 4,
-          "domain": "angi.com",
-          "title": "Angi: maid service quotes in Fountain Inn"
+          "domain": "homeyou.com",
+          "title": "House Cleaning in Fountain Inn, SC - Costs"
         },
         {
           "pos": 5,
-          "domain": "bbb.org",
-          "title": "BBB: cleaning services in Fountain Inn"
+          "domain": "yelp.com",
+          "title": "Best 10 Home Cleaning near Fountain Inn, SC 29644"
         },
         {
           "pos": 6,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: range hood clean"
+          "domain": "ariscleaningservices.com",
+          "title": "Professional Cleaning Service in Fountain Inn, SC"
         },
         {
           "pos": 7,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning in Fountain Inn"
+          "domain": "purpleottercleaning.com",
+          "title": "Fountain Inn Cleaning Services"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers in Fountain Inn"
+          "domain": "864cleaning.com",
+          "title": "Professional Cleaning and Lawn Care in Fountain Inn"
         },
         {
           "pos": 9,
-          "domain": "angi.com",
-          "title": "Angi: cleaning in Fountain Inn"
+          "domain": "spotlessmagicworld.com",
+          "title": "Cleaning Services in Fountain Inn, SC"
         },
         {
           "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning"
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Fountain Inn, SC"
         }
       ],
       "competitors": [
         {
-          "pos": 11,
-          "domain": "care.com",
-          "name": "Maddie & Sly Cleaning Services"
+          "pos": 3,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
         },
         {
-          "pos": 14,
-          "domain": "care.com",
-          "name": "The Dust Fairy LLC"
+          "pos": 6,
+          "domain": "ariscleaningservices.com",
+          "name": "Aris Cleaning Services"
+        },
+        {
+          "pos": 7,
+          "domain": "purpleottercleaning.com",
+          "name": "Purple Otter Cleaning"
+        },
+        {
+          "pos": 8,
+          "domain": "864cleaning.com",
+          "name": "864 Cleaning"
+        },
+        {
+          "pos": 9,
+          "domain": "spotlessmagicworld.com",
+          "name": "Spotless Magic World"
         }
       ],
-      "tip": "Os primeiros são diretórios com nota e preço por hora; mostrar na página de Fountain Inn preço claro, nota do Google e um FAQ de limpeza de mudança.",
+      "tip": "Os resultados mostram faixas de preço (Homeyou: cerca de $141 a $176; Home Glow: a partir de $179). Colocar o preço inicial, os pacotes (padrão, profunda, mudança) e um FAQ de preço na página de Fountain Inn.",
       "error": null
     },
     "woodruff-sc": {
@@ -1738,79 +1763,84 @@
     "powdersville-sc": {
       "city": "Powdersville, SC",
       "query": "house cleaning Powdersville SC",
-      "checkedAt": "2026-12-12T00:35:00Z",
+      "checkedAt": "2026-12-12T21:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "homeguide.com",
-          "title": "JL's Cleaning Service (HomeGuide)"
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Powdersville, South Carolina"
         },
         {
           "pos": 2,
-          "domain": "thumbtack.com",
-          "title": "Cris House Cleaning (Thumbtack)"
+          "domain": "yelp.com",
+          "title": "Best 10 Home Cleaning near Powdersville Main"
         },
         {
           "pos": 3,
-          "domain": "manta.com",
-          "title": "SNP 365 Cleaners (Manta)"
+          "domain": "yelp.com",
+          "title": "Best 10 Home Cleaning in Powdersville, SC"
         },
         {
           "pos": 4,
-          "domain": "bbb.org",
-          "title": "BBB: house cleaning in Easley"
+          "domain": "yelp.com",
+          "title": "Best 10 Home Cleaning near SC-153, Powdersville"
         },
         {
           "pos": 5,
-          "domain": "maids.com",
-          "title": "House Cleaning Services in South Carolina"
+          "domain": "yelp.com",
+          "title": "SNP 365 Cleaners - Powdersville"
         },
         {
           "pos": 6,
-          "domain": "thumbtack.com",
-          "title": "Peerless Maids (Thumbtack)"
+          "domain": "castle-keepers.com",
+          "title": "Top-Rated Maid & Cleaning Services in Powdersville"
         },
         {
           "pos": 7,
-          "domain": "bbb.org",
-          "title": "BBB: house cleaning in Pelzer"
+          "domain": "curbappealgreenville.com",
+          "title": "House Washing in Powdersville"
         },
         {
           "pos": 8,
-          "domain": "maids.com",
-          "title": "House Cleaning Services in South Carolina"
+          "domain": "jcmaidservices.com",
+          "title": "Trusted Maid Services in Powdersville, South Carolina"
         },
         {
           "pos": 9,
-          "domain": "bbb.org",
-          "title": "BBB: house cleaning in Clemson"
+          "domain": "junkgarbageremoval.com",
+          "title": "House Cleanout & Junk Removal in Powdersville, SC"
         },
         {
           "pos": 10,
-          "domain": "bbb.org",
-          "title": "BBB: house cleaning in Pickens"
+          "domain": "sparklingandbeyond.com",
+          "title": "Professional Standard Cleaning Service"
         }
       ],
       "competitors": [
         {
           "pos": 1,
-          "domain": "homeguide.com",
-          "name": "JL's Cleaning Service"
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
         },
         {
-          "pos": 2,
-          "domain": "thumbtack.com",
-          "name": "Cris House Cleaning"
+          "pos": 6,
+          "domain": "castle-keepers.com",
+          "name": "Castle Keepers House Cleaning of Greenville"
         },
         {
-          "pos": 3,
-          "domain": "manta.com",
-          "name": "SNP 365 Cleaners"
+          "pos": 8,
+          "domain": "jcmaidservices.com",
+          "name": "JC Maid Service"
+        },
+        {
+          "pos": 10,
+          "domain": "sparklingandbeyond.com",
+          "name": "Sparkling and Beyond"
         }
       ],
-      "tip": "Concorrentes pequenos citam Powdersville no perfil; destacar na página de Powdersville a cidade pelo nome, com preços, seguro e avaliações do Google.",
+      "tip": "Molly Maid lidera e a Sparkling and Beyond mostra faixa de preço na página ($75 a $300 por visita, segundo o próprio site). Mostrar preço inicial e avaliações na página de Powdersville e citar o acesso pela SC-153.",
       "error": null
     },
     "tryon-nc": {
@@ -1868,74 +1898,84 @@
     "piedmont-sc": {
       "city": "Piedmont, SC",
       "query": "house cleaning Piedmont SC",
-      "checkedAt": "2026-12-12T00:35:00Z",
+      "checkedAt": "2026-12-12T21:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "Care.com: house cleaning in Piedmont"
+          "domain": "angi.com",
+          "title": "Top 10 Best House cleaners in Piedmont, SC"
         },
         {
           "pos": 2,
-          "domain": "angi.com",
-          "title": "Angi: house cleaning quotes in Piedmont"
+          "domain": "care.com",
+          "title": "House Cleaning Services in Piedmont, SC"
         },
         {
           "pos": 3,
-          "domain": "angi.com",
-          "title": "Angi: house cleaning in Piedmont"
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Piedmont, South Carolina"
         },
         {
           "pos": 4,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning in Piedmont"
+          "domain": "yelp.com",
+          "title": "Top 10 Best House Cleaning Services near Piedmont, SC"
         },
         {
           "pos": 5,
-          "domain": "angi.com",
-          "title": "Angi: maid service quotes in Piedmont"
+          "domain": "yelp.com",
+          "title": "Top 10 Best House Cleaning Services near Piedmont, SC 29673"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping in Piedmont"
+          "domain": "yelp.com",
+          "title": "Best 10 Home Cleaning near Piedmont, SC 29673"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady in Piedmont"
+          "domain": "yelp.com",
+          "title": "Best 10 Home Cleaning near SC-153, Piedmont, SC 29673"
         },
         {
           "pos": 8,
-          "domain": "angi.com",
-          "title": "Angi: cleaning in Piedmont"
+          "domain": "myhomet.com",
+          "title": "House Cleaning in Piedmont, South Carolina"
         },
         {
           "pos": 9,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: maid service in Piedmont"
+          "domain": "greencleanville.com",
+          "title": "Recurring House Cleaning in Piedmont, SC"
         },
         {
           "pos": 10,
-          "domain": "thumbtack.com",
-          "title": "Thumbtack: handyman in Piedmont"
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Piedmont, SC"
         }
       ],
       "competitors": [
         {
-          "pos": 11,
-          "domain": "care.com",
-          "name": "C & C Pro Cleaning"
+          "pos": 3,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
         },
         {
-          "pos": 16,
-          "domain": "bbb.org",
-          "name": "Kays Spic and Spotless Cleaning"
+          "pos": 8,
+          "domain": "myhomet.com",
+          "name": "MyHomeT"
+        },
+        {
+          "pos": 9,
+          "domain": "greencleanville.com",
+          "name": "Green Cleanville"
+        },
+        {
+          "pos": 10,
+          "domain": "homeglowcleaningservices.com",
+          "name": "Home Glow Cleaning Services"
         }
       ],
-      "tip": "Só diretórios no topo e nenhuma empresa local forte; reforçar a página de Piedmont com área atendida, preços e avaliações para entrar na disputa.",
+      "tip": "Diretórios dominam o topo e poucas empresas locais aparecem (Green Cleanville, Home Glow com preço a partir de $179). Página de Piedmont com preço inicial, FAQ e opção de visita recorrente tem espaço para subir.",
       "error": null
     },
     "pauline-sc": {
@@ -2341,147 +2381,162 @@
     "cowpens-sc": {
       "city": "Cowpens, SC",
       "query": "house cleaning Cowpens SC",
-      "checkedAt": "2026-12-11T21:40:00Z",
+      "checkedAt": "2026-12-12T21:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "house cleaning"
+          "title": "10 Best House cleaners in Cowpens, SC"
         },
         {
           "pos": 2,
-          "domain": "care.com",
-          "title": "Care.com: house cleaning Cowpens"
+          "domain": "local.yahoo.com",
+          "title": "Happy House Cleaning in Cowpens, SC"
         },
         {
           "pos": 3,
-          "domain": "care.com",
-          "title": "Care.com housekeepers Cowpens page 2"
+          "domain": "yelp.com",
+          "title": "Best 10 Home Cleaning near Cowpens, SC 29330"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Care.com cleaning lady Cowpens"
+          "domain": "housekeeper.com",
+          "title": "Professional House Cleaning Provider in Cowpens"
         },
         {
           "pos": 5,
-          "domain": "angi.com",
-          "title": "Angi cleaning Cowpens"
+          "domain": "housekeeper.com",
+          "title": "Careful Housekeeping Service in Cowpens"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com move-out cleaning Cowpens"
+          "domain": "yelp.com",
+          "title": "Top 10 Best Home Cleaning near Cowpens, SC"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com housekeeping services Cowpens"
+          "domain": "castle-keepers.com",
+          "title": "Best House Cleaning Services in Cowpens, SC"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com housekeeper profile"
+          "domain": "servpro.com",
+          "title": "Cowpens Fire and Water Damage Restoration and Cleaning"
         },
         {
           "pos": 9,
-          "domain": "angi.com",
-          "title": "No-Prints Professional Cleaning Service"
+          "domain": "housekeeper.com",
+          "title": "Top Independent Cleaners & Housekeepers in Cowpens"
         },
         {
           "pos": 10,
-          "domain": "bbb.org",
-          "title": "BBB: 115 results for Home Maintenance"
+          "domain": "housekeeper.com",
+          "title": "Cowpens, SC Housekeeper - $18/hr"
         }
       ],
       "competitors": [
         {
-          "pos": 9,
-          "domain": "angi.com",
-          "name": "No-Prints Professional Cleaning Service"
+          "pos": 2,
+          "domain": "local.yahoo.com",
+          "name": "Happy House Cleaning"
         },
         {
-          "pos": null,
-          "domain": "angi.com",
-          "name": "First Class Cleaners LLC"
+          "pos": 7,
+          "domain": "castle-keepers.com",
+          "name": "Castle Keepers House Cleaning of Cowpens"
         }
       ],
-      "tip": "Cowpens tem poucas empresas locais (Angi: First Class Cleaners, No-Prints). Página de Cowpens com avaliações reais e orçamento grátis pode alcançar o topo.",
+      "tip": "Só diretórios, uma empresa local (Happy House Cleaning) e uma franquia (Castle Keepers, que destaca produtos não tóxicos e atuação desde 1994). Página de Cowpens com preço inicial, avaliações reais e orçamento grátis pode entrar no topo.",
       "error": null
     },
     "chesnee-sc": {
       "city": "Chesnee, SC",
       "query": "house cleaning Chesnee SC",
-      "checkedAt": "2026-12-12T00:35:00Z",
+      "checkedAt": "2026-12-12T21:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "angi.com",
-          "title": "Angi: house cleaning in Chesnee"
+          "domain": "yelp.com",
+          "title": "Best 10 Home Cleaning near Chesnee, SC"
         },
         {
           "pos": 2,
-          "domain": "care.com",
-          "title": "Care.com: house cleaning in Chesnee"
+          "domain": "yelp.com",
+          "title": "Best 10 Home Cleaning near Chesnee, SC 29323"
         },
         {
           "pos": 3,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping in Chesnee"
+          "domain": "housekeeper.com",
+          "title": "Cleaners & Housekeepers in Chesnee, South Carolina"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady in Chesnee"
+          "domain": "myhomet.com",
+          "title": "House Cleaning in Chesnee, South Carolina"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping (page 2)"
+          "domain": "milanamaid.com",
+          "title": "House Cleaning Services in Chesnee, SC"
         },
         {
           "pos": 6,
-          "domain": "angi.com",
-          "title": "Angi: cleaning in Chesnee"
+          "domain": "milanamaid.com",
+          "title": "House Cleaning Services in Chesnee, SC"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers in Chesnee"
+          "domain": "tidytouchllcsc.com",
+          "title": "Tidy Touch LLC"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers (page 3)"
+          "domain": "milanamaid.com",
+          "title": "Deep Cleaning Services in Chesnee, SC"
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com: move-out cleaning in Chesnee"
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Chesnee, SC"
         },
         {
           "pos": 10,
-          "domain": "angi.com",
-          "title": "Angi: couch cleaning services in Chesnee"
+          "domain": "nestlyhomeservices.com",
+          "title": "Chesnee, SC Maid & House Cleaning From $139"
         }
       ],
       "competitors": [
         {
-          "pos": 1,
-          "domain": "angi.com",
-          "name": "Sunrise Cleaning Services"
+          "pos": 4,
+          "domain": "myhomet.com",
+          "name": "MyHomeT"
+        },
+        {
+          "pos": 5,
+          "domain": "milanamaid.com",
+          "name": "Milana Maid"
+        },
+        {
+          "pos": 7,
+          "domain": "tidytouchllcsc.com",
+          "name": "Tidy Touch LLC"
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "name": "Kimmy's Cleaning Company"
+          "domain": "homeglowcleaningservices.com",
+          "name": "Home Glow Cleaning Services"
+        },
+        {
+          "pos": 10,
+          "domain": "nestlyhomeservices.com",
+          "name": "Nestly Home Services"
         }
       ],
-      "tip": "Resultados dominados por Angi e Care.com, sem site próprio de empresa; destacar na página de Chesnee a faixa de preço, a limpeza de mudança (move-out) e as avaliações.",
+      "tip": "A Milana Maid ocupa três posições com páginas separadas por serviço (casa, limpeza profunda) e estimativa de preço ($130 a $240, segundo o próprio site). Página de Chesnee com preço inicial, casas antigas e orçamento grátis para competir.",
       "error": null
     },
     "flat-rock-nc": {
