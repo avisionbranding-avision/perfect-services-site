@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T10:02:33.645Z",
+ "generatedAt": "2026-12-12T10:02:27.187Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 519,
+  "urls": 521,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": -135,
   "fixedPagesTotal": 531,
-  "posts": 654,
+  "posts": 656,
   "legacyPosts": 10,
-  "queueRemaining": 354,
+  "queueRemaining": 352,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -138,7 +138,7 @@
    "miles": 12,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 8
+   "posts": 10
   },
   {
    "name": "Travelers Rest",
@@ -453,6 +453,22 @@
  ],
  "recentPosts": [
   {
+   "title": "A guide to eco-friendly house cleaning in Mauldin",
+   "slug": "a-guide-to-eco-friendly-house-cleaning-in-mauldin",
+   "url": "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-mauldin",
+   "city": "Mauldin, SC",
+   "service": "Green cleaning",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "How much does house cleaning cost in Mauldin, SC?",
+   "slug": "how-much-does-house-cleaning-cost-in-mauldin-sc",
+   "url": "https://perfectservicespaintingcleaning.com/blog/how-much-does-house-cleaning-cost-in-mauldin-sc",
+   "city": "Mauldin, SC",
+   "service": "House cleaning",
+   "date": "2026-12-12"
+  },
+  {
    "title": "Move-out cleaning checklist for Spartanburg renters",
    "slug": "move-out-cleaning-checklist-for-spartanburg-renters",
    "url": "https://perfectservicespaintingcleaning.com/blog/move-out-cleaning-checklist-for-spartanburg-renters",
@@ -754,22 +770,6 @@
    "url": "https://perfectservicespaintingcleaning.com/blog/move-out-cleaning-for-homes-near-sc-14-in-greer",
    "city": "Greer, SC",
    "service": "Move-out cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Office cleaning checklist for small businesses in Roebuck",
-   "slug": "office-cleaning-checklist-for-small-businesses-in-roebuck",
-   "url": "https://perfectservicespaintingcleaning.com/blog/office-cleaning-checklist-for-small-businesses-in-roebuck",
-   "city": "Roebuck, SC",
-   "service": "Office cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Office cleaning for allergy-sensitive homes in Greer",
-   "slug": "office-cleaning-for-allergy-sensitive-homes-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/office-cleaning-for-allergy-sensitive-homes-in-greer",
-   "city": "Greer, SC",
-   "service": "Office cleaning",
    "date": "2026-12-02"
   }
  ],
@@ -1236,6 +1236,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-mauldin",
+  "https://perfectservicespaintingcleaning.com/blog/how-much-does-house-cleaning-cost-in-mauldin-sc",
   "https://perfectservicespaintingcleaning.com/blog/move-out-cleaning-checklist-for-spartanburg-renters",
   "https://perfectservicespaintingcleaning.com/blog/office-cleaning-checklist-for-small-businesses-in-simpsonville",
   "https://perfectservicespaintingcleaning.com/blog/deep-cleaning-vs-regular-cleaning-in-spartanburg-what-is-the-difference",
@@ -1295,14 +1297,14 @@
  ],
  "nextTopics": [
   {
-   "title": "A guide to eco-friendly house cleaning in Mauldin",
-   "city": "Mauldin, SC",
-   "service": "Eco-Friendly Green Cleaning"
+   "title": "How much does house cleaning cost in Taylors, SC?",
+   "city": "Taylors, SC",
+   "service": "House Cleaning & Maid Service"
   },
   {
-   "title": "How much does house cleaning cost in Mauldin, SC?",
-   "city": "Mauldin, SC",
-   "service": "House Cleaning & Maid Service"
+   "title": "A guide to eco-friendly house cleaning in Greenville",
+   "city": "Greenville, SC",
+   "service": "Eco-Friendly Green Cleaning"
   }
  ]
 }
