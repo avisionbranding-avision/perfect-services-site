@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T10:02:27.187Z",
+ "generatedAt": "2026-12-13T10:02:24.995Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 521,
+  "urls": 523,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": -135,
   "fixedPagesTotal": 531,
-  "posts": 656,
+  "posts": 658,
   "legacyPosts": 10,
-  "queueRemaining": 352,
+  "queueRemaining": 350,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -38,7 +38,7 @@
    "miles": 4,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 9
+   "posts": 10
   },
   {
    "name": "Duncan",
@@ -128,7 +128,7 @@
    "miles": 11,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 9
+   "posts": 10
   },
   {
    "name": "Mauldin",
@@ -453,6 +453,22 @@
  ],
  "recentPosts": [
   {
+   "title": "A guide to eco-friendly house cleaning in Greenville",
+   "slug": "a-guide-to-eco-friendly-house-cleaning-in-greenville",
+   "url": "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-greenville",
+   "city": "Greenville, SC",
+   "service": "Green cleaning",
+   "date": "2026-12-13"
+  },
+  {
+   "title": "How much does house cleaning cost in Taylors, SC?",
+   "slug": "how-much-does-house-cleaning-cost-in-taylors-sc",
+   "url": "https://perfectservicespaintingcleaning.com/blog/how-much-does-house-cleaning-cost-in-taylors-sc",
+   "city": "Taylors, SC",
+   "service": "House cleaning",
+   "date": "2026-12-13"
+  },
+  {
    "title": "A guide to eco-friendly house cleaning in Mauldin",
    "slug": "a-guide-to-eco-friendly-house-cleaning-in-mauldin",
    "url": "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-mauldin",
@@ -753,22 +769,6 @@
    "slug": "move-out-cleaning-checklist-for-tryon-renters",
    "url": "https://perfectservicespaintingcleaning.com/blog/move-out-cleaning-checklist-for-tryon-renters",
    "city": "Tryon, NC",
-   "service": "Move-out cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Move-out cleaning for allergy-sensitive homes in Greer",
-   "slug": "move-out-cleaning-for-allergy-sensitive-homes-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/move-out-cleaning-for-allergy-sensitive-homes-in-greer",
-   "city": "Greer, SC",
-   "service": "Move-out cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Move-out cleaning for homes near SC-14 in Greer",
-   "slug": "move-out-cleaning-for-homes-near-sc-14-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/move-out-cleaning-for-homes-near-sc-14-in-greer",
-   "city": "Greer, SC",
    "service": "Move-out cleaning",
    "date": "2026-12-02"
   }
@@ -1236,6 +1236,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-greenville",
+  "https://perfectservicespaintingcleaning.com/blog/how-much-does-house-cleaning-cost-in-taylors-sc",
   "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-mauldin",
   "https://perfectservicespaintingcleaning.com/blog/how-much-does-house-cleaning-cost-in-mauldin-sc",
   "https://perfectservicespaintingcleaning.com/blog/move-out-cleaning-checklist-for-spartanburg-renters",
@@ -1297,14 +1299,14 @@
  ],
  "nextTopics": [
   {
-   "title": "How much does house cleaning cost in Taylors, SC?",
-   "city": "Taylors, SC",
-   "service": "House Cleaning & Maid Service"
+   "title": "How much does a deep cleaning cost in Greenville, SC?",
+   "city": "Greenville, SC",
+   "service": "Deep Cleaning"
   },
   {
-   "title": "A guide to eco-friendly house cleaning in Greenville",
-   "city": "Greenville, SC",
-   "service": "Eco-Friendly Green Cleaning"
+   "title": "How to get your security deposit back in Spartanburg, SC",
+   "city": "Spartanburg, SC",
+   "service": "Move-In & Move-Out Cleaning"
   }
  ]
 }
