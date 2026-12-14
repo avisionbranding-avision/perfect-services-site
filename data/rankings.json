@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:45:00Z",
+  "updatedAt": "2026-12-14T06:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -250,7 +250,7 @@
     "wade-hampton-sc": {
       "city": "Wade Hampton, SC",
       "query": "house cleaning Wade Hampton SC",
-      "checkedAt": "2026-12-13T06:40:00Z",
+      "checkedAt": "2026-12-14T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -297,7 +297,7 @@
       ],
       "competitors": [],
       "tip": "A busca confunde Wade Hampton com Hampton (condado de Hampton, no litoral); ninguém está bem posicionado. Deixar claro na página \"Wade Hampton, Greenville SC\" e citar Taylors e Greer ajuda a captar a busca local.",
-      "error": null
+      "error": "A busca retornou resultados de Hampton, SC (outra cidade), não de Wade Hampton; dados anteriores mantidos."
     },
     "wellford-sc": {
       "city": "Wellford, SC",
@@ -759,89 +759,63 @@
     "mauldin-sc": {
       "city": "Mauldin, SC",
       "query": "house cleaning Mauldin SC",
-      "checkedAt": "2026-12-13T09:50:00Z",
+      "checkedAt": "2026-12-14T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "mollymaid.com",
-          "title": "House Cleaning Services in Mauldin, SC"
+          "domain": "care.com",
+          "title": "Care.com house cleaning Mauldin"
         },
         {
           "pos": 2,
-          "domain": "yelp.com",
-          "title": "TOP 10 BEST House Cleaning Services in Mauldin, SC"
+          "domain": "homeadvisor.com",
+          "title": "Cleaning one time service"
         },
         {
           "pos": 3,
-          "domain": "yelp.com",
-          "title": "THE BEST 10 HOME CLEANING IN MAULDIN, SC"
+          "domain": "thumbtack.com",
+          "title": "Check out 13 house cleaners in your area"
         },
         {
           "pos": 4,
-          "domain": "busybeezcleaning.com",
-          "title": "House Cleaning Services in Mauldin, SC"
+          "domain": "match.angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 5,
-          "domain": "acstandardcleaning.com",
-          "title": "AC Standard Cleaning"
+          "domain": "care.com",
+          "title": "Care.com cleaning lady"
         },
         {
           "pos": 6,
-          "domain": "en.wikipedia.org",
-          "title": "Mauldin House"
+          "domain": "bbb.org",
+          "title": "cleaning services"
         },
         {
           "pos": 7,
-          "domain": "mymopps.com",
-          "title": "Professional Home Cleaning in Mauldin SC - MyMopps"
+          "domain": "care.com",
+          "title": "Care.com housekeeping"
         },
         {
           "pos": 8,
-          "domain": "upstatedreamcleaners.com",
-          "title": "Cleaning Services in Mauldin, SC"
+          "domain": "homeadvisor.com",
+          "title": "house cleaning Mauldin"
         },
         {
           "pos": 9,
-          "domain": "en.wikipedia.org",
-          "title": "Hagood-Mauldin House"
+          "domain": "care.com",
+          "title": "Care.com housekeeping p2"
         },
         {
           "pos": 10,
-          "domain": "spotlessmagicworld.com",
-          "title": "Cleaning Services in Mauldin, SC"
+          "domain": "care.com",
+          "title": "Care.com housekeepers"
         }
       ],
-      "competitors": [
-        {
-          "pos": 1,
-          "domain": "mollymaid.com",
-          "name": "Molly Maid"
-        },
-        {
-          "pos": 4,
-          "domain": "busybeezcleaning.com",
-          "name": "Busy Beez Cleaning"
-        },
-        {
-          "pos": 5,
-          "domain": "acstandardcleaning.com",
-          "name": "AC Standard Cleaning"
-        },
-        {
-          "pos": 7,
-          "domain": "mymopps.com",
-          "name": "Mopps Cleaning Company"
-        },
-        {
-          "pos": 8,
-          "domain": "upstatedreamcleaners.com",
-          "name": "Upstate Dream Clean"
-        }
-      ],
-      "tip": "Busy Beez e Upstate Dream Clean têm página própria para Mauldin com FAQ e lista de serviços; reforçar a página de Mauldin com FAQ de agendamento recorrente e a lista completa de serviços.",
+      "competitors": [],
+      "tip": "Só diretórios no topo (Care.com, HomeAdvisor, Thumbtack, Angi, BBB). Mostrar nota do Google, preço inicial e FAQ na página de Mauldin.",
       "error": null
     },
     "travelers-rest-sc": {
@@ -930,63 +904,63 @@
     "campobello-sc": {
       "city": "Campobello, SC",
       "query": "house cleaning Campobello SC",
-      "checkedAt": "2026-12-13T09:50:00Z",
+      "checkedAt": "2026-12-14T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House Cleaning Services in Campobello, SC"
+          "title": "Care.com house cleaning Campobello"
         },
         {
           "pos": 2,
-          "domain": "nextdoor.com",
-          "title": "Stacy House Cleaning / Yard Work - Campobello, SC"
+          "domain": "angi.com",
+          "title": "house cleaning"
         },
         {
           "pos": 3,
-          "domain": "local.yahoo.com",
-          "title": "House Cleaning in Pacolet, SC"
+          "domain": "homeadvisor.com",
+          "title": "Cleaning one time service"
         },
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "Top-Rated Cleaning & Maid Services in Campobello, SC"
+          "title": "house cleaning Campobello"
         },
         {
           "pos": 5,
-          "domain": "homeaglow.com",
-          "title": "Housekeeping Services in Campobello, SC"
+          "domain": "care.com",
+          "title": "Care.com housekeeping"
         },
         {
           "pos": 6,
-          "domain": "yelp.com",
-          "title": "THE BEST 10 HOME CLEANING IN CAMPOBELLO, SC 29322"
+          "domain": "care.com",
+          "title": "Care.com cleaning lady"
         },
         {
           "pos": 7,
-          "domain": "yelp.com",
-          "title": "TOP 10 BEST Home Cleaning near Campobello, SC"
+          "domain": "homeadvisor.com",
+          "title": "House Cleaning"
         },
         {
           "pos": 8,
-          "domain": "homeaglow.com",
-          "title": "Deep Cleaning Services in Campobello, SC"
+          "domain": "care.com",
+          "title": "Care.com housekeepers"
         },
         {
           "pos": 9,
-          "domain": "servpro.com",
-          "title": "Campobello Fire and Water Damage Restoration and Cleaning Services"
+          "domain": "angi.com",
+          "title": "cleaning"
         },
         {
           "pos": 10,
-          "domain": "aquaprosw.com",
-          "title": "Quality Campobello Exterior Cleaning"
+          "domain": "thumbtack.com",
+          "title": "Jackie cleaning service"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios e autônomos aparecem; há espaço para uma empresa com site próprio. Reforçar a página de Campobello com FAQ, estimativa gratuita e links para as cidades vizinhas.",
+      "tip": "Só diretórios (Care.com, Angi, HomeAdvisor, Thumbtack) aparecem; nenhuma empresa local com site próprio. Página de Campobello com preço inicial, área atendida e FAQ pode ocupar esse espaço.",
       "error": null
     },
     "moore-sc": {
@@ -2184,172 +2158,125 @@
     "columbus-nc": {
       "city": "Columbus, NC",
       "query": "house cleaning Columbus NC",
-      "checkedAt": "2026-12-13T09:50:00Z",
+      "checkedAt": "2026-12-14T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "angi.com",
-          "title": "Top 10 Best House cleaners in Columbus, NC"
+          "domain": "care.com",
+          "title": "Care.com house cleaning Columbus NC"
         },
         {
           "pos": 2,
-          "domain": "yelp.com",
-          "title": "TOP 10 BEST House Cleaning near Columbus, NC"
+          "domain": "angi.com",
+          "title": "house cleaning"
         },
         {
           "pos": 3,
-          "domain": "yelp.com",
-          "title": "THE BEST 10 HOME CLEANING NEAR COLUMBUS, NC"
+          "domain": "care.com",
+          "title": "Care.com housekeeping"
         },
         {
           "pos": 4,
-          "domain": "wfskills.com",
-          "title": "House Cleaning in Columbus, North Carolina"
+          "domain": "care.com",
+          "title": "Care.com housekeeping"
         },
         {
           "pos": 5,
-          "domain": "ariscleaningservices.com",
-          "title": "Affordable Cleaning Service in Columbus, NC"
+          "domain": "care.com",
+          "title": "Care.com cleaning lady"
         },
         {
           "pos": 6,
-          "domain": "angelsinpinkcleaning.com",
-          "title": "Columbus County NC House Cleaning"
+          "domain": "care.com",
+          "title": "Care.com housekeepers"
         },
         {
           "pos": 7,
-          "domain": "glowwaveservices.com",
-          "title": "House Cleaning in Columbus, NC"
+          "domain": "angi.com",
+          "title": "cleaning"
         },
         {
           "pos": 8,
-          "domain": "heymaid.com",
-          "title": "House Cleaning Services"
+          "domain": "care.com",
+          "title": "Care.com housekeepers"
         },
         {
           "pos": 9,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Columbus, NC"
+          "domain": "angi.com",
+          "title": "Helping Hands Cleaning & More"
+        },
+        {
+          "pos": 10,
+          "domain": "prod.bbb.org",
+          "title": "Maid service Columbus NC"
         }
       ],
-      "competitors": [
-        {
-          "pos": 5,
-          "domain": "ariscleaningservices.com",
-          "name": "Aris Cleaning Services"
-        },
-        {
-          "pos": 7,
-          "domain": "glowwaveservices.com",
-          "name": "GlowWave"
-        },
-        {
-          "pos": 8,
-          "domain": "heymaid.com",
-          "name": "HeyMaid"
-        },
-        {
-          "pos": 9,
-          "domain": "homeglowcleaningservices.com",
-          "name": "Home Glow Cleaning Services"
-        }
-      ],
-      "tip": "A busca mistura Columbus (Polk County) com Columbus County; deixar claro na página que atendemos Columbus, NC perto de Tryon e Hendersonville e listar planos recorrentes e pontuais.",
+      "competitors": [],
+      "tip": "Topo dominado por Care.com e Angi, sem empresa local com site próprio. Destacar na página de Columbus o preço inicial, o atendimento na região e avaliações reais.",
       "error": null
     },
     "easley-sc": {
       "city": "Easley, SC",
       "query": "house cleaning Easley SC",
-      "checkedAt": "2026-12-13T09:50:00Z",
+      "checkedAt": "2026-12-14T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "thumbtack.com",
-          "title": "The 10 Best House Cleaning Services in Easley, SC"
+          "domain": "care.com",
+          "title": "Care.com house cleaning Easley"
         },
         {
           "pos": 2,
-          "domain": "mollymaid.com",
-          "title": "House Cleaning Services in Easley, South Carolina"
+          "domain": "bbb.org",
+          "title": "house cleaning"
         },
         {
           "pos": 3,
-          "domain": "yelp.com",
-          "title": "THE BEST 10 HOME CLEANING in EASLEY, SC"
+          "domain": "angi.com",
+          "title": "house cleaning"
         },
         {
           "pos": 4,
-          "domain": "puregracecleaningco.com",
-          "title": "House Cleaning in Easley, SC"
+          "domain": "care.com",
+          "title": "Care.com house cleaning p2"
         },
         {
           "pos": 5,
-          "domain": "cleaningeasley.com",
-          "title": "House Cleaning in Easley"
+          "domain": "bbb.org",
+          "title": "maid service"
         },
         {
           "pos": 6,
-          "domain": "greenvilleclean.com",
-          "title": "House Cleaning in Easley, SC"
+          "domain": "care.com",
+          "title": "Care.com housekeeping"
         },
         {
           "pos": 7,
-          "domain": "mymopps.com",
-          "title": "Affordable One-Time House Cleaning in Greenville and Easley, SC"
+          "domain": "care.com",
+          "title": "Care.com housekeepers"
         },
         {
           "pos": 8,
-          "domain": "mymopps.com",
-          "title": "Professional House Cleaning Services in Easley, SC"
+          "domain": "care.com",
+          "title": "Care.com housekeeping p2"
         },
         {
           "pos": 9,
-          "domain": "mymopps.com",
-          "title": "Cleaning Services Easley SC"
+          "domain": "thumbtack.com",
+          "title": "Check out 10 house cleaners in your area"
         },
         {
           "pos": 10,
-          "domain": "upstatecleaners.com",
-          "title": "Professional Home Cleaning Services in Easley, SC"
+          "domain": "homeadvisor.com",
+          "title": "house cleaning Easley"
         }
       ],
-      "competitors": [
-        {
-          "pos": 2,
-          "domain": "mollymaid.com",
-          "name": "Molly Maid"
-        },
-        {
-          "pos": 4,
-          "domain": "puregracecleaningco.com",
-          "name": "Pure Grace Cleaning Co."
-        },
-        {
-          "pos": 5,
-          "domain": "cleaningeasley.com",
-          "name": "Cleaning Easley"
-        },
-        {
-          "pos": 6,
-          "domain": "greenvilleclean.com",
-          "name": "Greenville Clean"
-        },
-        {
-          "pos": 7,
-          "domain": "mymopps.com",
-          "name": "Mopps Cleaning Company"
-        },
-        {
-          "pos": 10,
-          "domain": "upstatecleaners.com",
-          "name": "Upstate Cleaners"
-        }
-      ],
-      "tip": "A Greenville Clean mostra preços iniciais e garantia de re-limpeza em 24h; na página de Easley, destacar a estimativa gratuita, o que está incluso e as avaliações do Google.",
+      "competitors": [],
+      "tip": "Só diretórios no topo (Care.com, BBB, Angi, Thumbtack); sem empresa local própria. Mostrar nota do Google, preço inicial e área atendida na página de Easley.",
       "error": null
     },
     "gray-court-sc": {
@@ -2943,84 +2870,69 @@
     "hendersonville-nc": {
       "city": "Hendersonville, NC",
       "query": "house cleaning Hendersonville NC",
-      "checkedAt": "2026-12-13T09:50:00Z",
+      "checkedAt": "2026-12-14T06:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "angi.com",
-          "title": "10 Best House cleaners in Hendersonville, NC"
+          "domain": "care.com",
+          "title": "Care.com house cleaning Hendersonville"
         },
         {
           "pos": 2,
-          "domain": "mollymaid.com",
-          "title": "House Cleaning Services in Hendersonville, NC"
+          "domain": "match.angi.com",
+          "title": "Compare Quotes from Cleaning Services"
         },
         {
           "pos": 3,
-          "domain": "homeyou.com",
-          "title": "House Cleaning in Hendersonville, NC - Costs"
+          "domain": "care.com",
+          "title": "Care.com cleaning lady"
         },
         {
           "pos": 4,
-          "domain": "yelp.com",
-          "title": "TOP 10 BEST House Cleaning Services in Hendersonville, NC"
+          "domain": "bbb.org",
+          "title": "house cleaning"
         },
         {
           "pos": 5,
-          "domain": "yelp.com",
-          "title": "TOP 10 BEST House Cleaning Services in Hendersonville, NC (2026 Guide)"
+          "domain": "homeadvisor.com",
+          "title": "house cleaning Hendersonville"
         },
         {
           "pos": 6,
-          "domain": "thetoolboxpro.com",
-          "title": "House Cleaning Hendersonville, NC"
+          "domain": "homeadvisor.com",
+          "title": "House Cleaning"
         },
         {
           "pos": 7,
-          "domain": "theorganicmaids.com",
-          "title": "House Cleaning in Hendersonville, NC - The Organic Maids"
+          "domain": "merrymaids.com",
+          "title": "Merry Maids Hendersonville"
         },
         {
           "pos": 8,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Hendersonville, NC"
+          "domain": "homeadvisor.com",
+          "title": "Cleaning one time service"
         },
         {
           "pos": 9,
-          "domain": "miriancleaningservices.com",
-          "title": "House Cleaning in Hendersonville, NC"
+          "domain": "angi.com",
+          "title": "cleaning"
+        },
+        {
+          "pos": 10,
+          "domain": "angi.com",
+          "title": "G&A Cleaning Solutions, LLC"
         }
       ],
       "competitors": [
         {
-          "pos": 2,
-          "domain": "mollymaid.com",
-          "name": "Molly Maid"
-        },
-        {
-          "pos": 6,
-          "domain": "thetoolboxpro.com",
-          "name": "The Toolbox Pro"
-        },
-        {
           "pos": 7,
-          "domain": "theorganicmaids.com",
-          "name": "The Organic Maids"
-        },
-        {
-          "pos": 8,
-          "domain": "homeglowcleaningservices.com",
-          "name": "Home Glow Cleaning Services"
-        },
-        {
-          "pos": 9,
-          "domain": "miriancleaningservices.com",
-          "name": "Mirian Cleaning Services"
+          "domain": "merrymaids.com",
+          "name": "Merry Maids Hendersonville"
         }
       ],
-      "tip": "Os concorrentes mostram preço inicial (Home Glow) e produtos ecológicos (Organic Maids); destacar na página de Hendersonville a estimativa gratuita, o serviço ecológico e as avaliações do Google.",
+      "tip": "Merry Maids aparece na posição 7 e Molly Maid também atende a região; o resto são diretórios. Destacar na página de Hendersonville o orçamento grátis, preço inicial e avaliações para competir com as franquias.",
       "error": null
     }
   }
