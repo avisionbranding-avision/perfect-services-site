@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T10:02:24.995Z",
+ "generatedAt": "2026-12-14T10:02:39.165Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 523,
+  "urls": 525,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": -135,
   "fixedPagesTotal": 531,
-  "posts": 658,
+  "posts": 660,
   "legacyPosts": 10,
-  "queueRemaining": 350,
+  "queueRemaining": 348,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -128,7 +128,7 @@
    "miles": 11,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 10
+   "posts": 11
   },
   {
    "name": "Mauldin",
@@ -258,7 +258,7 @@
    "miles": 17,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 10
+   "posts": 11
   },
   {
    "name": "Fountain Inn",
@@ -452,6 +452,22 @@
   }
  ],
  "recentPosts": [
+  {
+   "title": "How much does a deep cleaning cost in Greenville, SC?",
+   "slug": "how-much-does-a-deep-cleaning-cost-in-greenville-sc",
+   "url": "https://perfectservicespaintingcleaning.com/blog/how-much-does-a-deep-cleaning-cost-in-greenville-sc",
+   "city": "Greenville, SC",
+   "service": "Deep cleaning",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "How to get your security deposit back in Spartanburg, SC",
+   "slug": "how-to-get-your-security-deposit-back-in-spartanburg-sc",
+   "url": "https://perfectservicespaintingcleaning.com/blog/how-to-get-your-security-deposit-back-in-spartanburg-sc",
+   "city": "Spartanburg, SC",
+   "service": "Move-out cleaning",
+   "date": "2026-12-14"
+  },
   {
    "title": "A guide to eco-friendly house cleaning in Greenville",
    "slug": "a-guide-to-eco-friendly-house-cleaning-in-greenville",
@@ -754,22 +770,6 @@
    "url": "https://perfectservicespaintingcleaning.com/blog/how-much-does-house-cleaning-cost-in-woodruff-sc",
    "city": "Woodruff, SC",
    "service": "House cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Move-out cleaning checklist for Parker renters",
-   "slug": "move-out-cleaning-checklist-for-parker-renters",
-   "url": "https://perfectservicespaintingcleaning.com/blog/move-out-cleaning-checklist-for-parker-renters",
-   "city": "Parker, SC",
-   "service": "Move-out cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Move-out cleaning checklist for Tryon renters",
-   "slug": "move-out-cleaning-checklist-for-tryon-renters",
-   "url": "https://perfectservicespaintingcleaning.com/blog/move-out-cleaning-checklist-for-tryon-renters",
-   "city": "Tryon, NC",
-   "service": "Move-out cleaning",
    "date": "2026-12-02"
   }
  ],
@@ -1236,6 +1236,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/how-much-does-a-deep-cleaning-cost-in-greenville-sc",
+  "https://perfectservicespaintingcleaning.com/blog/how-to-get-your-security-deposit-back-in-spartanburg-sc",
   "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-greenville",
   "https://perfectservicespaintingcleaning.com/blog/how-much-does-house-cleaning-cost-in-taylors-sc",
   "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-mauldin",
@@ -1299,14 +1301,14 @@
  ],
  "nextTopics": [
   {
-   "title": "How much does a deep cleaning cost in Greenville, SC?",
-   "city": "Greenville, SC",
-   "service": "Deep Cleaning"
+   "title": "How to choose a commercial cleaning company in Simpsonville",
+   "city": "Simpsonville, SC",
+   "service": "Commercial & Office Cleaning"
   },
   {
-   "title": "How to get your security deposit back in Spartanburg, SC",
-   "city": "Spartanburg, SC",
-   "service": "Move-In & Move-Out Cleaning"
+   "title": "How cleaning affects your Airbnb reviews in Taylors",
+   "city": "Taylors, SC",
+   "service": "Airbnb & Vacation Rental Cleaning"
   }
  ]
 }
