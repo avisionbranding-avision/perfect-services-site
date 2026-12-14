@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:45:00Z",
+  "updatedAt": "2026-12-14T03:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -78,53 +78,63 @@
     "taylors-sc": {
       "city": "Taylors, SC",
       "query": "house cleaning Taylors SC",
-      "checkedAt": "2026-12-13T06:40:00Z",
+      "checkedAt": "2026-12-14T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com - house cleaning Taylors"
+          "title": "Care.com Taylors"
         },
         {
           "pos": 2,
           "domain": "bbb.org",
-          "title": "BBB - house cleaning Taylors"
+          "title": "BBB House Cleaning Taylors"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi - cleaning Taylors"
+          "title": "Angi cleaning Taylors"
         },
         {
           "pos": 4,
           "domain": "match.angi.com",
-          "title": "Angi - compare quotes house cleaning"
+          "title": "Angi Compare Quotes Taylors"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi - house cleaning Taylors"
+          "title": "Angi house cleaning Taylors"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com - housekeeping Taylors"
+          "title": "Care.com housekeeping Taylors"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com - cleaning ladies Taylors"
+          "title": "Care.com cleaning lady Taylors"
         },
         {
           "pos": 8,
+          "domain": "care.com",
+          "title": "Care.com housekeeping Taylors p3"
+        },
+        {
+          "pos": 9,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor - walls ceilings clean Taylors"
+          "title": "HomeAdvisor Walls Ceilings Clean Taylors"
+        },
+        {
+          "pos": 10,
+          "domain": "care.com",
+          "title": "Care.com housekeeping Taylors p2"
         }
       ],
       "competitors": [],
-      "tip": "Os resultados são só diretórios (Care.com, Angi, BBB, HomeAdvisor); uma página de Taylors com avaliações do Google, valores a partir de e FAQ pode competir com eles.",
+      "tip": "Resultados dominados por diretórios; a página de Taylors deve destacar avaliações do Google, preço inicial e serviços de limpeza profunda e mudança.",
       "error": null
     },
     "duncan-sc": {
@@ -375,53 +385,63 @@
     "startex-sc": {
       "city": "Startex, SC",
       "query": "house cleaning Startex SC",
-      "checkedAt": "2026-12-13T06:40:00Z",
+      "checkedAt": "2026-12-14T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi - house cleaning Startex"
+          "title": "Angi house cleaning Startex"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com - cleaning ladies Startex"
+          "title": "Care.com cleaning lady Startex"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor - house cleaning Startex"
+          "title": "HomeAdvisor Startex"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com - cleaning ladies Startex"
+          "title": "Care.com cleaning lady Startex"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi - cleaning Startex"
+          "title": "Angi cleaning Startex"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com - housekeepers Startex"
+          "title": "Care.com housekeepers Startex p2"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com - cleaning ladies Startex page 2"
+          "title": "Care.com cleaning lady Startex p2"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com - housekeepers Startex page 3"
+          "title": "Care.com housekeepers Startex p3"
+        },
+        {
+          "pos": 9,
+          "domain": "care.com",
+          "title": "Care.com cleaning lady Startex p3"
+        },
+        {
+          "pos": 10,
+          "domain": "bbb.org",
+          "title": "BBB janitor Startex"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios (Angi, Care.com, HomeAdvisor) aparecem para Startex; o que mais aparece nas páginas deles é nota e avaliações, então mostrar a nota do Google e FAQ na página de Startex pode ganhar espaço.",
+      "tip": "Só diretórios no topo, sem concorrente direto; reforçar a página de Startex com bairros vizinhos, preço inicial e avaliações do Google.",
       "error": null
     },
     "reidville-sc": {
@@ -588,29 +608,29 @@
     "inman-sc": {
       "city": "Inman, SC",
       "query": "house cleaning Inman SC",
-      "checkedAt": "2026-12-13T06:40:00Z",
+      "checkedAt": "2026-12-14T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com - house cleaning Inman"
+          "title": "Care.com Inman"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Williams Family Solutions LLC (Angi)"
+          "title": "Williams Family Solutions"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi - house cleaning Inman"
+          "title": "Angi house cleaning Inman"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com - housekeeping Inman"
+          "title": "Care.com housekeeping Inman"
         },
         {
           "pos": 5,
@@ -620,70 +640,80 @@
         {
           "pos": 6,
           "domain": "angi.com",
-          "title": "Angi - cleaning Inman"
+          "title": "Angi cleaning Inman"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com - housekeepers Inman"
+          "title": "Care.com housekeepers Inman"
         },
         {
           "pos": 8,
+          "domain": "care.com",
+          "title": "Care.com housekeeping Inman p3"
+        },
+        {
+          "pos": 9,
           "domain": "bbb.org",
-          "title": "BBB - maid service Inman"
+          "title": "BBB maid service Inman"
+        },
+        {
+          "pos": 10,
+          "domain": "match.angi.com",
+          "title": "Angi Maid Service Inman"
         }
       ],
       "competitors": [
         {
           "pos": 5,
           "domain": "maidpro.com",
-          "name": "MaidPro Inman, SC"
+          "name": "MaidPro Inman, SC (4,8 estrelas, 161 avaliações segundo a página)"
         }
       ],
-      "tip": "O único concorrente de empresa é a MaidPro Inman (4,8 estrelas e 161 avaliações segundo a busca); mostrar nossa nota do Google, preço inicial e o atendimento local na página de Inman para disputar o 5º lugar.",
+      "tip": "MaidPro mostra nota e número de avaliações no resultado; a página de Inman deve exibir a nota 5,0 do Google e um FAQ com preço e área atendida.",
       "error": null
     },
     "greenville-sc": {
       "city": "Greenville, SC",
       "query": "house cleaning Greenville SC",
-      "checkedAt": "2026-12-13T06:40:00Z",
+      "checkedAt": "2026-12-14T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com - house cleaning Greenville"
+          "title": "Care.com Greenville"
         },
         {
           "pos": 2,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor - house cleaning Greenville"
+          "title": "HomeAdvisor Greenville"
         },
         {
           "pos": 3,
           "domain": "thumbtack.com",
-          "title": "Thumbtack - maids Greenville"
+          "title": "Thumbtack maids Greenville"
         },
         {
           "pos": 4,
           "domain": "bbb.org",
-          "title": "BBB - house cleaning Greenville"
+          "title": "BBB House Cleaning Greenville"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi - house cleaning Greenville"
+          "title": "Angi house cleaning Greenville"
         },
         {
           "pos": 6,
           "domain": "thecleaningauthority.com",
-          "title": "The Cleaning Authority - East Greenville"
+          "title": "The Cleaning Authority East Greenville"
         },
         {
           "pos": 7,
           "domain": "thumbtack.com",
-          "title": "Thumbtack - house cleaning Greenville"
+          "title": "Thumbtack house cleaning Greenville"
         },
         {
           "pos": 8,
@@ -693,19 +723,19 @@
         {
           "pos": 9,
           "domain": "angi.com",
-          "title": "A Little House Cleaning Service (Angi)"
+          "title": "A Little House Cleaning Service"
         },
         {
           "pos": 10,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor - House Cleaning Greenville"
+          "title": "HomeAdvisor House Cleaning Greenville"
         }
       ],
       "competitors": [
         {
           "pos": 6,
           "domain": "thecleaningauthority.com",
-          "name": "The Cleaning Authority - East Greenville"
+          "name": "The Cleaning Authority East Greenville"
         },
         {
           "pos": 8,
@@ -713,12 +743,17 @@
           "name": "MaidPro Greer"
         },
         {
-          "pos": 9,
-          "domain": "angi.com",
-          "name": "A Little House Cleaning Service"
+          "pos": 14,
+          "domain": "maidpro.com",
+          "name": "MaidPro Greenville"
+        },
+        {
+          "pos": 16,
+          "domain": "merrymaids.com",
+          "name": "Merry Maids Greenville County"
         }
       ],
-      "tip": "Franquias (The Cleaning Authority, MaidPro, Merry Maids) mostram planos recorrentes e serviço verde; destacar na página de Greenville os planos semanal/quinzenal e a limpeza ecológica, além das avaliações do Google.",
+      "tip": "Franquias (Cleaning Authority, MaidPro, Merry Maids) lideram entre as empresas; a página de Greenville deve mostrar limpeza ecológica, preços iniciais e avaliações reais para se diferenciar.",
       "error": null
     },
     "mauldin-sc": {
@@ -2081,29 +2116,29 @@
     "saluda-nc": {
       "city": "Saluda, NC",
       "query": "house cleaning Saluda NC",
-      "checkedAt": "2026-12-13T03:45:00Z",
+      "checkedAt": "2026-12-14T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House Cleaning in Saluda, NC"
+          "title": "Care.com Saluda"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "House cleaning - Saluda, NC"
+          "title": "Angi house cleaning Saluda"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Housekeepers in Saluda, NC (p.3)"
+          "title": "Care.com housekeepers Saluda"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Housekeeping in Saluda, NC"
+          "title": "Care.com housekeeping Saluda"
         },
         {
           "pos": 5,
@@ -2113,27 +2148,27 @@
         {
           "pos": 6,
           "domain": "homeadvisor.com",
-          "title": "House cleaning - Saluda, NC"
+          "title": "HomeAdvisor Saluda"
         },
         {
           "pos": 7,
           "domain": "angi.com",
-          "title": "Cleaning Maid Services - Mill Spring, NC"
+          "title": "Angi Mill Spring"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Cleaning lady in Saluda, NC"
+          "title": "Care.com cleaning lady Saluda"
         },
         {
           "pos": 9,
           "domain": "homeadvisor.com",
-          "title": "House Cleaning - Saluda, NC"
+          "title": "HomeAdvisor house cleaning Saluda"
         },
         {
           "pos": 10,
-          "domain": "angi.com",
-          "title": "Cleaning - Saluda, NC"
+          "domain": "care.com",
+          "title": "Care.com cleaning lady Saluda p0"
         }
       ],
       "competitors": [
@@ -2143,7 +2178,7 @@
           "name": "MaidPro Saluda, NC"
         }
       ],
-      "tip": "MaidPro (franquia) aparece com página própria de Saluda. Na nossa página, destacar o que a franquia não mostra: dono local, preço inicial, seguro e avaliações reais.",
+      "tip": "Só diretórios e a franquia MaidPro aparecem; a página de Saluda pode competir destacando atendimento local, preço inicial e avaliações do Google.",
       "error": null
     },
     "columbus-nc": {
@@ -2705,53 +2740,63 @@
     "pacolet-sc": {
       "city": "Pacolet, SC",
       "query": "house cleaning Pacolet SC",
-      "checkedAt": "2026-12-13T06:40:00Z",
+      "checkedAt": "2026-12-14T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com - house cleaning Pacolet"
+          "title": "Care.com Pacolet"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi - house cleaning Pacolet"
+          "title": "Angi house cleaning Pacolet"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com - housekeepers Pacolet"
+          "title": "Care.com housekeepers Pacolet"
         },
         {
           "pos": 4,
           "domain": "angi.com",
-          "title": "Angi - cleaning Pacolet"
+          "title": "Angi cleaning Pacolet"
         },
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "BBB - janitor Pacolet"
+          "title": "BBB janitor Pacolet"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com - housekeeping Pacolet"
+          "title": "Care.com housekeeping Pacolet"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com - cleaning ladies Pacolet"
+          "title": "Care.com cleaning lady Pacolet"
         },
         {
           "pos": 8,
-          "domain": "prod.bbb.org",
-          "title": "BBB - maid service Pacolet"
+          "domain": "bbb.org",
+          "title": "BBB maid service Pacolet"
+        },
+        {
+          "pos": 9,
+          "domain": "bbb.org",
+          "title": "BBB wall cleaning Pacolet"
+        },
+        {
+          "pos": 10,
+          "domain": "bbb.org",
+          "title": "BBB clean up services Pacolet"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios (Care.com, Angi, BBB) aparecem para Pacolet e quase não há empresas locais; uma página própria de Pacolet com preço inicial, cidades vizinhas e FAQ pode entrar no topo.",
+      "tip": "Nenhuma empresa de limpeza com site próprio aparece; a página de Pacolet tem espaço para subir com conteúdo local, FAQ e avaliações.",
       "error": null
     },
     "pickens-sc": {
