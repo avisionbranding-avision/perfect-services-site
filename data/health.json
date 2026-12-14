@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T09:45:00Z",
+  "checkedAt": "2026-12-14T12:45:00Z",
   "overall": "ok",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "523 páginas geradas"
+      "detail": "525 páginas geradas"
     },
     {
       "id": "links",
@@ -18,19 +18,19 @@
       "id": "posts_json",
       "label": "Artigos",
       "status": "ok",
-      "detail": "648 arquivos de artigos válidos"
+      "detail": "650 arquivos de artigos válidos"
     },
     {
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Rotina de ontem (13/12) publicou às 10:02 UTC"
+      "detail": "Rotina de hoje (14/12) publicou às 10:02 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "2 artigos de ontem (13/12) publicados"
+      "detail": "2 artigos de hoje (14/12) publicados"
     },
     {
       "id": "gbp_posts",
@@ -60,7 +60,7 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "523 páginas no mapa do site, igual ao esperado"
+      "detail": "525 URLs no sitemap, igual ao esperado"
     },
     {
       "id": "gtm",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-14T12:45:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-14T09:45:00Z",
       "overall": "ok",
@@ -369,11 +374,6 @@
     },
     {
       "at": "2026-12-06T03:45:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-12-06T00:45:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
     }
