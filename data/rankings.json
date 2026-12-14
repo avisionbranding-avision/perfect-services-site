@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:45:00Z",
+  "updatedAt": "2026-12-14T21:34:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -446,7 +446,7 @@
     "reidville-sc": {
       "city": "Reidville, SC",
       "query": "house cleaning Reidville SC",
-      "checkedAt": "2026-12-14T00:45:00Z",
+      "checkedAt": "2026-12-14T21:34:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -523,13 +523,13 @@
           "name": "Sparkling and Beyond"
         }
       ],
-      "tip": "Molly Maid ocupa 3 posições com páginas por serviço (apartamento, mudança). Criar na página de Reidville blocos separados para mudança e limpeza profunda, e citar a oferta de orçamento grátis.",
+      "tip": "Molly Maid ocupa 3 das 4 primeiras posições com páginas separadas (apartamento, mudança); a Fresh & Shine é local de Reidville. Criar na página de Reidville blocos de mudança e limpeza profunda e destacar o orçamento grátis.",
       "error": null
     },
     "five-forks-sc": {
       "city": "Five Forks, SC",
       "query": "house cleaning Five Forks SC",
-      "checkedAt": "2026-12-14T00:45:00Z",
+      "checkedAt": "2026-12-14T21:34:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -560,8 +560,8 @@
         },
         {
           "pos": 6,
-          "domain": "foothillsexterior.com",
-          "title": "Soft Washing Five Forks SC"
+          "domain": "palmettohousewashers.com",
+          "title": "Top-Notch Five Forks Pressure Washing"
         },
         {
           "pos": 7,
@@ -601,7 +601,7 @@
           "name": "JC Maid Service"
         }
       ],
-      "tip": "O Groupon mostra faixa de preço ($90-$130 visita básica) e atrai cliques. Mostrar uma faixa de preço inicial e o orçamento grátis no topo da página de Five Forks.",
+      "tip": "O Groupon mostra faixa de preço ($90-$130 visita básica) e atrai cliques. Mostrar faixa de preço inicial e orçamento grátis no topo da página de Five Forks.",
       "error": null
     },
     "inman-sc": {
@@ -1688,7 +1688,7 @@
     "woodruff-sc": {
       "city": "Woodruff, SC",
       "query": "house cleaning Woodruff SC",
-      "checkedAt": "2026-12-14T00:45:00Z",
+      "checkedAt": "2026-12-14T21:34:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1710,7 +1710,7 @@
         {
           "pos": 4,
           "domain": "housekeeper.com",
-          "title": "A Breeze Cleaning Services - Woodruff, SC"
+          "title": "A Breeze Cleaning Services - Housekeeper in Woodruff, SC"
         },
         {
           "pos": 5,
@@ -1750,7 +1750,7 @@
           "name": "Home Glow Cleaning Services"
         }
       ],
-      "tip": "Home Glow publica preços na página ($179 recorrente, $249 limpeza profunda inicial). Na página de Woodruff, destacar limpeza recorrente e profunda com valores a partir de e FAQ local.",
+      "tip": "Só 2 empresas reais aparecem entre diretórios; Home Glow mostra preço ($179 recorrente, $249 limpeza profunda inicial). Na página de Woodruff, destacar limpeza recorrente e profunda com valor a partir de e FAQ local.",
       "error": null
     },
     "powdersville-sc": {
@@ -1829,7 +1829,7 @@
     "tryon-nc": {
       "city": "Tryon, NC",
       "query": "house cleaning Tryon NC",
-      "checkedAt": "2026-12-14T00:45:00Z",
+      "checkedAt": "2026-12-14T21:34:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1871,12 +1871,17 @@
         {
           "pos": 8,
           "domain": "sarashousekeeping.com",
-          "title": "Sara's Housekeeping - Landrum, SC - Tryon, NC"
+          "title": "Cleaning Services - Housekeepers - Landrum, SC - Tryon, NC"
         },
         {
           "pos": 9,
           "domain": "heymaid.com",
           "title": "House Cleaning Services"
+        },
+        {
+          "pos": 10,
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Tryon, NC"
         }
       ],
       "competitors": [
@@ -1894,9 +1899,14 @@
           "pos": 8,
           "domain": "sarashousekeeping.com",
           "name": "Sara's Housekeeping"
+        },
+        {
+          "pos": 10,
+          "domain": "homeglowcleaningservices.com",
+          "name": "Home Glow Cleaning Services"
         }
       ],
-      "tip": "Concorrentes locais aparecem com página própria de Tryon e preços (Home Glow: a partir de $189/$269). Reforçar a página de Tryon com preço inicial, limpeza de mudança e a menção a Landrum e Columbus.",
+      "tip": "Concorrentes locais têm página própria de Tryon; Home Glow mostra preço ($189 recorrente/$269 profunda). Reforçar a página de Tryon com preço inicial, limpeza de mudança e menção a Landrum e Columbus.",
       "error": null
     },
     "piedmont-sc": {
@@ -1964,19 +1974,19 @@
     "pauline-sc": {
       "city": "Pauline, SC",
       "query": "house cleaning Pauline SC",
-      "checkedAt": "2026-12-14T00:45:00Z",
+      "checkedAt": "2026-12-14T21:34:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "local.yahoo.com",
-          "title": "House Cleaning in Pacolet, SC"
+          "title": "House Cleaning in Roebuck, SC"
         },
         {
           "pos": 2,
           "domain": "local.yahoo.com",
-          "title": "House Cleaning in Roebuck, SC"
+          "title": "House Cleaning in Pacolet, SC"
         },
         {
           "pos": 3,
@@ -1985,23 +1995,23 @@
         },
         {
           "pos": 4,
-          "domain": "homeadvisor.com",
-          "title": "Kemuel & Company, LLC Reviews - Pauline, SC"
-        },
-        {
-          "pos": 5,
           "domain": "yelp.com",
           "title": "TOP 10 BEST Home Cleaning in Pauline, SC"
         },
         {
-          "pos": 6,
+          "pos": 5,
           "domain": "homeaglow.com",
           "title": "5-Star Room Cleaning Services in Pauline, SC"
         },
         {
-          "pos": 7,
+          "pos": 6,
           "domain": "care.com",
           "title": "Find THE BEST Housekeepers Near Me in Clinton, SC"
+        },
+        {
+          "pos": 7,
+          "domain": "yelp.com",
+          "title": "TOP 10 BEST Carpet Cleaning in Pauline, SC"
         },
         {
           "pos": 8,
@@ -2011,7 +2021,7 @@
         {
           "pos": 9,
           "domain": "housekeeper.com",
-          "title": "Pauline, SC Housekeeper"
+          "title": "Pauline, SC Housekeeper Professional Cleaning Services"
         },
         {
           "pos": 10,
@@ -2021,9 +2031,9 @@
       ],
       "competitors": [
         {
-          "pos": 4,
-          "domain": "homeadvisor.com",
-          "name": "Kemuel & Company, LLC"
+          "pos": 3,
+          "domain": "homeaglow.com",
+          "name": "Homeaglow"
         },
         {
           "pos": 8,
@@ -2031,7 +2041,7 @@
           "name": "H&M Cleaning Service"
         }
       ],
-      "tip": "Poucos concorrentes reais e resultados fracos (cidades vizinhas). Boa chance: garantir que a página de Pauline cite Spartanburg e Pacolet e mostre avaliações e orçamento grátis.",
+      "tip": "Poucas empresas reais e resultados fracos (cidades vizinhas). Boa chance: garantir que a página de Pauline cite Spartanburg e Pacolet e mostre avaliações e orçamento grátis.",
       "error": null
     },
     "saluda-nc": {
@@ -2483,69 +2493,89 @@
     "flat-rock-nc": {
       "city": "Flat Rock, NC",
       "query": "house cleaning Flat Rock NC",
-      "checkedAt": "2026-12-13T21:35:00Z",
+      "checkedAt": "2026-12-14T21:34:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "Care.com Flat Rock"
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Flat Rock, North Carolina"
         },
         {
           "pos": 2,
-          "domain": "angi.com",
-          "title": "house cleaning"
+          "domain": "yelp.com",
+          "title": "TOP 10 BEST House Cleaning Services in Flat Rock, NC"
         },
         {
           "pos": 3,
-          "domain": "care.com",
-          "title": "housekeeping"
+          "domain": "yelp.com",
+          "title": "THE BEST 10 HOME CLEANING NEAR FLAT ROCK, NC 27043"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "housekeepers p3"
+          "domain": "yelp.com",
+          "title": "TOP 10 BEST Home Cleaning in Flat Rock, NC"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "East Flat Rock"
+          "domain": "housekeeper.com",
+          "title": "Find Cleaners, Housekeepers & Housekeeping Services in Flat Rock"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "housekeeping-services"
+          "domain": "callmyservices.org",
+          "title": "Cleaning Services Flat Rock, NC"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "housekeeping p2"
+          "domain": "laclean4you.com",
+          "title": "Home Cleaning Services in Flat Rock, NC"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "housekeeping-services p2"
+          "domain": "ariscleaningservices.com",
+          "title": "Professional Cleaning Service in Flat Rock, NC"
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "cleaning lady"
+          "domain": "glowwaveservices.com",
+          "title": "House Cleaning in Flat Rock, NC"
         },
         {
           "pos": 10,
-          "domain": "care.com",
-          "title": "housekeepers"
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Flat Rock, NC"
         }
       ],
       "competitors": [
         {
-          "pos": 15,
-          "domain": "homeadvisor.com",
-          "name": "HeyMaid (fora do top 10)"
+          "pos": 1,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
+        },
+        {
+          "pos": 7,
+          "domain": "laclean4you.com",
+          "name": "L&A Cleaning"
+        },
+        {
+          "pos": 8,
+          "domain": "ariscleaningservices.com",
+          "name": "Aris House Cleaning Services"
+        },
+        {
+          "pos": 9,
+          "domain": "glowwaveservices.com",
+          "name": "GlowWave"
+        },
+        {
+          "pos": 10,
+          "domain": "homeglowcleaningservices.com",
+          "name": "Home Glow Cleaning Services"
         }
       ],
-      "tip": "Care.com domina; a HeyMaid (HomeAdvisor) atende Flat Rock com preço fixo antes do serviço. Mostrar na página de Flat Rock orçamento grátis com preço claro e distância curta de Greer.",
+      "tip": "Molly Maid lidera com página própria de Flat Rock e 4 concorrentes locais têm página por cidade; Home Glow mostra preço inicial ($189/$269). Na página de Flat Rock, mostrar orçamento grátis, preço inicial e a distância curta de Greer.",
       "error": null
     },
     "williamston-sc": {
