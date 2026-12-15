@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T10:02:39.165Z",
+ "generatedAt": "2026-12-15T10:02:27.855Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 525,
+  "urls": 527,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": -135,
   "fixedPagesTotal": 531,
-  "posts": 660,
+  "posts": 662,
   "legacyPosts": 10,
-  "queueRemaining": 348,
+  "queueRemaining": 346,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -38,7 +38,7 @@
    "miles": 4,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 10
+   "posts": 11
   },
   {
    "name": "Duncan",
@@ -178,7 +178,7 @@
    "miles": 14,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 10
+   "posts": 11
   },
   {
    "name": "Berea",
@@ -452,6 +452,22 @@
   }
  ],
  "recentPosts": [
+  {
+   "title": "How cleaning affects your Airbnb reviews in Taylors",
+   "slug": "how-cleaning-affects-your-airbnb-reviews-in-taylors",
+   "url": "https://perfectservicespaintingcleaning.com/blog/how-cleaning-affects-your-airbnb-reviews-in-taylors",
+   "city": "Taylors, SC",
+   "service": "Airbnb cleaning",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "How to choose a commercial cleaning company in Simpsonville",
+   "slug": "how-to-choose-a-commercial-cleaning-company-in-simpsonville",
+   "url": "https://perfectservicespaintingcleaning.com/blog/how-to-choose-a-commercial-cleaning-company-in-simpsonville",
+   "city": "Simpsonville, SC",
+   "service": "Office cleaning",
+   "date": "2026-12-15"
+  },
   {
    "title": "How much does a deep cleaning cost in Greenville, SC?",
    "slug": "how-much-does-a-deep-cleaning-cost-in-greenville-sc",
@@ -753,22 +769,6 @@
    "slug": "house-cleaning-for-allergy-sensitive-homes-in-greer",
    "url": "https://perfectservicespaintingcleaning.com/blog/house-cleaning-for-allergy-sensitive-homes-in-greer",
    "city": "Greer, SC",
-   "service": "House cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "House cleaning for large homes in Greer",
-   "slug": "house-cleaning-for-large-homes-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/house-cleaning-for-large-homes-in-greer",
-   "city": "Greer, SC",
-   "service": "House cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "How much does house cleaning cost in Woodruff, SC?",
-   "slug": "how-much-does-house-cleaning-cost-in-woodruff-sc",
-   "url": "https://perfectservicespaintingcleaning.com/blog/how-much-does-house-cleaning-cost-in-woodruff-sc",
-   "city": "Woodruff, SC",
    "service": "House cleaning",
    "date": "2026-12-02"
   }
@@ -1236,6 +1236,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/how-cleaning-affects-your-airbnb-reviews-in-taylors",
+  "https://perfectservicespaintingcleaning.com/blog/how-to-choose-a-commercial-cleaning-company-in-simpsonville",
   "https://perfectservicespaintingcleaning.com/blog/how-much-does-a-deep-cleaning-cost-in-greenville-sc",
   "https://perfectservicespaintingcleaning.com/blog/how-to-get-your-security-deposit-back-in-spartanburg-sc",
   "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-greenville",
@@ -1301,14 +1303,14 @@
  ],
  "nextTopics": [
   {
-   "title": "How to choose a commercial cleaning company in Simpsonville",
-   "city": "Simpsonville, SC",
-   "service": "Commercial & Office Cleaning"
+   "title": "Small-space cleaning tips for Mauldin apartments and condos",
+   "city": "Mauldin, SC",
+   "service": "Apartment & Condo Cleaning"
   },
   {
-   "title": "How cleaning affects your Airbnb reviews in Taylors",
-   "city": "Taylors, SC",
-   "service": "Airbnb & Vacation Rental Cleaning"
+   "title": "How to get your security deposit back in Greenville, SC",
+   "city": "Greenville, SC",
+   "service": "Move-In & Move-Out Cleaning"
   }
  ]
 }
