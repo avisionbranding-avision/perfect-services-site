@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T21:34:00Z",
+  "checkedAt": "2026-12-15T00:40:00Z",
   "overall": "ok",
   "checks": [
     {
@@ -24,19 +24,19 @@
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Rotina de hoje (14/12) publicou às 10:02 UTC"
+      "detail": "Rotina de ontem (14/12) publicou às 10:02 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "2 artigos de hoje (14/12) publicados"
+      "detail": "Ainda sem artigos de hoje (15/12); a rotina roda às 10:00 UTC"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "ok",
-      "detail": "Posts do Google de 14/12 gerados, sem telefone, link ou e-mail no texto"
+      "detail": "Posts do Google de 15/12 gerados, sem telefone, link ou e-mail no texto"
     },
     {
       "id": "greer_queue",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-15T00:40:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-14T21:34:00Z",
       "overall": "ok",
@@ -369,11 +374,6 @@
     },
     {
       "at": "2026-12-06T15:45:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-12-06T12:45:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
     }
