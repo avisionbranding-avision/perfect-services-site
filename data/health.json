@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-16T09:40:00Z",
+  "checkedAt": "2026-12-16T12:40:00Z",
   "overall": "ok",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "527 páginas geradas"
+      "detail": "529 páginas geradas"
     },
     {
       "id": "links",
@@ -18,25 +18,25 @@
       "id": "posts_json",
       "label": "Artigos",
       "status": "ok",
-      "detail": "652 arquivos de artigos válidos"
+      "detail": "654 arquivos de artigos válidos"
     },
     {
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Rotina de ontem (15/12) publicou às 10:02 UTC"
+      "detail": "Rotina de hoje (16/12) publicou às 10:02 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "2 artigos de ontem (15/12), como previsto; hoje ainda não é hora da rotina"
+      "detail": "2 artigos de hoje (16/12), como previsto"
     },
     {
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "ok",
-      "detail": "Posts do Google de 16/12 já existem"
+      "detail": "3 posts do Google de 16/12 existem e sem telefone, e-mail ou link no texto"
     },
     {
       "id": "greer_queue",
@@ -60,7 +60,7 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "527 URLs, igual ao previsto"
+      "detail": "529 endereços no sitemap, igual ao previsto"
     },
     {
       "id": "gtm",
@@ -72,11 +72,16 @@
       "id": "lead_form",
       "label": "Formulário de contato",
       "status": "ok",
-      "detail": "Formulário envia para /api/lead nas páginas de serviço por cidade"
+      "detail": "Formulário envia para /api/lead no build do Cloudflare"
     }
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-16T12:40:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-16T09:40:00Z",
       "overall": "ok",
@@ -371,11 +376,6 @@
       "at": "2026-12-09T00:50:00Z",
       "overall": "error",
       "summary": "Rotina diária de 08/12 não publicou; resto ok"
-    },
-    {
-      "at": "2026-12-08T21:45:00Z",
-      "overall": "error",
-      "summary": "Rotina diária de 08/12 ainda sem artigos; posts do Google de hoje ausentes"
     }
   ]
 }
