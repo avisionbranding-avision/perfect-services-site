@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T10:02:27.855Z",
+ "generatedAt": "2026-12-16T10:02:30.655Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 527,
+  "urls": 529,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": -135,
   "fixedPagesTotal": 531,
-  "posts": 662,
+  "posts": 664,
   "legacyPosts": 10,
-  "queueRemaining": 346,
+  "queueRemaining": 344,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -128,7 +128,7 @@
    "miles": 11,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 11
+   "posts": 12
   },
   {
    "name": "Mauldin",
@@ -138,7 +138,7 @@
    "miles": 12,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 10
+   "posts": 11
   },
   {
    "name": "Travelers Rest",
@@ -453,6 +453,22 @@
  ],
  "recentPosts": [
   {
+   "title": "How to get your security deposit back in Greenville, SC",
+   "slug": "how-to-get-your-security-deposit-back-in-greenville-sc",
+   "url": "https://perfectservicespaintingcleaning.com/blog/how-to-get-your-security-deposit-back-in-greenville-sc",
+   "city": "Greenville, SC",
+   "service": "Move-out cleaning",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Small-space cleaning tips for Mauldin apartments and condos",
+   "slug": "small-space-cleaning-tips-for-mauldin-apartments-and-condos",
+   "url": "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-mauldin-apartments-and-condos",
+   "city": "Mauldin, SC",
+   "service": "Apartment cleaning",
+   "date": "2026-12-16"
+  },
+  {
    "title": "How cleaning affects your Airbnb reviews in Taylors",
    "slug": "how-cleaning-affects-your-airbnb-reviews-in-taylors",
    "url": "https://perfectservicespaintingcleaning.com/blog/how-cleaning-affects-your-airbnb-reviews-in-taylors",
@@ -754,22 +770,6 @@
    "url": "https://perfectservicespaintingcleaning.com/blog/green-cleaning-for-homes-near-sc-14-in-greer",
    "city": "Greer, SC",
    "service": "Green cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Holiday cleaning checklist for Spartanburg hosts",
-   "slug": "holiday-cleaning-checklist-for-spartanburg-hosts",
-   "url": "https://perfectservicespaintingcleaning.com/blog/holiday-cleaning-checklist-for-spartanburg-hosts",
-   "city": "Spartanburg, SC",
-   "service": "One-time cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "House cleaning for allergy-sensitive homes in Greer",
-   "slug": "house-cleaning-for-allergy-sensitive-homes-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/house-cleaning-for-allergy-sensitive-homes-in-greer",
-   "city": "Greer, SC",
-   "service": "House cleaning",
    "date": "2026-12-02"
   }
  ],
@@ -1236,6 +1236,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/how-to-get-your-security-deposit-back-in-greenville-sc",
+  "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-mauldin-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/how-cleaning-affects-your-airbnb-reviews-in-taylors",
   "https://perfectservicespaintingcleaning.com/blog/how-to-choose-a-commercial-cleaning-company-in-simpsonville",
   "https://perfectservicespaintingcleaning.com/blog/how-much-does-a-deep-cleaning-cost-in-greenville-sc",
@@ -1303,14 +1305,14 @@
  ],
  "nextTopics": [
   {
-   "title": "Small-space cleaning tips for Mauldin apartments and condos",
-   "city": "Mauldin, SC",
-   "service": "Apartment & Condo Cleaning"
+   "title": "After the remodel: how to clean up construction dust in your Spartanburg home",
+   "city": "Spartanburg, SC",
+   "service": "Post-Construction Cleaning"
   },
   {
-   "title": "How to get your security deposit back in Greenville, SC",
-   "city": "Greenville, SC",
-   "service": "Move-In & Move-Out Cleaning"
+   "title": "Brazilian cleaners vs. a typical cleaning service in Simpsonville",
+   "city": "Simpsonville, SC",
+   "service": "Brazilian House Cleaning"
   }
  ]
 }
