@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:40:00Z",
+  "updatedAt": "2026-12-17T21:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -347,7 +347,7 @@
     "wade-hampton-sc": {
       "city": "Wade Hampton, SC",
       "query": "house cleaning Wade Hampton SC",
-      "checkedAt": "2026-12-17T00:45:00Z",
+      "checkedAt": "2026-12-17T21:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -359,7 +359,7 @@
         {
           "pos": 2,
           "domain": "yelp.com",
-          "title": "THE BEST 10 HOME CLEANING IN WADE HAMPTON BLVD, SC"
+          "title": "THE BEST 10 HOME CLEANING IN WADE HAMPTON BLVD, SC - Yelp"
         },
         {
           "pos": 3,
@@ -373,38 +373,22 @@
         },
         {
           "pos": 5,
-          "domain": "en.wikipedia.org",
-          "title": "Wade Hampton Hicks House"
-        },
-        {
-          "pos": 6,
           "domain": "cleanquotenow.com",
           "title": "House Cleaning in Wade Hampton, SC"
         },
         {
-          "pos": 7,
-          "domain": "en.wikipedia.org",
-          "title": "Hampton–Preston House"
-        },
-        {
-          "pos": 8,
+          "pos": 6,
           "domain": "homepro-usa.com",
           "title": "House Cleaning Services in Wade Hampton, SC"
         },
         {
-          "pos": 9,
-          "domain": "olivacleaningservices.com",
-          "title": "House Cleaning in Wade Hampton, SC"
+          "pos": 7,
+          "domain": "hellocleaners.us",
+          "title": "Pressure Washing in Wade Hampton, SC"
         }
       ],
-      "competitors": [
-        {
-          "pos": 9,
-          "domain": "olivacleaningservices.com",
-          "name": "Oliva Cleaning Services"
-        }
-      ],
-      "tip": "Yelp domina e os resultados misturam locais com o mesmo nome; deixar claro \"Wade Hampton (Greenville County)\" no título e H1 da página, com faixa de preço e reserva rápida, como os concorrentes anunciam.",
+      "competitors": [],
+      "tip": "O topo é dominado por Yelp e sites de cotação; nenhuma empresa local de limpeza aparece. Deixar claro na página de Wade Hampton (Greenville County) o orçamento grátis em casa, os serviços e a distância de Greer para ocupar a lacuna.",
       "error": null
     },
     "wellford-sc": {
@@ -915,7 +899,7 @@
     "travelers-rest-sc": {
       "city": "Travelers Rest, SC",
       "query": "house cleaning Travelers Rest SC",
-      "checkedAt": "2026-12-17T00:45:00Z",
+      "checkedAt": "2026-12-17T21:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -927,7 +911,7 @@
         {
           "pos": 2,
           "domain": "mollymaid.com",
-          "title": "House Cleaning Services in Travelers Rest, South Carolina"
+          "title": "House Cleaning Services in Travelers Rest, SC"
         },
         {
           "pos": 3,
@@ -956,13 +940,13 @@
         },
         {
           "pos": 8,
-          "domain": "busybeezcleaning.com",
-          "title": "House Cleaning Services in Travelers Rest, SC"
+          "domain": "kaservicesandmore.com",
+          "title": "Basic Cleaning in Travelers Rest, SC"
         },
         {
           "pos": 9,
-          "domain": "kaservicesandmore.com",
-          "title": "Basic Cleaning in Travelers Rest, SC"
+          "domain": "busybeezcleaning.com",
+          "title": "Cleaning Services Greenville SC"
         },
         {
           "pos": 10,
@@ -979,20 +963,25 @@
         {
           "pos": 7,
           "domain": "gototalcarecleaning.com",
-          "name": "TotalCare Cleaning"
+          "name": "TotalCare"
         },
         {
           "pos": 8,
+          "domain": "kaservicesandmore.com",
+          "name": "K&A Services and More"
+        },
+        {
+          "pos": 9,
           "domain": "busybeezcleaning.com",
           "name": "Busy Beez Cleaning"
         },
         {
-          "pos": 9,
-          "domain": "kaservicesandmore.com",
-          "name": "K&A Services and More"
+          "pos": 10,
+          "domain": "spotlessmagicworld.com",
+          "name": "Spotless Magic World"
         }
       ],
-      "tip": "A TotalCare mostra preço por visita na página e a K&A oferece orçamento grátis; mostrar na página de Travelers Rest o preço de referência, orçamento grátis e avaliações do Google.",
+      "tip": "TotalCare mostra preço inicial e a K&A lista frequências (semanal, quinzenal, mensal). Na página de Travelers Rest, mostrar as opções de frequência, orçamento grátis em casa e a nota 5,0 do Google para competir.",
       "error": null
     },
     "campobello-sc": {
@@ -1071,7 +1060,7 @@
     "moore-sc": {
       "city": "Moore, SC",
       "query": "house cleaning Moore SC",
-      "checkedAt": "2026-12-17T00:45:00Z",
+      "checkedAt": "2026-12-17T21:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1083,7 +1072,7 @@
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "House Cleaning Services in Moore, SC - Hire Local House Cleaners"
+          "title": "House Cleaning Services in Moore, SC"
         },
         {
           "pos": 3,
@@ -1130,7 +1119,7 @@
         {
           "pos": 5,
           "domain": "castle-keepers.com",
-          "name": "Castle Keepers House Cleaning"
+          "name": "Castle Keepers"
         },
         {
           "pos": 6,
@@ -1141,9 +1130,14 @@
           "pos": 7,
           "domain": "abidesc.com",
           "name": "Abide Home & Co."
+        },
+        {
+          "pos": 9,
+          "domain": "squeakycleany.com",
+          "name": "Squeaky Cleany"
         }
       ],
-      "tip": "Abide Home & Co. mostra preços a partir de na página e a Castle Keepers destaca produtos não tóxicos e anos de mercado; mostrar na página de Moore preços de referência e o diferencial de limpeza ecológica.",
+      "tip": "Abide Home & Co. mostra preço inicial e Castle Keepers destaca produtos verdes e tempo de mercado. Na página de Moore, destacar orçamento grátis, produtos que levamos, equipe local de Greer e perguntas frequentes.",
       "error": null
     },
     "simpsonville-sc": {
@@ -1217,7 +1211,7 @@
     "berea-sc": {
       "city": "Berea, SC",
       "query": "house cleaning Berea SC",
-      "checkedAt": "2026-12-17T00:45:00Z",
+      "checkedAt": "2026-12-17T21:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1265,6 +1259,11 @@
           "pos": 9,
           "domain": "miriancleaningservices.com",
           "title": "House Cleaning in Berea, SC"
+        },
+        {
+          "pos": 10,
+          "domain": "miriancleaningservices.com",
+          "title": "Deep Cleaning in Berea, SC"
         }
       ],
       "competitors": [
@@ -1284,13 +1283,13 @@
           "name": "Mirian Cleaning Services"
         }
       ],
-      "tip": "A Green Cleanville tem páginas separadas por serviço (recorrente, profunda) para Berea; garantir que nossa página de Berea tenha links para serviço recorrente e limpeza profunda e destaque produtos ecológicos.",
+      "tip": "Concorrentes pequenos ocupam as posições 6 a 10 com uma página por serviço e cidade. Berea está a poucos minutos de Greer: reforçar a página de Berea com serviços separados (recorrente, profunda) e orçamento grátis em casa.",
       "error": null
     },
     "parker-sc": {
       "city": "Parker, SC",
       "query": "house cleaning Parker SC",
-      "checkedAt": "2026-12-17T00:45:00Z",
+      "checkedAt": "2026-12-17T21:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1302,7 +1301,7 @@
         {
           "pos": 2,
           "domain": "yelp.com",
-          "title": "QB&WILL'S CLEANING CREW - Yelp"
+          "title": "QB&WILL'S CLEANING CREW - Parker, South Carolina - Yelp"
         },
         {
           "pos": 3,
@@ -1347,17 +1346,12 @@
       ],
       "competitors": [
         {
-          "pos": 2,
-          "domain": "yelp.com",
-          "name": "QB&Will's Cleaning Crew"
-        },
-        {
           "pos": 9,
           "domain": "esteemedcleaners.com",
           "name": "Esteemed Cleaners"
         }
       ],
-      "tip": "Poucos concorrentes reais em Parker (resultados mistos com lavagem de pressão e Parker, CO); espaço para ranquear com uma página forte de Parker que cite Greenville County e serviços de limpeza interna.",
+      "tip": "Quase não há empresa local de limpeza para Parker, SC (aparecem Parker, Colorado, lavagem de pressão e Yelp). Oportunidade: página de Parker com 'Parker, South Carolina', orçamento grátis e serviços para ganhar o topo.",
       "error": null
     },
     "gantt-sc": {
@@ -2855,7 +2849,7 @@
     "liberty-sc": {
       "city": "Liberty, SC",
       "query": "house cleaning Liberty SC",
-      "checkedAt": "2026-12-16T21:40:00Z",
+      "checkedAt": "2026-12-17T21:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2907,17 +2901,12 @@
       ],
       "competitors": [
         {
-          "pos": 5,
-          "domain": "michaelssupremecleanservices.gosite.com",
-          "name": "Michael's Supreme Clean Services"
-        },
-        {
           "pos": 8,
           "domain": "cleanspacecleaning.co",
           "name": "CleanSpace Cleaning"
         }
       ],
-      "tip": "Só diretórios e poucas empresas locais aparecem; a página de Liberty pode ganhar com um bloco de preço inicial e perguntas frequentes locais, já que CleanSpace é a única empresa com página própria para a cidade.",
+      "tip": "Só diretórios e uma empresa local (CleanSpace, na 8ª posição) aparecem. Reforçar a página de Liberty com orçamento grátis em casa, serviços listados (rotina, profunda, mudança, Airbnb) e perguntas frequentes para subir acima dos diretórios.",
       "error": null
     },
     "hendersonville-nc": {

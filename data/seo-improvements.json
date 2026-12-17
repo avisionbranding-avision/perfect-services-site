@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T18:40:00Z",
-  "now": "Revisei as dicas de 6 cidades (Pickens, Taylors, Mauldin, Campobello, Columbus, Easley); build, links, GTM e formulário ok; nenhuma melhoria automática aberta.",
+  "updatedAt": "2026-12-17T21:40:00Z",
+  "now": "Revisei as dicas de 6 cidades (Liberty, Wade Hampton, Travelers Rest, Moore, Berea, Parker), 656 artigos (título, descrição, links, tamanho e frases proibidas) e 3 diretórios; nenhum problema novo nos artigos.",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -1373,6 +1373,20 @@
       "foundAt": "2026-12-17",
       "doneAt": "2026-12-17",
       "result": "Novo título: After a Remodel: Clean Construction Dust in Spartanburg (vai ao ar no deploy das 7h)."
+    },
+    {
+      "id": "seo-moore-precos-2026-12-17",
+      "title": "Página de Moore: mostrar orçamento grátis, produtos que levamos e perguntas frequentes",
+      "area": "local",
+      "owner": "claude",
+      "status": "aberta",
+      "priority": 3,
+      "page": "https://perfectservicespaintingcleaning.com/areas/moore-sc/",
+      "why": "Na busca de Moore, Abide Home & Co. mostra preço inicial e Castle Keepers destaca produtos verdes e anos de mercado; nossa página não aparece.",
+      "action": "Bloco com orçamento grátis em casa, produtos que a equipe leva, serviços e 4 perguntas frequentes sobre Moore.",
+      "foundAt": "2026-12-17",
+      "doneAt": null,
+      "result": null
     }
   ]
 }
