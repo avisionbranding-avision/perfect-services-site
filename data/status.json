@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T10:02:30.655Z",
+ "generatedAt": "2026-12-17T10:02:24.407Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 529,
+  "urls": 531,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": -135,
   "fixedPagesTotal": 531,
-  "posts": 664,
+  "posts": 666,
   "legacyPosts": 10,
-  "queueRemaining": 344,
+  "queueRemaining": 342,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -178,7 +178,7 @@
    "miles": 14,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 11
+   "posts": 12
   },
   {
    "name": "Berea",
@@ -258,7 +258,7 @@
    "miles": 17,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 11
+   "posts": 12
   },
   {
    "name": "Fountain Inn",
@@ -452,6 +452,22 @@
   }
  ],
  "recentPosts": [
+  {
+   "title": "After the remodel: how to clean up construction dust in your Spartanburg home",
+   "slug": "after-the-remodel-how-to-clean-up-construction-dust-in-your-spartanburg-home",
+   "url": "https://perfectservicespaintingcleaning.com/blog/after-the-remodel-how-to-clean-up-construction-dust-in-your-spartanburg-home",
+   "city": "Spartanburg, SC",
+   "service": "Post-construction cleaning",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Brazilian cleaners vs. a typical cleaning service in Simpsonville",
+   "slug": "brazilian-cleaners-vs-a-typical-cleaning-service-in-simpsonville",
+   "url": "https://perfectservicespaintingcleaning.com/blog/brazilian-cleaners-vs-a-typical-cleaning-service-in-simpsonville",
+   "city": "Simpsonville, SC",
+   "service": "Brazilian cleaning",
+   "date": "2026-12-17"
+  },
   {
    "title": "How to get your security deposit back in Greenville, SC",
    "slug": "how-to-get-your-security-deposit-back-in-greenville-sc",
@@ -754,22 +770,6 @@
    "url": "https://perfectservicespaintingcleaning.com/blog/deep-cleaning-vs-regular-cleaning-in-powdersville-what-is-the-difference",
    "city": "Powdersville, SC",
    "service": "Deep cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Green cleaning for allergy-sensitive homes in Greer",
-   "slug": "green-cleaning-for-allergy-sensitive-homes-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/green-cleaning-for-allergy-sensitive-homes-in-greer",
-   "city": "Greer, SC",
-   "service": "Green cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Green cleaning for homes near SC-14 in Greer",
-   "slug": "green-cleaning-for-homes-near-sc-14-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/green-cleaning-for-homes-near-sc-14-in-greer",
-   "city": "Greer, SC",
-   "service": "Green cleaning",
    "date": "2026-12-02"
   }
  ],
@@ -1236,6 +1236,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/after-the-remodel-how-to-clean-up-construction-dust-in-your-spartanburg-home",
+  "https://perfectservicespaintingcleaning.com/blog/brazilian-cleaners-vs-a-typical-cleaning-service-in-simpsonville",
   "https://perfectservicespaintingcleaning.com/blog/how-to-get-your-security-deposit-back-in-greenville-sc",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-mauldin-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/how-cleaning-affects-your-airbnb-reviews-in-taylors",
@@ -1305,14 +1307,14 @@
  ],
  "nextTopics": [
   {
-   "title": "After the remodel: how to clean up construction dust in your Spartanburg home",
-   "city": "Spartanburg, SC",
-   "service": "Post-Construction Cleaning"
+   "title": "Small-space cleaning tips for Taylors apartments and condos",
+   "city": "Taylors, SC",
+   "service": "Apartment & Condo Cleaning"
   },
   {
-   "title": "Brazilian cleaners vs. a typical cleaning service in Simpsonville",
-   "city": "Simpsonville, SC",
-   "service": "Brazilian House Cleaning"
+   "title": "After-party cleaning in Mauldin: what to do the next morning",
+   "city": "Mauldin, SC",
+   "service": "One-Time House Cleaning"
   }
  ]
 }
