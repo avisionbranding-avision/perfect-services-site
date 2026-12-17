@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T09:40:00Z",
-  "now": "Revisei as dicas de 6 cidades (Pelzer, Greer, Duncan, Lyman, Spartanburg, Cowpens), build, links, GTM e formulário: sem erros; nenhum item automático aberto.",
+  "updatedAt": "2026-12-17T12:40:00Z",
+  "now": "Revisei títulos e descrições dos 666 artigos e as dicas de 6 cidades (Chesnee, Five Forks, Woodruff, Tryon, Pauline, Flat Rock); 1 melhoria aplicada.",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -1359,6 +1359,20 @@
       "foundAt": "2026-12-10",
       "doneAt": "2026-12-10T21:50:00Z",
       "result": "Título passou de 74 para 65 caracteres; vale no deploy das 7h."
+    },
+    {
+      "id": "seo-titulo-spartanburg-remodel-2026-12-17",
+      "title": "Encurtar o título do artigo sobre poeira de obra em Spartanburg (77 → 55 caracteres)",
+      "area": "conteudo",
+      "owner": "auto",
+      "status": "feita",
+      "priority": 3,
+      "page": "https://perfectservicespaintingcleaning.com/blog/after-the-remodel-how-to-clean-up-construction-dust-in-your-spartanburg-home.html",
+      "why": "Título com 77 caracteres é cortado no Google.",
+      "action": "Título reduzido para até 60 caracteres, mantendo cidade e tema.",
+      "foundAt": "2026-12-17",
+      "doneAt": "2026-12-17",
+      "result": "Novo título: After a Remodel: Clean Construction Dust in Spartanburg (vai ao ar no deploy das 7h)."
     }
   ]
 }

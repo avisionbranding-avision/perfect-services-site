@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:40:00Z",
+  "updatedAt": "2026-12-17T12:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -634,24 +634,24 @@
     "five-forks-sc": {
       "city": "Five Forks, SC",
       "query": "house cleaning Five Forks SC",
-      "checkedAt": "2026-12-16T15:40:00Z",
+      "checkedAt": "2026-12-17T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "house cleaning (Angi, Fork SC)"
+          "title": "house cleaning - Angi Fork SC"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "cleaning (Angi, Fork SC)"
+          "title": "cleaning - Angi Fork SC"
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "maid service (BBB, Fork SC)"
+          "title": "BBB maid service Fork SC"
         },
         {
           "pos": 4,
@@ -660,37 +660,12 @@
         },
         {
           "pos": 5,
-          "domain": "bbb.org",
-          "title": "house cleaning (BBB, Five Points)"
-        },
-        {
-          "pos": 6,
-          "domain": "angi.com",
-          "title": "house cleaning Conestee"
-        },
-        {
-          "pos": 7,
-          "domain": "angi.com",
-          "title": "house cleaning Fairforest"
-        },
-        {
-          "pos": 8,
-          "domain": "angi.com",
-          "title": "house cleaning Six Mile"
-        },
-        {
-          "pos": 9,
-          "domain": "maids.com",
-          "title": "House Cleaning Services in South Carolina"
-        },
-        {
-          "pos": 10,
-          "domain": "angi.com",
-          "title": "A Little House Cleaning Service"
+          "domain": "thumbtack.com",
+          "title": "House cleaners Greenville - Thumbtack"
         }
       ],
       "competitors": [],
-      "tip": "Nenhuma empresa de limpeza de Five Forks aparece; a busca traz outras cidades. A página de Five Forks pode citar Simpsonville, Greenville e Mauldin e mostrar preço inicial para ocupar o espaço vazio.",
+      "tip": "Nenhuma empresa local de limpeza aparece para Five Forks, só diretórios. Destacar na página de Five Forks o tempo de deslocamento desde Greer e o orçamento grátis.",
       "error": null
     },
     "inman-sc": {
@@ -1901,63 +1876,38 @@
     "woodruff-sc": {
       "city": "Woodruff, SC",
       "query": "house cleaning Woodruff SC",
-      "checkedAt": "2026-12-16T15:40:00Z",
+      "checkedAt": "2026-12-17T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com house cleaning Woodruff SC"
+          "title": "Care.com house cleaning Woodruff"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "house cleaning (Angi Woodruff)"
+          "title": "house cleaning - Angi Woodruff"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "housekeeping Woodruff SC page 2"
+          "title": "Care.com housekeeping Woodruff"
         },
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "Cleaning one time service Woodruff SC"
+          "title": "Cleaning one time service Woodruff"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "cleaning lady Woodruff SC"
-        },
-        {
-          "pos": 6,
-          "domain": "care.com",
-          "title": "housekeeping Woodruff SC"
-        },
-        {
-          "pos": 7,
-          "domain": "match.angi.com",
-          "title": "SDcontracting (Angi)"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "housekeeping Woodruff SC page 3"
-        },
-        {
-          "pos": 9,
-          "domain": "angi.com",
-          "title": "cleaning (Angi Woodruff)"
-        },
-        {
-          "pos": 10,
           "domain": "homeadvisor.com",
-          "title": "Cleaning one time service Woodruff SC"
+          "title": "Maid Service Woodruff"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios dominam o topo (Care.com, Angi, HomeAdvisor); destacar nota do Google, preço inicial e FAQ na página de Woodruff e citar Spartanburg e Reidville.",
+      "tip": "Topo dominado por Care.com, Angi e HomeAdvisor, que mostram preço por hora e nota. Colocar na página de Woodruff uma faixa de preço e as avaliações do Google.",
       "error": null
     },
     "powdersville-sc": {
@@ -2031,63 +1981,33 @@
     "tryon-nc": {
       "city": "Tryon, NC",
       "query": "house cleaning Tryon NC",
-      "checkedAt": "2026-12-16T15:40:00Z",
+      "checkedAt": "2026-12-17T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "house cleaning (Angi Tryon NC)"
+          "title": "house cleaning - Angi Tryon"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Housekeepers Tryon NC"
+          "title": "Care.com housekeepers Tryon"
         },
         {
           "pos": 3,
-          "domain": "angi.com",
-          "title": "cleaning (Angi Tryon NC)"
+          "domain": "care.com",
+          "title": "Care.com cleaning lady Tryon"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Housekeepers Tryon NC page 2"
-        },
-        {
-          "pos": 5,
-          "domain": "care.com",
-          "title": "Cleaning lady Tryon NC"
-        },
-        {
-          "pos": 6,
-          "domain": "care.com",
-          "title": "Housekeepers Tryon NC"
-        },
-        {
-          "pos": 7,
           "domain": "bbb.org",
-          "title": "maid service (BBB Tryon NC)"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Housekeepers Tryon NC page 3"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Cleaning lady Tryon NC page 2"
-        },
-        {
-          "pos": 10,
-          "domain": "bbb.org",
-          "title": "cleaning services (BBB Tryon NC)"
+          "title": "BBB maid service Tryon"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios no topo (Angi, Care.com, BBB); a página de Tryon pode mostrar preço inicial, avaliações do Google e citar Landrum e Columbus para competir.",
+      "tip": "Só diretórios no topo (Angi, Care.com, BBB). Incluir na página de Tryon a nota do Google e a cobertura de NC para competir com os perfis do BBB.",
       "error": null
     },
     "piedmont-sc": {
@@ -2155,63 +2075,38 @@
     "pauline-sc": {
       "city": "Pauline, SC",
       "query": "house cleaning Pauline SC",
-      "checkedAt": "2026-12-16T15:40:00Z",
+      "checkedAt": "2026-12-17T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "house cleaning (Angi Pauline SC)"
+          "title": "house cleaning - Angi Pauline"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "cleaning (Angi Pauline SC)"
+          "title": "cleaning - Angi Pauline"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Housekeeping Pauline SC"
+          "title": "Care.com housekeeping Pauline"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Housekeepers Pauline SC"
+          "domain": "bbb.org",
+          "title": "BBB janitor Pauline"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Housekeeping Pauline SC page 2"
-        },
-        {
-          "pos": 6,
-          "domain": "care.com",
-          "title": "Cleaning lady Pauline SC"
-        },
-        {
-          "pos": 7,
-          "domain": "care.com",
-          "title": "Housekeepers Pauline SC page 0"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Housekeepers Pauline SC page 2"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Housekeepers Pauline SC page 3"
-        },
-        {
-          "pos": 10,
-          "domain": "bbb.org",
-          "title": "janitor (BBB Pauline SC)"
+          "domain": "instaservice.com",
+          "title": "Cleaning Services Pauline"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios no topo (Angi, Care.com, BBB); reforçar a página de Pauline com preço inicial, FAQ e citação de Spartanburg e Inman.",
+      "tip": "Nenhuma empresa local no topo; só diretórios. Fortalecer a página de Pauline com FAQ de preço e links para os serviços de Spartanburg.",
       "error": null
     },
     "saluda-nc": {
@@ -2680,131 +2575,81 @@
     "chesnee-sc": {
       "city": "Chesnee, SC",
       "query": "house cleaning Chesnee SC",
-      "checkedAt": "2026-12-16T12:40:00Z",
+      "checkedAt": "2026-12-17T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "house cleaning (Chesnee)"
+          "title": "house cleaning - Angi Chesnee"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "House cleaning in Chesnee, SC"
+          "title": "Care.com house cleaning Chesnee"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Housekeeping in Chesnee, SC"
+          "title": "Care.com housekeeping Chesnee"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Housekeeping in Chesnee, SC (página 2)"
+          "domain": "angi.com",
+          "title": "cleaning - Angi Chesnee"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Cleaning lady in Chesnee, SC"
+          "title": "Care.com cleaning lady Chesnee"
         },
         {
           "pos": 6,
-          "domain": "angi.com",
-          "title": "Cleaning (Chesnee)"
-        },
-        {
-          "pos": 7,
-          "domain": "care.com",
-          "title": "Housekeepers in Chesnee, SC"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Housekeepers in Chesnee, SC (página 3)"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Move-out cleaning services in Chesnee, SC"
-        },
-        {
-          "pos": 10,
-          "domain": "angi.com",
-          "title": "Couch cleaning services (Chesnee)"
+          "domain": "bbb.org",
+          "title": "BBB Chesnee blind cleaning"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios no topo, sem empresa local; página de Chesnee com preço inicial, FAQ e serviços de mudança pode ocupar esse espaço.",
+      "tip": "Só diretórios (Angi, Care.com) aparecem; nenhuma empresa local no topo. Reforçar a página de Chesnee com serviços, FAQ e avaliações do Google para ser a primeira empresa local.",
       "error": null
     },
     "flat-rock-nc": {
       "city": "Flat Rock, NC",
       "query": "house cleaning Flat Rock NC",
-      "checkedAt": "2026-12-16T15:40:00Z",
+      "checkedAt": "2026-12-17T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com house cleaning Flat Rock NC"
+          "title": "Care.com house cleaning Flat Rock"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "house cleaning (Angi Flat Rock NC)"
+          "title": "house cleaning - Angi Flat Rock"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Housekeeping Flat Rock NC"
+          "title": "Care.com housekeeping Flat Rock"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "House cleaning East Flat Rock NC"
-        },
-        {
-          "pos": 5,
-          "domain": "care.com",
-          "title": "Housekeeping services Flat Rock NC"
-        },
-        {
-          "pos": 6,
-          "domain": "care.com",
-          "title": "Housekeepers Flat Rock NC page 3"
-        },
-        {
-          "pos": 7,
-          "domain": "care.com",
-          "title": "Housekeeping Flat Rock NC page 2"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Housekeeping services Flat Rock NC page 2"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Cleaning lady Flat Rock NC"
-        },
-        {
-          "pos": 10,
-          "domain": "care.com",
-          "title": "Housekeepers Flat Rock NC"
+          "domain": "homeadvisor.com",
+          "title": "HeyMaid - HomeAdvisor"
         }
       ],
       "competitors": [
         {
-          "pos": null,
+          "pos": 4,
           "domain": "homeadvisor.com",
-          "name": "HeyMaid"
+          "name": "HeyMaid (Tryon, Flat Rock, Hendersonville; preço fechado antes do serviço)"
         }
       ],
-      "tip": "Diretórios dominam o topo; os resultados citam SunRiver Maids e HeyMaid como empresas locais. Mostrar preço inicial, FAQ e avaliações na página de Flat Rock e citar Hendersonville.",
+      "tip": "A HeyMaid promete preço fechado antes do serviço. Destacar na página de Flat Rock o orçamento grátis com preço fechado e a cobertura de Hendersonville/Tryon.",
       "error": null
     },
     "williamston-sc": {

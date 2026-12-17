@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T09:40:00Z",
+  "checkedAt": "2026-12-17T12:40:00Z",
   "overall": "ok",
   "checks": [
     {
@@ -24,13 +24,13 @@
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Rotina de ontem (16/12) publicou às 10:02 UTC"
+      "detail": "Rotina de hoje (17/12) publicou às 10:02 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "Rotina de hoje ainda não rodou (roda às 10:00 UTC); ontem 2 artigos, como previsto"
+      "detail": "2 artigos de hoje, como previsto"
     },
     {
       "id": "gbp_posts",
@@ -75,8 +75,15 @@
       "detail": "Formulário envia para /api/lead no build do Cloudflare"
     }
   ],
-  "fixes": [],
+  "fixes": [
+    "Título do artigo sobre poeira de obra em Spartanburg encurtado para 55 caracteres"
+  ],
   "history": [
+    {
+      "at": "2026-12-17T12:40:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo; 1 título corrigido"
+    },
     {
       "at": "2026-12-17T09:40:00Z",
       "overall": "ok",
@@ -369,11 +376,6 @@
     },
     {
       "at": "2026-12-10T03:45:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-12-10T00:39:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
     }
