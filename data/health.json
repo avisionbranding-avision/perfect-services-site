@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T03:40:00Z",
+  "checkedAt": "2026-12-17T06:40:00Z",
   "overall": "ok",
   "checks": [
     {
@@ -36,7 +36,7 @@
       "id": "gbp_posts",
       "label": "Posts do Google Meu Negócio",
       "status": "ok",
-      "detail": "3 posts do Google de 16/12 existem e sem telefone, e-mail ou link no texto"
+      "detail": "Posts do Google de hoje e dos próximos dias existem; sem telefone, e-mail ou link no texto"
     },
     {
       "id": "greer_queue",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-17T06:40:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-17T03:40:00Z",
       "overall": "ok",
@@ -369,11 +374,6 @@
     },
     {
       "at": "2026-12-09T21:50:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-12-09T18:50:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
     }
