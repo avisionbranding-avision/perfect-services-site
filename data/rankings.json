@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:40:00Z",
+  "updatedAt": "2026-12-17T18:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -93,7 +93,7 @@
     "taylors-sc": {
       "city": "Taylors, SC",
       "query": "house cleaning Taylors SC",
-      "checkedAt": "2026-12-16T21:40:00Z",
+      "checkedAt": "2026-12-17T18:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -175,7 +175,7 @@
           "name": "Blessed Maid Cleaning"
         }
       ],
-      "tip": "Concorrentes mostram preço inicial (TotalCare, Home Glow) e foco em produtos seguros para crianças e pets (Castle Keepers); destacar preço a partir de e limpeza segura na página de Taylors.",
+      "tip": "TotalCare e Home Glow mostram preço inicial e seguro na página; destacar na página de Taylors preço a partir de, orçamento grátis e a limpeza brasileira como diferencial.",
       "error": null
     },
     "duncan-sc": {
@@ -827,7 +827,7 @@
     "mauldin-sc": {
       "city": "Mauldin, SC",
       "query": "house cleaning Mauldin SC",
-      "checkedAt": "2026-12-16T21:40:00Z",
+      "checkedAt": "2026-12-17T18:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -848,18 +848,18 @@
         },
         {
           "pos": 4,
-          "domain": "mollymaid.com",
-          "title": "Apartment and Condo Cleaning Services in Mauldin, SC"
-        },
-        {
-          "pos": 5,
           "domain": "busybeezcleaning.com",
           "title": "House Cleaning Services in Mauldin, SC"
         },
         {
-          "pos": 6,
+          "pos": 5,
           "domain": "en.wikipedia.org",
           "title": "Mauldin House"
+        },
+        {
+          "pos": 6,
+          "domain": "thehomeservicescompany.com",
+          "title": "House Cleaning in Mauldin, SC — Home Services Co"
         },
         {
           "pos": 7,
@@ -868,8 +868,8 @@
         },
         {
           "pos": 8,
-          "domain": "thehomeservicescompany.com",
-          "title": "House Cleaning in Mauldin, SC — Home Services Co"
+          "domain": "en.wikipedia.org",
+          "title": "Hagood-Mauldin House"
         },
         {
           "pos": 9,
@@ -878,8 +878,8 @@
         },
         {
           "pos": 10,
-          "domain": "en.wikipedia.org",
-          "title": "Hagood-Mauldin House"
+          "domain": "spotlessmagicworld.com",
+          "title": "Cleaning Services in Mauldin, SC"
         }
       ],
       "competitors": [
@@ -889,22 +889,27 @@
           "name": "Molly Maid"
         },
         {
-          "pos": 5,
+          "pos": 4,
           "domain": "busybeezcleaning.com",
           "name": "Busy Beez Cleaning"
         },
         {
           "pos": 7,
           "domain": "mymopps.com",
-          "name": "MyMopps"
+          "name": "MOPPS Cleaning Company"
         },
         {
           "pos": 9,
           "domain": "upstatedreamcleaners.com",
           "name": "Upstate Dream Clean"
+        },
+        {
+          "pos": 10,
+          "domain": "spotlessmagicworld.com",
+          "name": "Spotless Magic World"
         }
       ],
-      "tip": "Molly Maid tem páginas separadas para casa e para apartamento/condomínio; criar um bloco de limpeza de apartamento e condomínio na página de Mauldin e listar tipos de serviço (profunda, mudança, Airbnb) como a Upstate Dream Clean.",
+      "tip": "Upstate Dream Clean destaca telefone de orçamento grátis; na página de Mauldin colocar o telefone (864) 399-5168, orçamento grátis e lista de serviços logo no topo.",
       "error": null
     },
     "travelers-rest-sc": {
@@ -993,7 +998,7 @@
     "campobello-sc": {
       "city": "Campobello, SC",
       "query": "house cleaning Campobello SC",
-      "checkedAt": "2026-12-16T21:40:00Z",
+      "checkedAt": "2026-12-17T18:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1004,8 +1009,8 @@
         },
         {
           "pos": 2,
-          "domain": "local.yahoo.com",
-          "title": "House Cleaning in Pacolet, SC"
+          "domain": "homeadvisor.com",
+          "title": "Top-Rated Cleaning & Maid Services Experts in Campobello, SC"
         },
         {
           "pos": 3,
@@ -1014,33 +1019,33 @@
         },
         {
           "pos": 4,
-          "domain": "homeadvisor.com",
-          "title": "Top-Rated Cleaning & Maid Servicess Experts in Campobello, SC"
-        },
-        {
-          "pos": 5,
           "domain": "homeaglow.com",
           "title": "Homeaglow House Cleaning Services - Campobello"
         },
         {
-          "pos": 6,
+          "pos": 5,
           "domain": "homeaglow.com",
           "title": "Housekeeping Services in Campobello, SC"
         },
         {
-          "pos": 7,
+          "pos": 6,
           "domain": "yelp.com",
           "title": "THE BEST 10 HOME CLEANING IN CAMPOBELLO, SC 29322"
         },
         {
-          "pos": 8,
+          "pos": 7,
           "domain": "yelp.com",
           "title": "TOP 10 BEST Home Cleaning near Campobello, SC"
         },
         {
-          "pos": 9,
+          "pos": 8,
           "domain": "homeaglow.com",
           "title": "Deep Cleaning Services in Campobello, SC"
+        },
+        {
+          "pos": 9,
+          "domain": "homeaglow.com",
+          "title": "Homeaglow Apartment Cleaning Services - Campobello"
         },
         {
           "pos": 10,
@@ -1048,8 +1053,19 @@
           "title": "Campobello Fire and Water Damage Restoration and Cleaning Services"
         }
       ],
-      "competitors": [],
-      "tip": "Nenhuma empresa local com site próprio aparece, só diretórios; página de Campobello com preço, avaliações do Google e perguntas locais tem boa chance de entrar no topo.",
+      "competitors": [
+        {
+          "pos": 4,
+          "domain": "homeaglow.com",
+          "name": "Homeaglow"
+        },
+        {
+          "pos": 10,
+          "domain": "servpro.com",
+          "name": "SERVPRO"
+        }
+      ],
+      "tip": "Só diretórios e plataformas no topo, sem empresa local de limpeza residencial; a página de Campobello pode disputar com preço inicial, orçamento grátis e a nota do Google.",
       "error": null
     },
     "moore-sc": {
@@ -2160,7 +2176,7 @@
     "columbus-nc": {
       "city": "Columbus, NC",
       "query": "house cleaning Columbus NC",
-      "checkedAt": "2026-12-16T21:40:00Z",
+      "checkedAt": "2026-12-17T18:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2177,70 +2193,80 @@
         {
           "pos": 3,
           "domain": "yelp.com",
-          "title": "THE BEST 10 HOME CLEANING NEAR COLUMBUS, NC"
+          "title": "TOP 10 BEST House Cleaning Companies in Columbus County, NC"
         },
         {
           "pos": 4,
+          "domain": "yelp.com",
+          "title": "THE BEST 10 HOME CLEANING NEAR COLUMBUS, NC"
+        },
+        {
+          "pos": 5,
           "domain": "wfskills.com",
           "title": "House Cleaning in Columbus, North Carolina"
         },
         {
-          "pos": 5,
+          "pos": 6,
           "domain": "ariscleaningservices.com",
           "title": "Affordable Cleaning Service in Columbus, NC"
         },
         {
-          "pos": 6,
+          "pos": 7,
           "domain": "angelsinpinkcleaning.com",
           "title": "Columbus County NC House Cleaning"
         },
         {
-          "pos": 7,
+          "pos": 8,
           "domain": "glowwaveservices.com",
           "title": "House Cleaning in Columbus, NC"
         },
         {
-          "pos": 8,
+          "pos": 9,
           "domain": "heymaid.com",
           "title": "House Cleaning Services"
         },
         {
-          "pos": 9,
+          "pos": 10,
           "domain": "homeglowcleaningservices.com",
           "title": "House Cleaning in Columbus, NC"
         }
       ],
       "competitors": [
         {
-          "pos": 5,
+          "pos": 6,
           "domain": "ariscleaningservices.com",
           "name": "Aris Cleaning Services"
         },
         {
-          "pos": 7,
+          "pos": 8,
           "domain": "glowwaveservices.com",
           "name": "GlowWave"
         },
         {
           "pos": 9,
+          "domain": "heymaid.com",
+          "name": "HeyMaid"
+        },
+        {
+          "pos": 10,
           "domain": "homeglowcleaningservices.com",
           "name": "Home Glow Cleaning Services"
         }
       ],
-      "tip": "Parte dos resultados é de Columbus County (outra região); deixar claro na página que atendemos Columbus em Polk County, NC, perto de Tryon e Landrum, e mostrar planos semanal/quinzenal/mensal como a GlowWave.",
+      "tip": "Parte dos resultados é de Columbus County (outra região da NC); deixar claro na página 'Columbus, NC (Polk County), perto de Tryon' e citar Tryon e Landrum para ganhar relevância local.",
       "error": null
     },
     "easley-sc": {
       "city": "Easley, SC",
       "query": "house cleaning Easley SC",
-      "checkedAt": "2026-12-16T21:40:00Z",
+      "checkedAt": "2026-12-17T18:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "thumbtack.com",
-          "title": "The 10 Best House Cleaning Services in Easley, SC"
+          "title": "The 10 Best House Cleaning Services in Easley, SC 2024"
         },
         {
           "pos": 2,
@@ -2270,17 +2296,17 @@
         {
           "pos": 7,
           "domain": "mymopps.com",
-          "title": "Affordable One-Time House Cleaning in Greenville and Easley, SC"
+          "title": "Affordable One-Time House Cleaning in Greenville and Easley, SC - MyMopps"
         },
         {
           "pos": 8,
           "domain": "mymopps.com",
-          "title": "Professional House Cleaning Services in Easley, SC"
+          "title": "Professional House Cleaning Services in Easley, SC - MyMopps"
         },
         {
           "pos": 9,
           "domain": "mymopps.com",
-          "title": "Cleaning Services Easley SC"
+          "title": "Cleaning Services Easley SC - MyMopps"
         },
         {
           "pos": 10,
@@ -2312,15 +2338,10 @@
         {
           "pos": 7,
           "domain": "mymopps.com",
-          "name": "MyMopps"
-        },
-        {
-          "pos": 10,
-          "domain": "upstatecleaners.com",
-          "name": "Upstate Cleaners"
+          "name": "MOPPS Cleaning Company"
         }
       ],
-      "tip": "Greenville Clean mostra preços iniciais e garantia de nova limpeza em 24 horas, e Pure Grace oferece turnover de Airbnb; incluir preço inicial, garantia e Airbnb na página de Easley.",
+      "tip": "Greenville Clean mostra preços por tipo de limpeza (básica, profunda, mudança); colocar faixas de preço por serviço e nota do Google na página de Easley.",
       "error": null
     },
     "gray-court-sc": {
@@ -2761,7 +2782,7 @@
     "pickens-sc": {
       "city": "Pickens, SC",
       "query": "house cleaning Pickens SC",
-      "checkedAt": "2026-12-16T18:40:00Z",
+      "checkedAt": "2026-12-17T18:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2773,67 +2794,62 @@
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "10 Best House cleaners in Pickens, SC"
+          "title": "10 Best House cleaners in Pickens, SC - Dec 2026"
         },
         {
           "pos": 3,
-          "domain": "wikipedia.org",
-          "title": "Pickens House"
-        },
-        {
-          "pos": 4,
           "domain": "wfskills.com",
           "title": "House Cleaning in Pickens, South Carolina"
         },
         {
-          "pos": 5,
+          "pos": 4,
           "domain": "mymopps.com",
           "title": "Affordable House Cleaning in Pickens, SC - MyMopps"
         },
         {
-          "pos": 6,
+          "pos": 5,
           "domain": "getsudgo.com",
           "title": "House Cleaning & Maid Service Pickens, SC"
         },
         {
-          "pos": 7,
+          "pos": 6,
           "domain": "puregracecleaningco.com",
           "title": "Pure Grace Cleaning Co."
         },
         {
-          "pos": 8,
+          "pos": 7,
           "domain": "homeglowcleaningservices.com",
           "title": "House Cleaning in Pickens, SC"
         },
         {
-          "pos": 9,
+          "pos": 8,
           "domain": "nestlyhomeservices.com",
           "title": "Pickens, South Carolina House & Deep Cleaning"
         }
       ],
       "competitors": [
         {
-          "pos": 5,
+          "pos": 4,
           "domain": "mymopps.com",
           "name": "MOPPS Cleaning Company"
         },
         {
-          "pos": 7,
+          "pos": 6,
           "domain": "puregracecleaningco.com",
           "name": "Pure Grace Cleaning Co."
         },
         {
-          "pos": 8,
+          "pos": 7,
           "domain": "homeglowcleaningservices.com",
           "name": "Home Glow Cleaning Services"
         },
         {
-          "pos": 9,
+          "pos": 8,
           "domain": "nestlyhomeservices.com",
           "name": "Nestly"
         }
       ],
-      "tip": "Os resultados mostram preços iniciais (de US$139 a US$289) e cobertura das visitas recorrentes; na página de Pickens, citar a faixa de preço, o orçamento grátis e os serviços (recorrente, mudança, Airbnb) para disputar com Pure Grace e MOPPS.",
+      "tip": "Concorrentes mostram preço inicial na página (Nestly, Home Glow); colocar 'a partir de' e orçamento grátis na página de Pickens, citando que atendemos a cidade a partir de Greer.",
       "error": null
     },
     "liberty-sc": {
