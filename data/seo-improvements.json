@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T12:40:00Z",
-  "now": "Revisei as dicas de 6 cidades (Flat Rock, Startex, Reidville, Inman, Greenville, Saluda), 3 diretórios (Care.com, HomeGuide, Câmara de Greer: ainda sem perfil) e títulos, descrições e links de todos os artigos; nenhuma melhoria nova nem correção automática nesta rodada.",
+  "updatedAt": "2026-12-18T15:40:00Z",
+  "now": "Revisei as dicas de 6 cidades (Williamston, Taylors, Mauldin, Campobello, Columbus, Easley), 3 diretórios (Yelp, Apple, Facebook: ainda sem perfil) e 668 artigos; 3 artigos de Greer ganharam links internos.",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -1387,6 +1387,20 @@
       "foundAt": "2026-12-17",
       "doneAt": null,
       "result": null
+    },
+    {
+      "id": "seo-links-greer-mistakes-2026-12-18",
+      "title": "Links internos em 3 artigos '5 mistakes' de Greer (marrom, mudança, escritório)",
+      "area": "links",
+      "owner": "auto",
+      "status": "feita",
+      "priority": 3,
+      "page": "https://perfectservicespaintingcleaning.com/blog/",
+      "why": "Os 3 artigos de 15/11 não tinham nenhum link para páginas de cidade ou serviço.",
+      "action": "Adicionar um parágrafo final com links para a página do serviço e da cidade de Greer.",
+      "foundAt": "2026-12-18",
+      "doneAt": "2026-12-18",
+      "result": "Links adicionados em 3 artigos; build e verificação de links sem erros (vai ao ar às 7h)."
     }
   ]
 }
