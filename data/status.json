@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T07:54:41.060Z",
+ "generatedAt": "2026-12-18T10:02:24.907Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 531,
+  "urls": 533,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": -135,
   "fixedPagesTotal": 531,
-  "posts": 666,
+  "posts": 668,
   "legacyPosts": 10,
-  "queueRemaining": 342,
+  "queueRemaining": 340,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -38,7 +38,7 @@
    "miles": 4,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 11
+   "posts": 12
   },
   {
    "name": "Duncan",
@@ -138,7 +138,7 @@
    "miles": 12,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 11
+   "posts": 12
   },
   {
    "name": "Travelers Rest",
@@ -453,6 +453,22 @@
  ],
  "recentPosts": [
   {
+   "title": "After-party cleaning in Mauldin: what to do the next morning",
+   "slug": "after-party-cleaning-in-mauldin-what-to-do-the-next-morning",
+   "url": "https://perfectservicespaintingcleaning.com/blog/after-party-cleaning-in-mauldin-what-to-do-the-next-morning",
+   "city": "Mauldin, SC",
+   "service": "One-time cleaning",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Small-space cleaning tips for Taylors apartments and condos",
+   "slug": "small-space-cleaning-tips-for-taylors-apartments-and-condos",
+   "url": "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-taylors-apartments-and-condos",
+   "city": "Taylors, SC",
+   "service": "Apartment cleaning",
+   "date": "2026-12-18"
+  },
+  {
    "title": "After a Remodel: Clean Construction Dust in Spartanburg",
    "slug": "after-the-remodel-how-to-clean-up-construction-dust-in-your-spartanburg-home",
    "url": "https://perfectservicespaintingcleaning.com/blog/after-the-remodel-how-to-clean-up-construction-dust-in-your-spartanburg-home",
@@ -753,22 +769,6 @@
    "slug": "deep-cleaning-for-allergy-sensitive-homes-in-greer",
    "url": "https://perfectservicespaintingcleaning.com/blog/deep-cleaning-for-allergy-sensitive-homes-in-greer",
    "city": "Greer, SC",
-   "service": "Deep cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Deep cleaning for homes near SC-14 in Greer",
-   "slug": "deep-cleaning-for-homes-near-sc-14-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/deep-cleaning-for-homes-near-sc-14-in-greer",
-   "city": "Greer, SC",
-   "service": "Deep cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Deep Cleaning vs. Regular Cleaning in Powdersville",
-   "slug": "deep-cleaning-vs-regular-cleaning-in-powdersville-what-is-the-difference",
-   "url": "https://perfectservicespaintingcleaning.com/blog/deep-cleaning-vs-regular-cleaning-in-powdersville-what-is-the-difference",
-   "city": "Powdersville, SC",
    "service": "Deep cleaning",
    "date": "2026-12-02"
   }
@@ -1236,6 +1236,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/after-party-cleaning-in-mauldin-what-to-do-the-next-morning",
+  "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-taylors-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/after-the-remodel-how-to-clean-up-construction-dust-in-your-spartanburg-home",
   "https://perfectservicespaintingcleaning.com/blog/brazilian-cleaners-vs-a-typical-cleaning-service-in-simpsonville",
   "https://perfectservicespaintingcleaning.com/blog/how-to-get-your-security-deposit-back-in-greenville-sc",
@@ -1307,14 +1309,14 @@
  ],
  "nextTopics": [
   {
-   "title": "Small-space cleaning tips for Taylors apartments and condos",
-   "city": "Taylors, SC",
-   "service": "Apartment & Condo Cleaning"
+   "title": "After the remodel: how to clean up construction dust in your Greenville home",
+   "city": "Greenville, SC",
+   "service": "Post-Construction Cleaning"
   },
   {
-   "title": "After-party cleaning in Mauldin: what to do the next morning",
-   "city": "Mauldin, SC",
-   "service": "One-Time House Cleaning"
+   "title": "How to choose a commercial cleaning company in Spartanburg",
+   "city": "Spartanburg, SC",
+   "service": "Commercial & Office Cleaning"
   }
  ]
 }
