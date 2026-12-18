@@ -17,7 +17,8 @@ const urls = []; // for sitemap
 // changes on every build). Hashes live in data/lastmod.json.
 const LASTMOD_FILE = path.join(ROOT, 'data', 'lastmod.json');
 let LASTMOD = {}; try { LASTMOD = JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')); } catch { LASTMOD = {}; }
-const pageHash = (html) => { let h = 0; const t = html.replace(/<!--ps-ga4-->[\s\S]*?<!--\/ps-ga4-->/, ''); for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
+// The shared footer is boilerplate: changing it is not a content change, so it never moves <lastmod>.
+const pageHash = (html) => { let h = 0; const t = html.replace(/<!--ps-ga4-->[\s\S]*?<!--\/ps-ga4-->/, '').replace(/<footer>[\s\S]*?<\/footer>/, ''); for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = (s) => String(s).replace(/<[^>]+>/g, '');
@@ -130,8 +131,9 @@ function write(rel, html, { sitemap = true, priority = 0.6, lastmod = TODAY } = 
   if (sitemap) {
     const loc = `${D}/${rel.replace(/\\/g, '/').replace(/index\.html$/, '').replace(/\.html$/, '')}`;
     const hsh = pageHash(html); const prev = LASTMOD[loc];
-    if (lastmod === TODAY && prev && prev.h === hsh) lastmod = prev.d;
-    LASTMOD[loc] = { h: hsh, d: lastmod };
+    // v2 (2026-12-18): hash without the footer; the first v2 build keeps each page's previous date.
+    if (lastmod === TODAY && prev && (prev.h === hsh || prev.v !== 2)) lastmod = prev.d;
+    LASTMOD[loc] = { h: hsh, d: lastmod, v: 2 };
     urls.push({ loc, priority, lastmod });
   }
 }
@@ -143,6 +145,9 @@ const cityBlogUrl = (c) => `/blog/${c.slug}/`;
 const postUrl = (p) => `/blog/${p.slug}`;
 // Internal links point only to pages Google may index: core-city service pages, else the city page.
 const isCore = (c) => !site.coreCities || site.coreCities.includes(c.slug);
+// Footer "House cleaning <City>" links: core cities first (most monthly searches first), each pointing to the page that
+// owns "house cleaning <city>" (/areas/<city>/house-cleaning/), then the nearest non-core cities (their city page).
+const footerCities = () => [...cities.filter(isCore).sort((a, b) => (VOL[b.slug] || 0) - (VOL[a.slug] || 0) || a.dist - b.dist), ...cities.filter((c) => !isCore(c))].slice(0, 12);
 // Cache-busting for the stylesheets: the version changes only when the CSS changes.
 const CSSV = hash(fs.readFileSync(path.join(ROOT, 'css', 'style.css'), 'utf8') + fs.readFileSync(path.join(ROOT, 'css', 'local.css'), 'utf8')).toString(36);
 const VOL = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'keywords.json'), 'utf8')).cityVolume || {}; } catch { return {}; } })();
@@ -218,7 +223,7 @@ ${body}
   <div><img src="/images/logo.png" alt="Perfect Services" loading="lazy"><p>Brazilian-style house cleaning, maid service and commercial cleaning in Greer, South Carolina, and ${cities.length} surrounding communities.</p>
   <ul style="margin-top:16px"><li><a href="tel:${site.phone.replace(/-/g, '')}">${site.phoneDisplay}</a></li><li><a href="sms:${site.sms}">${site.smsDisplay} (text)</a></li><li><!--email_off--><a href="mailto:${site.email}">${site.email}</a><!--/email_off--></li><li>${site.baseCity}, ${site.baseState} ${site.baseZip}</li><li>Open every day, 9 AM to 6 PM</li><li><a href="/awards/">Best Cleaners in Greer, Nov 2026</a></li></ul></div>
   ${footerServices()}
-  <div class="f-guides"><h3>Areas we serve</h3><ul>${cities.slice(0, 12).map((c) => `<li><a href="${cityUrl(c)}">House cleaning ${esc(c.full)}</a></li>`).join('')}<li><a href="/areas/">All ${cities.length} areas</a></li></ul></div>
+  <div class="f-guides"><h3>Areas we serve</h3><ul>${footerCities().map((c) => `<li><a href="${isCore(c) ? cityServiceUrl(c, { slug: 'house-cleaning' }) : cityUrl(c)}">House cleaning ${esc(c.full)}</a></li>`).join('')}<li><a href="/areas/">All ${cities.length} areas</a></li></ul></div>
   <p class="copy">© ${TODAY.slice(0, 4)} Perfect Services. House cleaning in Greer, SC and the Upstate. <a href="${site.instagram}" target="_blank" rel="noopener">Instagram @perfectservices</a></p>
 </div></footer>
 <nav class="callbar" aria-label="Quick contact"><a href="tel:${site.phone.replace(/-/g, '')}">Call</a><a href="sms:${site.sms}">Text</a><a href="/#estimate">Free estimate</a></nav>
@@ -558,7 +563,7 @@ function buildCityService(city, svc) {
 ${city.neighborhoods && isCore(city) ? `<p>Our ${esc(sLow)} service area in ${esc(city.name)} covers ${esc(list(city.neighborhoods))}, plus the rest of ZIP code${city.zips.length > 1 ? 's' : ''} ${esc(list(city.zips))}. If you are not sure we reach your street, text ${site.smsDisplay} with your address and we let you know.</p>` : ''}
 <p>${esc(svc.short)} in ${esc(city.name)} is done by Regiani and Tony, the Brazilian team behind Perfect Services, ${city.isBase ? 'based right here in Greer' : `based about ${city.drive} minutes away in Greer`}. Every visit follows a written checklist, and the free in-home estimate is where we plan it with you.</p>
 <p>${pairParagraph(city, svc, seed)}</p>
-${coreHouse && vol(city) >= 100 ? `<h2>House cleaners and weekly maid service in ${esc(city.name)}</h2>
+${coreHouse && (vol(city) >= 100 || city.isBase) ? `<h2>House cleaners and weekly maid service in ${esc(city.name)}</h2>
 <p>Whether you search for house cleaners, a maid service or a cleaning company in ${esc(city.name)}, most people want the same thing: a trusted team that cleans the house on a schedule. With Perfect Services it is one service: recurring house cleaning (weekly, every two weeks or monthly) done by Regiani and Tony, plus deep cleaning and move-out cleaning when you need them. We bring all supplies, follow a written room-by-room checklist and start with a free in-home estimate in ${esc(city.name)}.</p>` : ''}
 <h2>What our ${esc(svc.short.toLowerCase())} in ${esc(city.name)} includes</h2>${isCore(city) ? roomChecklist(svc.includes) : `<ul class="chk">${shuffle(svc.includes, seed).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`}
 <h2>Why ${esc(city.name)} ${audience} choose Perfect Services</h2><ul>

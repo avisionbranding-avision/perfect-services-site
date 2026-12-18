@@ -1,444 +1,600 @@
 {
  "_how": "Rotina diária: Search Console > Desempenho, últimos 28 dias. queries = [consulta, cliques, impressões, posição]. Guardar o snapshot anterior em 'previous' antes de sobrescrever.",
- "date": "2026-12-10",
- "period": "2026-11-11 a 2026-12-08",
+ "date": "2026-12-18",
+ "period": "2026-11-19 a 2026-12-16",
  "totals": {
-  "clicks": 8,
-  "impressions": 3500,
-  "ctr": 0.2,
-  "position": 34.3
+  "clicks": 5,
+  "impressions": 4510,
+  "ctr": 0.1,
+  "position": 34.7
  },
  "queries": [
-  [
-   "perfect services cleaning",
-   1,
-   1,
-   1.0
-  ],
   [
    "perfecto cleaning",
    1,
    1,
-   19.0
-  ],
-  [
-   "cleaning services near me",
-   0,
-   129,
-   16.1
-  ],
-  [
-   "house cleaning services",
-   0,
-   115,
-   19.4
-  ],
-  [
-   "house cleaning services near me",
-   0,
-   104,
-   16.0
-  ],
-  [
-   "office cleaning near me",
-   0,
-   100,
-   62.6
-  ],
-  [
-   "home cleaning near me",
-   0,
-   78,
-   15.8
-  ],
-  [
-   "cleaning services",
-   0,
-   77,
-   18.3
-  ],
-  [
-   "home cleaning services",
-   0,
-   76,
-   19.1
+   19
   ],
   [
    "house cleaning near me",
    0,
-   69,
-   19.0
+   517,
+   37.4
   ],
   [
-   "residential cleaning service near me",
+   "cleaning services near me",
    0,
-   57,
-   20.4
+   300,
+   41.6
+  ],
+  [
+   "home cleaning near me",
+   0,
+   176,
+   31.7
+  ],
+  [
+   "house cleaning services",
+   0,
+   166,
+   19.9
+  ],
+  [
+   "house cleaning services near me",
+   0,
+   122,
+   18.4
+  ],
+  [
+   "home cleaning services",
+   0,
+   107,
+   20.7
+  ],
+  [
+   "cleaning services",
+   0,
+   105,
+   19.5
+  ],
+  [
+   "home cleaning services near me",
+   0,
+   104,
+   63
+  ],
+  [
+   "deep cleaning services near me",
+   0,
+   83,
+   53.1
   ],
   [
    "house cleaners near me",
    0,
-   53,
-   16.4
+   78,
+   18.3
   ],
   [
-   "business cleaning services near me",
+   "residential cleaning service near me",
    0,
-   46,
-   78.6
-  ],
-  [
-   "office cleaning services near me",
-   0,
-   36,
-   57.4
-  ],
-  [
-   "carpet cleaner tryon nc",
-   0,
-   33,
-   71.0
+   74,
+   21.4
   ],
   [
    "house cleaners",
    0,
-   32,
-   24.4
+   55,
+   24.6
+  ],
+  [
+   "one time cleaning service near me",
+   0,
+   48,
+   33
+  ],
+  [
+   "residential cleaning services near me",
+   0,
+   43,
+   60.3
   ],
   [
    "house cleaning",
    0,
-   31,
-   16.9
+   42,
+   17.6
   ],
   [
    "hardwood floor cleaning greer sc",
    0,
-   30,
-   58.1
-  ],
-  [
-   "airbnb turnover checklist",
-   0,
-   27,
-   57.7
-  ],
-  [
-   "business cleaning companies near me",
-   0,
-   25,
-   64.3
-  ],
-  [
-   "home cleaners near me",
-   0,
-   24,
-   17.1
-  ],
-  [
-   "doff cleaning near me",
-   0,
-   24,
-   19.8
+   41,
+   57.6
   ],
   [
    "recurring maid service",
    0,
-   24,
-   33.5
-  ],
-  [
-   "carpet cleaning tryon",
-   0,
-   23,
-   52.9
-  ],
-  [
-   "post construction cleanup spartanburg sc",
-   0,
-   23,
-   56.2
-  ],
-  [
-   "carpet cleaning tryon nc",
-   0,
-   23,
-   71.3
+   37,
+   31
   ],
   [
    "weekly maid service",
    0,
-   22,
-   15.2
+   36,
+   18.6
+  ],
+  [
+   "home cleaners near me",
+   0,
+   34,
+   18.6
   ],
   [
    "maid services near me",
    0,
-   22,
-   17.4
+   33,
+   18.2
   ],
   [
-   "vacation rental cleaning near me",
+   "recurring house cleaning",
+   0,
+   33,
+   31.5
+  ],
+  [
+   "housekeeping services near me",
+   0,
+   30,
+   19.2
+  ],
+  [
+   "deep cleaning near me",
+   0,
+   30,
+   66.8
+  ],
+  [
+   "move in cleaning service near me",
+   0,
+   29,
+   21.6
+  ],
+  [
+   "home cleaning",
+   0,
+   28,
+   18.4
+  ],
+  [
+   "bathroom cleaning service",
+   0,
+   27,
+   21.9
+  ],
+  [
+   "housekeeping services",
+   0,
+   27,
+   22.8
+  ],
+  [
+   "carpet cleaning simpsonville sc",
+   0,
+   27,
+   78.7
+  ],
+  [
+   "maid services",
+   0,
+   26,
+   21.4
+  ],
+  [
+   "professional cleaning services near me",
+   0,
+   26,
+   25.9
+  ],
+  [
+   "professional house cleaning service near me",
+   0,
+   25,
+   22.8
+  ],
+  [
+   "professional house cleaning service",
+   0,
+   25,
+   24.3
+  ],
+  [
+   "apartment cleaning services near me",
+   0,
+   25,
+   25.6
+  ],
+  [
+   "disinfecting cleaning services near me",
+   0,
+   25,
+   49
+  ],
+  [
+   "move out cleaning services near me",
+   0,
+   23,
+   19.9
+  ],
+  [
+   "move in cleaning service",
+   0,
+   23,
+   25.7
+  ],
+  [
+   "professional cleaning services",
+   0,
+   23,
+   25.7
+  ],
+  [
+   "home cleaners",
    0,
    22,
-   82.2
+   22.8
+  ],
+  [
+   "kitchen cleaning service",
+   0,
+   22,
+   23.8
+  ],
+  [
+   "eco-friendly house cleaning",
+   0,
+   22,
+   26.6
+  ],
+  [
+   "airbnb turnover checklist",
+   0,
+   22,
+   55.2
   ],
   [
    "maid service near me",
    0,
    21,
-   18.3
+   19.1
   ],
   [
-   "housekeeping services near me",
+   "apartment cleaning services",
    0,
    21,
-   18.5
-  ],
-  [
-   "carpet cleaner tryon",
-   0,
-   21,
-   65.0
-  ],
-  [
-   "carpet cleaning simpsonville sc",
-   0,
-   21,
-   78.4
-  ],
-  [
-   "condo cleaning services",
-   0,
-   20,
-   66.7
-  ],
-  [
-   "home cleaning services near me",
-   0,
-   19,
-   22.4
-  ],
-  [
-   "recurring house cleaning",
-   0,
-   19,
-   26.4
-  ],
-  [
-   "hardwood floor cleaning simpsonville sc",
-   0,
-   19,
-   77.7
-  ],
-  [
-   "paint shop cleaning services",
-   0,
-   18,
-   2.9
-  ],
-  [
-   "home cleaning",
-   0,
-   18,
-   18.8
-  ],
-  [
-   "move in cleaning service near me",
-   0,
-   18,
-   20.7
-  ],
-  [
-   "tile & grout cleaning simpsonville sc",
-   0,
-   18,
-   75.0
-  ],
-  [
-   "one time cleaning service near me",
-   0,
-   17,
-   16.0
-  ],
-  [
-   "maid services",
-   0,
-   17,
-   20.3
-  ],
-  [
-   "housekeeping services",
-   0,
-   17,
-   21.4
-  ],
-  [
-   "move in cleaning service",
-   0,
-   17,
-   24.9
-  ],
-  [
-   "apartment cleaning services near me",
-   0,
-   17,
-   26.0
-  ],
-  [
-   "move out cleaning services near me",
-   0,
-   16,
-   19.2
-  ],
-  [
-   "professional house cleaning service near me",
-   0,
-   16,
-   22.1
-  ],
-  [
-   "home cleaners",
-   0,
-   16,
    23.4
   ],
   [
-   "post construction cleaning",
+   "post construction cleanup spartanburg sc",
    0,
-   16,
-   27.9
+   21,
+   43
+  ],
+  [
+   "bathroom cleaning services",
+   0,
+   20,
+   26.5
+  ],
+  [
+   "restroom cleaning services",
+   0,
+   19,
+   21.5
   ],
   [
    "one time cleaning service",
    0,
-   15,
-   22.7
+   19,
+   23.4
   ],
   [
-   "kitchen cleaning service",
+   "residential cleaning service",
    0,
-   15,
-   24.1
-  ],
-  [
-   "professional cleaning services near me",
-   0,
-   15,
-   25.9
+   19,
+   24.9
   ],
   [
    "cleaning company near me",
    0,
-   12,
-   17.9
+   18,
+   19.3
   ],
   [
-   "maid services greenville",
+   "post construction cleaning",
    0,
-   10,
-   49.4
+   18,
+   48.1
+  ],
+  [
+   "professional cleaning",
+   0,
+   17,
+   41.1
+  ],
+  [
+   "drain cleaning taylors sc",
+   0,
+   16,
+   45.6
+  ],
+  [
+   "hardwood floor cleaning simpsonville sc",
+   0,
+   16,
+   78.5
+  ],
+  [
+   "patio cleaning wade hampton sc",
+   0,
+   15,
+   27.2
+  ],
+  [
+   "monthly cleaning service near me",
+   0,
+   15,
+   70.6
+  ],
+  [
+   "perfect cleaning service",
+   0,
+   15,
+   90.5
+  ],
+  [
+   "home sanitization services near me",
+   0,
+   14,
+   27.1
+  ],
+  [
+   "tile & grout cleaning simpsonville sc",
+   0,
+   14,
+   80.9
   ],
   [
    "house cleaners greenville",
    0,
-   8,
+   13,
+   47.2
+  ],
+  [
+   "maid services greenville",
+   0,
+   13,
    48.2
   ],
   [
-   "house cleaning greer sc",
+   "condo cleaning services near me",
    0,
-   7,
-   71.3
+   13,
+   60.5
+  ],
+  [
+   "residential cleaning near me",
+   0,
+   13,
+   74.4
+  ],
+  [
+   "house detailing services",
+   0,
+   12,
+   85.5
+  ],
+  [
+   "move out cleaning services",
+   0,
+   11,
+   22.7
+  ],
+  [
+   "house cleaning services greenville",
+   0,
+   11,
+   55.5
+  ],
+  [
+   "monthly house cleaning near me",
+   0,
+   11,
+   63
+  ],
+  [
+   "house cleaning rates near me",
+   0,
+   11,
+   67.8
+  ],
+  [
+   "expart recurring cleaning services near me",
+   0,
+   11,
+   71.5
+  ],
+  [
+   "post construction cleanup greenville sc",
+   0,
+   11,
+   75.4
   ]
  ],
  "previous": {
-  "date": "2026-12-09",
-  "period": "2026-11-10 a 2026-12-07",
+  "date": "2026-12-10",
+  "period": "2026-11-11 a 2026-12-08",
   "totals": {
-   "clicks": 7,
-   "impressions": 3560,
+   "clicks": 8,
+   "impressions": 3500,
    "ctr": 0.2,
-   "position": 35.3
+   "position": 34.3
   },
   "queries": [
    [
-    "cleaning services near me",
-    0,
-    125,
-    15.9
+    "perfect services cleaning",
+    1,
+    1,
+    1
    ],
    [
-    "office cleaning near me",
+    "perfecto cleaning",
+    1,
+    1,
+    19
+   ],
+   [
+    "cleaning services near me",
     0,
-    120,
-    64.8
+    129,
+    16.1
    ],
    [
     "house cleaning services",
     0,
-    110,
-    19.2
+    115,
+    19.4
    ],
    [
     "house cleaning services near me",
     0,
-    102,
-    15.9
+    104,
+    16
    ],
    [
-    "home cleaning services",
+    "office cleaning near me",
     0,
-    74,
-    19.0
-   ],
-   [
-    "cleaning services",
-    0,
-    72,
-    18.1
+    100,
+    62.6
    ],
    [
     "home cleaning near me",
     0,
-    71,
-    15.5
+    78,
+    15.8
+   ],
+   [
+    "cleaning services",
+    0,
+    77,
+    18.3
+   ],
+   [
+    "home cleaning services",
+    0,
+    76,
+    19.1
    ],
    [
     "house cleaning near me",
     0,
-    64,
-    18.8
-   ],
-   [
-    "business cleaning services near me",
-    0,
-    57,
-    77.5
+    69,
+    19
    ],
    [
     "residential cleaning service near me",
     0,
-    54,
-    20.5
+    57,
+    20.4
    ],
    [
     "house cleaners near me",
     0,
-    52,
-    16.3
+    53,
+    16.4
+   ],
+   [
+    "business cleaning services near me",
+    0,
+    46,
+    78.6
+   ],
+   [
+    "office cleaning services near me",
+    0,
+    36,
+    57.4
+   ],
+   [
+    "carpet cleaner tryon nc",
+    0,
+    33,
+    71
    ],
    [
     "house cleaners",
     0,
-    31,
-    24.5
+    32,
+    24.4
    ],
    [
     "house cleaning",
     0,
-    30,
+    31,
     16.9
+   ],
+   [
+    "hardwood floor cleaning greer sc",
+    0,
+    30,
+    58.1
+   ],
+   [
+    "airbnb turnover checklist",
+    0,
+    27,
+    57.7
+   ],
+   [
+    "business cleaning companies near me",
+    0,
+    25,
+    64.3
+   ],
+   [
+    "home cleaners near me",
+    0,
+    24,
+    17.1
+   ],
+   [
+    "doff cleaning near me",
+    0,
+    24,
+    19.8
+   ],
+   [
+    "recurring maid service",
+    0,
+    24,
+    33.5
+   ],
+   [
+    "carpet cleaning tryon",
+    0,
+    23,
+    52.9
+   ],
+   [
+    "post construction cleanup spartanburg sc",
+    0,
+    23,
+    56.2
+   ],
+   [
+    "carpet cleaning tryon nc",
+    0,
+    23,
+    71.3
    ],
    [
     "weekly maid service",
@@ -453,22 +609,160 @@
     17.4
    ],
    [
-    "home cleaners near me",
+    "vacation rental cleaning near me",
     0,
     22,
-    17.5
-   ],
-   [
-    "housekeeping services near me",
-    0,
-    20,
-    18.4
+    82.2
    ],
    [
     "maid service near me",
     0,
+    21,
+    18.3
+   ],
+   [
+    "housekeeping services near me",
+    0,
+    21,
+    18.5
+   ],
+   [
+    "carpet cleaner tryon",
+    0,
+    21,
+    65
+   ],
+   [
+    "carpet cleaning simpsonville sc",
+    0,
+    21,
+    78.4
+   ],
+   [
+    "condo cleaning services",
+    0,
+    20,
+    66.7
+   ],
+   [
+    "home cleaning services near me",
+    0,
     19,
-    19.1
+    22.4
+   ],
+   [
+    "recurring house cleaning",
+    0,
+    19,
+    26.4
+   ],
+   [
+    "hardwood floor cleaning simpsonville sc",
+    0,
+    19,
+    77.7
+   ],
+   [
+    "paint shop cleaning services",
+    0,
+    18,
+    2.9
+   ],
+   [
+    "home cleaning",
+    0,
+    18,
+    18.8
+   ],
+   [
+    "move in cleaning service near me",
+    0,
+    18,
+    20.7
+   ],
+   [
+    "tile & grout cleaning simpsonville sc",
+    0,
+    18,
+    75
+   ],
+   [
+    "one time cleaning service near me",
+    0,
+    17,
+    16
+   ],
+   [
+    "maid services",
+    0,
+    17,
+    20.3
+   ],
+   [
+    "housekeeping services",
+    0,
+    17,
+    21.4
+   ],
+   [
+    "move in cleaning service",
+    0,
+    17,
+    24.9
+   ],
+   [
+    "apartment cleaning services near me",
+    0,
+    17,
+    26
+   ],
+   [
+    "move out cleaning services near me",
+    0,
+    16,
+    19.2
+   ],
+   [
+    "professional house cleaning service near me",
+    0,
+    16,
+    22.1
+   ],
+   [
+    "home cleaners",
+    0,
+    16,
+    23.4
+   ],
+   [
+    "post construction cleaning",
+    0,
+    16,
+    27.9
+   ],
+   [
+    "one time cleaning service",
+    0,
+    15,
+    22.7
+   ],
+   [
+    "kitchen cleaning service",
+    0,
+    15,
+    24.1
+   ],
+   [
+    "professional cleaning services near me",
+    0,
+    15,
+    25.9
+   ],
+   [
+    "cleaning company near me",
+    0,
+    12,
+    17.9
    ],
    [
     "maid services greenville",
@@ -481,12 +775,6 @@
     0,
     8,
     48.2
-   ],
-   [
-    "maid service greer sc",
-    0,
-    7,
-    46.4
    ],
    [
     "house cleaning greer sc",
