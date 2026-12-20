@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T10:02:26.248Z",
+ "generatedAt": "2026-12-20T10:02:31.742Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 535,
+  "urls": 537,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": -135,
   "fixedPagesTotal": 531,
-  "posts": 670,
+  "posts": 672,
   "legacyPosts": 10,
-  "queueRemaining": 338,
+  "queueRemaining": 336,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -38,7 +38,7 @@
    "miles": 4,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 12
+   "posts": 13
   },
   {
    "name": "Duncan",
@@ -178,7 +178,7 @@
    "miles": 14,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 12
+   "posts": 13
   },
   {
    "name": "Berea",
@@ -452,6 +452,22 @@
   }
  ],
  "recentPosts": [
+  {
+   "title": "After-party cleaning in Taylors: what to do the next morning",
+   "slug": "after-party-cleaning-in-taylors-what-to-do-the-next-morning",
+   "url": "https://perfectservicespaintingcleaning.com/blog/after-party-cleaning-in-taylors-what-to-do-the-next-morning",
+   "city": "Taylors, SC",
+   "service": "One-time cleaning",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "How cleaning affects your Airbnb reviews in Simpsonville",
+   "slug": "how-cleaning-affects-your-airbnb-reviews-in-simpsonville",
+   "url": "https://perfectservicespaintingcleaning.com/blog/how-cleaning-affects-your-airbnb-reviews-in-simpsonville",
+   "city": "Simpsonville, SC",
+   "service": "Airbnb cleaning",
+   "date": "2026-12-20"
+  },
   {
    "title": "After the Remodel: Clearing Construction Dust in Greenville",
    "slug": "after-the-remodel-how-to-clean-up-construction-dust-in-your-greenville-home",
@@ -754,22 +770,6 @@
    "url": "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-for-allergy-sensitive-homes-in-greer",
    "city": "Greer, SC",
    "service": "Apartment cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Apartment cleaning for homes near SC-14 in Greer",
-   "slug": "apartment-cleaning-for-homes-near-sc-14-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-for-homes-near-sc-14-in-greer",
-   "city": "Greer, SC",
-   "service": "Apartment cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Brazilian cleaning for allergy-sensitive homes in Greer",
-   "slug": "brazilian-cleaning-for-allergy-sensitive-homes-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/brazilian-cleaning-for-allergy-sensitive-homes-in-greer",
-   "city": "Greer, SC",
-   "service": "Brazilian cleaning",
    "date": "2026-12-02"
   }
  ],
@@ -1236,6 +1236,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/after-party-cleaning-in-taylors-what-to-do-the-next-morning",
+  "https://perfectservicespaintingcleaning.com/blog/how-cleaning-affects-your-airbnb-reviews-in-simpsonville",
   "https://perfectservicespaintingcleaning.com/blog/after-the-remodel-how-to-clean-up-construction-dust-in-your-greenville-home",
   "https://perfectservicespaintingcleaning.com/blog/how-to-choose-a-commercial-cleaning-company-in-spartanburg",
   "https://perfectservicespaintingcleaning.com/blog/after-party-cleaning-in-mauldin-what-to-do-the-next-morning",
@@ -1311,14 +1313,14 @@
  ],
  "nextTopics": [
   {
-   "title": "How cleaning affects your Airbnb reviews in Simpsonville",
-   "city": "Simpsonville, SC",
-   "service": "Airbnb & Vacation Rental Cleaning"
+   "title": "Pet-safe cleaning tips for Mauldin homes",
+   "city": "Mauldin, SC",
+   "service": "Eco-Friendly Green Cleaning"
   },
   {
-   "title": "After-party cleaning in Taylors: what to do the next morning",
-   "city": "Taylors, SC",
-   "service": "One-Time House Cleaning"
+   "title": "How to choose a commercial cleaning company in Greenville",
+   "city": "Greenville, SC",
+   "service": "Commercial & Office Cleaning"
   }
  ]
 }
