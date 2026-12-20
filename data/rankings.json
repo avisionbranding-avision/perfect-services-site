@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:50:00Z",
+  "updatedAt": "2026-12-20T09:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -88,63 +88,43 @@
     "taylors-sc": {
       "city": "Taylors, SC",
       "query": "house cleaning Taylors SC",
-      "checkedAt": "2026-12-19T12:40:00Z",
+      "checkedAt": "2026-12-20T09:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Taylors, SC"
+          "title": "House Cleaning Taylors SC – Care.com"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: cleaning Taylors, SC"
+          "title": "cleaning – Angi Taylors"
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "BBB: house cleaning Taylors, SC"
+          "title": "House Cleaning – BBB Taylors"
         },
         {
           "pos": 4,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Taylors, SC"
+          "title": "house cleaning – Angi Taylors"
         },
         {
           "pos": 5,
-          "domain": "angi.com",
-          "title": "Angi: compare quotes house cleaning Taylors, SC"
+          "domain": "match.angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Taylors, SC"
-        },
-        {
-          "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Taylors, SC"
-        },
-        {
-          "pos": 8,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Taylors, SC"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping Taylors, SC (page 2)"
-        },
-        {
-          "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers Taylors, SC (page 3)"
+          "title": "Housekeeping Taylors SC"
         }
       ],
       "competitors": [],
-      "tip": "Nesta busca só apareceram diretórios (Care.com, Angi, BBB); a rodada anterior mostrou franquias e locais com bairros. Manter bairros reais de Taylors e nota do Google na página da cidade.",
+      "tip": "Topo dominado por diretórios que mostram nota e preço por hora; destacar na página de Taylors a nota 5,0 do Google e uma faixa de preço por tipo de limpeza.",
       "error": null
     },
     "duncan-sc": {
@@ -790,63 +770,43 @@
     "mauldin-sc": {
       "city": "Mauldin, SC",
       "query": "house cleaning Mauldin SC",
-      "checkedAt": "2026-12-19T12:40:00Z",
+      "checkedAt": "2026-12-20T09:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Mauldin, SC"
+          "title": "House Cleaning Mauldin SC – Care.com"
         },
         {
           "pos": 2,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: cleaning one time service Mauldin, SC"
+          "title": "Cleaning one time service – Mauldin"
         },
         {
           "pos": 3,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: house cleaning Mauldin, SC"
+          "title": "13 house cleaners in your area – Mauldin"
         },
         {
           "pos": 4,
-          "domain": "angi.com",
-          "title": "Angi: compare quotes house cleaning Mauldin, SC"
+          "domain": "match.angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Mauldin, SC"
+          "title": "Housekeeping Mauldin SC"
         },
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB: cleaning services Mauldin, SC"
-        },
-        {
-          "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Mauldin, SC"
-        },
-        {
-          "pos": 8,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Mauldin, SC"
-        },
-        {
-          "pos": 9,
-          "domain": "angi.com",
-          "title": "Angi: maid service Mauldin, SC"
-        },
-        {
-          "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers Mauldin, SC"
+          "title": "cleaning services – BBB Mauldin"
         }
       ],
       "competitors": [],
-      "tip": "Topo dominado por diretórios que mostram nota e quantidade de avaliações (Angi 4,7 com 38 avaliações). Mostrar a nota do Google, preço inicial e FAQ na página de Mauldin.",
+      "tip": "Diretórios com avaliações e orçamento rápido lideram; adicionar bloco de avaliações e botão de orçamento grátis no topo da página de Mauldin.",
       "error": null
     },
     "travelers-rest-sc": {
@@ -940,63 +900,43 @@
     "campobello-sc": {
       "city": "Campobello, SC",
       "query": "house cleaning Campobello SC",
-      "checkedAt": "2026-12-19T12:40:00Z",
+      "checkedAt": "2026-12-20T09:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Campobello, SC"
+          "title": "House Cleaning Campobello SC – Care.com"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Campobello, SC"
+          "title": "house cleaning – Angi Campobello"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: cleaning one time service Campobello, SC"
+          "title": "Cleaning one time service – Campobello"
         },
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Campobello, SC"
+          "title": "house cleaning Campobello"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Campobello, SC"
+          "title": "Housekeeping Campobello SC"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Campobello, SC"
-        },
-        {
-          "pos": 7,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: House Cleaning Campobello, SC"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers Campobello, SC"
-        },
-        {
-          "pos": 9,
-          "domain": "angi.com",
-          "title": "Angi: cleaning Campobello, SC"
-        },
-        {
-          "pos": 10,
-          "domain": "thumbtack.com",
-          "title": "Thumbtack: Jackie cleaning service"
+          "title": "Cleaning lady Campobello SC"
         }
       ],
       "competitors": [],
-      "tip": "Poucos concorrentes locais; só diretórios no topo. Destacar a página de Campobello com orçamento grátis, preço inicial e proximidade de Greer.",
+      "tip": "Poucas empresas locais aparecem; uma página de Campobello com serviços, FAQ e prova social pode entrar no topo com pouca concorrência.",
       "error": null
     },
     "moore-sc": {
@@ -2312,131 +2252,96 @@
     "columbus-nc": {
       "city": "Columbus, NC",
       "query": "house cleaning Columbus NC",
-      "checkedAt": "2026-12-19T12:40:00Z",
+      "checkedAt": "2026-12-20T09:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Columbus, NC"
+          "title": "columbus nc – Care.com"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Columbus, NC"
+          "title": "house cleaning – Angi Columbus NC"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Columbus, NC"
+          "title": "Housekeeping Columbus NC"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Columbus, NC (page 2)"
+          "title": "Cleaning lady Columbus NC"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Columbus, NC"
+          "domain": "angi.com",
+          "title": "cleaning – Angi Columbus NC"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers Columbus, NC (page 3)"
-        },
-        {
-          "pos": 7,
-          "domain": "angi.com",
-          "title": "Angi: cleaning Columbus, NC"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers Columbus, NC"
-        },
-        {
-          "pos": 9,
-          "domain": "angi.com",
-          "title": "Angi: Helping Hands Cleaning & More (Columbus)"
-        },
-        {
-          "pos": 10,
-          "domain": "angi.com",
-          "title": "Angi: house cleaning Columbia, NC"
+          "domain": "merrymaids.com",
+          "title": "Merry Maids Columbus cleaning services"
         }
       ],
       "competitors": [
         {
-          "pos": 14,
+          "pos": 6,
           "domain": "merrymaids.com",
           "name": "Merry Maids"
         }
       ],
-      "tip": "Só Care.com e Angi no topo; Merry Maids aparece mais abaixo. Mostrar preço inicial, orçamento grátis e que atendemos Columbus, NC (Polk County) na página.",
+      "tip": "Poucos concorrentes locais (a busca mistura Columbus de outros estados); deixar claro na página que atendemos Columbus NC e a distância desde Greer.",
       "error": null
     },
     "easley-sc": {
       "city": "Easley, SC",
       "query": "house cleaning Easley SC",
-      "checkedAt": "2026-12-19T12:40:00Z",
+      "checkedAt": "2026-12-20T09:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Easley, SC"
+          "title": "House Cleaning Easley SC – Care.com"
         },
         {
           "pos": 2,
           "domain": "bbb.org",
-          "title": "BBB: house cleaning Easley, SC"
+          "title": "house cleaning – BBB Easley"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Easley, SC"
+          "title": "house cleaning – Angi Easley"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Easley, SC (page 2)"
+          "title": "House cleaning Easley page 2"
         },
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "BBB: maid service Easley, SC"
+          "title": "maid service – BBB Easley"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Easley, SC"
+          "title": "Housekeeping Easley SC"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers Easley, SC"
-        },
-        {
-          "pos": 8,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: house cleaning Easley, SC"
-        },
-        {
-          "pos": 9,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Easley, SC"
-        },
-        {
-          "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com: cost of house cleaning Easley, SC"
+          "title": "10 house cleaners in your area – Easley"
         }
       ],
       "competitors": [],
-      "tip": "Diretórios com nota e preço por hora (Care.com cerca de US$ 18,84/h) dominam. Mostrar nota do Google, preço inicial e orçamento grátis na página de Easley.",
+      "tip": "Diretórios com nota e preço por hora (Care.com cita ~US$18,84/h) dominam; mostrar faixa de preço e avaliações do Google na página de Easley.",
       "error": null
     },
     "gray-court-sc": {
@@ -2671,63 +2576,48 @@
     "chesnee-sc": {
       "city": "Chesnee, SC",
       "query": "house cleaning Chesnee SC",
-      "checkedAt": "2026-12-19T09:35:00Z",
+      "checkedAt": "2026-12-20T09:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Chesnee"
+          "title": "house cleaning – Angi Chesnee"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Chesnee"
+          "title": "House Cleaning Chesnee SC – Care.com"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Chesnee"
+          "title": "Housekeeping Chesnee SC"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping Chesnee page 2"
+          "domain": "angi.com",
+          "title": "cleaning – Angi Chesnee"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Chesnee"
+          "title": "Cleaning lady Chesnee SC"
         },
         {
           "pos": 6,
-          "domain": "angi.com",
-          "title": "Angi: cleaning Chesnee"
+          "domain": "care.com",
+          "title": "Housekeepers Chesnee SC"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers Chesnee"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers page 3"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com: move-out cleaning Chesnee"
-        },
-        {
-          "pos": 10,
-          "domain": "angi.com",
-          "title": "Angi: couch cleaning services Chesnee"
+          "domain": "bbb.org",
+          "title": "Blind Cleaning – BBB Chesnee"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios (Angi, Care.com) aparecem em Chesnee, sem empresa local no topo: oportunidade. Reforçar a página de Chesnee com serviços, área atendida e telefone para ser a primeira empresa local.",
+      "tip": "Só diretórios (Angi, Care.com, BBB) aparecem; nenhuma empresa local no topo. Reforçar a página de Chesnee com preço inicial, FAQ e avaliações do Google para ocupar a lacuna.",
       "error": null
     },
     "flat-rock-nc": {
