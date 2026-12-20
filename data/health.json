@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T18:35:00Z",
+  "checkedAt": "2026-12-20T21:40:00Z",
   "overall": "ok",
   "checks": [
     {
@@ -75,8 +75,15 @@
       "detail": "Formulário envia para /api/lead no build do Cloudflare"
     }
   ],
-  "fixes": [],
+  "fixes": [
+    "Descrição do artigo de Airbnb em Simpsonville encurtada para 154 caracteres"
+  ],
   "history": [
+    {
+      "at": "2026-12-20T21:40:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo; 1 descrição ajustada"
+    },
     {
       "at": "2026-12-20T18:35:00Z",
       "overall": "ok",
@@ -369,11 +376,6 @@
     },
     {
       "at": "2026-12-13T12:40:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-12-13T09:50:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
     }

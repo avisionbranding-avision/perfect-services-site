@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T18:35:00Z",
-  "now": "Revisei as dicas de 6 cidades (Pickens, Simpsonville, Landrum, Fountain Inn, Powdersville, Piedmont): só diretórios no topo e nosso site fora dos 10 primeiros; build, links, GTM, formulário e sitemap ok; nenhuma melhoria automática pendente.",
+  "updatedAt": "2026-12-20T21:40:00Z",
+  "now": "Revisei descrições e títulos de 662 artigos e as dicas de 6 cidades; 1 melhoria aplicada (descrição de Simpsonville encurtada).",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -1415,6 +1415,20 @@
       "foundAt": "2026-12-20",
       "doneAt": null,
       "result": null
+    },
+    {
+      "id": "seo-desc-airbnb-simpsonville-2026-12-20",
+      "title": "Encurtar a descrição do artigo de Airbnb em Simpsonville (161 → 154 caracteres)",
+      "area": "conteudo",
+      "owner": "auto",
+      "status": "feita",
+      "priority": 4,
+      "page": "https://perfectservicespaintingcleaning.com/blog/how-cleaning-affects-your-airbnb-reviews-in-simpsonville/",
+      "why": "Descrição com 161 caracteres, acima do limite de 160.",
+      "action": "Descrição ajustada para 154 caracteres.",
+      "foundAt": "2026-12-20",
+      "doneAt": "2026-12-20T21:40:00Z",
+      "result": "Descrição com 154 caracteres; vai ao ar no deploy das 7h."
     }
   ]
 }
