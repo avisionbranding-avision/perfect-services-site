@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-19T21:35:00Z",
+  "updatedAt": "2026-12-20T00:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
       "city": "Greer, SC",
       "query": "house cleaning Greer SC",
-      "checkedAt": "2026-12-19T03:45:00Z",
+      "checkedAt": "2026-12-20T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Greer, SC"
+          "title": "Care.com: house cleaning Greer"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com Greer page 2"
+          "title": "Care.com: Greer page 2"
         },
         {
           "pos": 3,
@@ -27,7 +27,7 @@
         {
           "pos": 4,
           "domain": "match.angi.com",
-          "title": "Angi: compare quotes Greer"
+          "title": "Angi: compare quotes house cleaning Greer"
         },
         {
           "pos": 5,
@@ -37,12 +37,12 @@
         {
           "pos": 6,
           "domain": "thecleaningauthority.com",
-          "title": "The Cleaning Authority Greer"
+          "title": "The Cleaning Authority: Greer house cleaning"
         },
         {
           "pos": 7,
           "domain": "angi.com",
-          "title": "An Artistic Touch Cleaning Service"
+          "title": "Angi: An Artistic Touch Cleaning Service"
         },
         {
           "pos": 8,
@@ -52,7 +52,7 @@
         {
           "pos": 9,
           "domain": "match.angi.com",
-          "title": "Angi: Greer maid service"
+          "title": "Angi: cleaning services Greer"
         },
         {
           "pos": 10,
@@ -74,10 +74,15 @@
         {
           "pos": 7,
           "domain": "angi.com",
-          "name": "An Artistic Touch Cleaning Service"
+          "name": "An Artistic Touch Cleaning Service, LLC"
+        },
+        {
+          "pos": null,
+          "domain": "angi.com",
+          "name": "The Cleaning Fairy LLC"
         }
       ],
-      "tip": "MaidPro (nota 4,8 com 161 avaliações segundo a busca) lidera entre as empresas; destacar na página de Greer nossa nota 5,0, as avaliações e o método brasileiro.",
+      "tip": "MaidPro aparece com nota 4,8 e 161 avaliações no resultado. Na página de Greer, destacar a nota e as avaliações reais do Google, com preço inicial e FAQ, para competir com as franquias.",
       "error": null
     },
     "taylors-sc": {
@@ -145,14 +150,14 @@
     "duncan-sc": {
       "city": "Duncan, SC",
       "query": "house cleaning Duncan SC",
-      "checkedAt": "2026-12-19T03:45:00Z",
+      "checkedAt": "2026-12-20T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Duncan, SC"
+          "title": "Care.com: house cleaning Duncan"
         },
         {
           "pos": 2,
@@ -162,7 +167,7 @@
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Duncan, SC"
+          "title": "HomeAdvisor: house cleaning Duncan"
         },
         {
           "pos": 4,
@@ -181,8 +186,8 @@
         },
         {
           "pos": 7,
-          "domain": "angi.com",
-          "title": "Angi: Duncan cleaning"
+          "domain": "care.com",
+          "title": "Care.com: housekeeping Duncan page 2"
         },
         {
           "pos": 8,
@@ -191,23 +196,23 @@
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com housekeeping page 2"
+          "domain": "match.angi.com",
+          "title": "Angi: maid service Duncan"
         },
         {
           "pos": 10,
-          "domain": "match.angi.com",
-          "title": "Angi: maid service Duncan"
+          "domain": "angi.com",
+          "title": "Angi: cleaning Duncan"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios no topo, sem empresa local própria; página de Duncan com preço inicial, FAQ e a distância de Greer (5 milhas) tem espaço para subir.",
+      "tip": "Só diretórios aparecem no topo; Angi cita SC Professional Cleaning e The Cleaning Fairy. Reforçar a página de Duncan com avaliações, preço inicial e a proximidade com Greer (5 milhas).",
       "error": null
     },
     "lyman-sc": {
       "city": "Lyman, SC",
       "query": "house cleaning Lyman SC",
-      "checkedAt": "2026-12-19T03:45:00Z",
+      "checkedAt": "2026-12-20T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -219,7 +224,7 @@
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Lyman, SC"
+          "title": "Care.com: house cleaning Lyman"
         },
         {
           "pos": 3,
@@ -229,7 +234,7 @@
         {
           "pos": 4,
           "domain": "match.angi.com",
-          "title": "Angi: compare quotes Lyman"
+          "title": "Angi: house cleaning Lyman quotes"
         },
         {
           "pos": 5,
@@ -243,27 +248,33 @@
         },
         {
           "pos": 7,
-          "domain": "bbb.org",
-          "title": "BBB: maid service Lyman"
-        },
-        {
-          "pos": 8,
           "domain": "care.com",
           "title": "Care.com: cleaning lady Lyman"
         },
         {
-          "pos": 9,
+          "pos": 8,
           "domain": "care.com",
-          "title": "Care.com cleaning lady page 2"
+          "title": "Care.com: cleaning lady Lyman page 2"
+        },
+        {
+          "pos": 9,
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: house cleaning Lyman"
         },
         {
           "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Lyman, SC"
+          "domain": "match.angi.com",
+          "title": "Angi: post-construction cleaning Lyman"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios no topo; adicionar à página de Lyman preço inicial, perguntas frequentes e a mensagem de atendimento a 6 milhas de Greer.",
+      "competitors": [
+        {
+          "pos": 1,
+          "domain": "angi.com",
+          "name": "First Class Cleaners LLC (citada pelo Angi)"
+        }
+      ],
+      "tip": "Topo dominado por diretórios; sem site de empresa local. Reforçar a página de Lyman com FAQ, preço inicial e avaliações, e linkar artigos de Lyman para ela.",
       "error": null
     },
     "wade-hampton-sc": {
@@ -1632,29 +1643,29 @@
     "spartanburg-sc": {
       "city": "Spartanburg, SC",
       "query": "house cleaning Spartanburg SC",
-      "checkedAt": "2026-12-19T03:45:00Z",
+      "checkedAt": "2026-12-20T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Spartanburg, SC"
+          "title": "Care.com: house cleaning Spartanburg"
         },
         {
           "pos": 2,
           "domain": "match.angi.com",
-          "title": "Angi: Spartanburg maid service"
+          "title": "Angi: maid service Spartanburg"
         },
         {
           "pos": 3,
           "domain": "thumbtack.com",
-          "title": "Refreshly LLC"
+          "title": "Thumbtack: Refreshly LLC"
         },
         {
           "pos": 4,
           "domain": "thecleaningauthority.com",
-          "title": "The Cleaning Authority Spartanburg"
+          "title": "The Cleaning Authority: Spartanburg"
         },
         {
           "pos": 5,
@@ -1664,39 +1675,39 @@
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com housekeeping page 3"
+          "title": "Care.com: housekeeping Spartanburg page 3"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com housekeeping page 2"
+          "title": "Care.com: housekeeping Spartanburg page 2"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com housekeeping Spartanburg"
+          "title": "Care.com: housekeeping Spartanburg"
         },
         {
           "pos": 9,
           "domain": "thumbtack.com",
-          "title": "A MoM's Touch Cleaning Service"
+          "title": "Thumbtack: A MoM's Touch Cleaning Service"
         },
         {
           "pos": 10,
           "domain": "thumbtack.com",
-          "title": "Cleaning Maid Easy LLC"
+          "title": "Thumbtack: Cleaning Maid Easy LLC"
         }
       ],
       "competitors": [
         {
-          "pos": 3,
-          "domain": "thumbtack.com",
-          "name": "Refreshly LLC"
-        },
-        {
           "pos": 4,
           "domain": "thecleaningauthority.com",
           "name": "The Cleaning Authority"
+        },
+        {
+          "pos": 3,
+          "domain": "thumbtack.com",
+          "name": "Refreshly LLC"
         },
         {
           "pos": 9,
@@ -1704,7 +1715,7 @@
           "name": "A MoM's Touch Cleaning Service"
         }
       ],
-      "tip": "The Cleaning Authority e perfis do Thumbtack aparecem; na página de Spartanburg mostrar preço inicial, avaliações e FAQ para competir com a franquia.",
+      "tip": "The Cleaning Authority tem página própria para Spartanburg e para o condado. Criar/reforçar nossa página de Spartanburg com serviços, preço inicial, avaliações e FAQ, e ligar artigos da cidade a ela.",
       "error": null
     },
     "fountain-inn-sc": {
@@ -2391,7 +2402,7 @@
     "gray-court-sc": {
       "city": "Gray Court, SC",
       "query": "house cleaning Gray Court SC",
-      "checkedAt": "2026-12-19T03:45:00Z",
+      "checkedAt": "2026-12-20T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2418,7 +2429,7 @@
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi: Gray Court cleaning"
+          "title": "Angi: cleaning Gray Court"
         },
         {
           "pos": 6,
@@ -2446,8 +2457,14 @@
           "title": "BBB: floor cleaning Gray Court"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios no topo; a página de Gray Court pode ganhar com preço inicial, FAQ e menção a faxina de mudança, que o Care.com lista.",
+      "competitors": [
+        {
+          "pos": null,
+          "domain": "instaservice.com",
+          "name": "InstaService (plataforma nacional, 3-bed/2-bath)"
+        }
+      ],
+      "tip": "Poucos resultados locais; só diretórios e uma plataforma nacional. Oportunidade: página de Gray Court com preço por tamanho de casa (como a InstaService) e avaliações.",
       "error": null
     },
     "pelzer-sc": {
@@ -2817,64 +2834,63 @@
     "pacolet-sc": {
       "city": "Pacolet, SC",
       "query": "house cleaning Pacolet SC",
-      "checkedAt": "2026-12-19T00:45:00Z",
+      "checkedAt": "2026-12-20T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "local.yahoo.com",
-          "title": "House Cleaning in Pacolet, SC"
+          "domain": "care.com",
+          "title": "Care.com: house cleaning Pacolet, SC"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Top 10 Best House cleaners in Pacolet, SC"
+          "title": "Angi: house cleaning Pacolet"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "House Cleaning Services in Pacolet, SC - Cleaners Starting at $25.00/hr"
+          "title": "Care.com: housekeepers Pacolet"
         },
         {
           "pos": 4,
-          "domain": "yelp.com",
-          "title": "THE BEST 10 HOME CLEANING near PACOLET, SC 29372"
+          "domain": "angi.com",
+          "title": "Angi: cleaning Pacolet"
         },
         {
           "pos": 5,
-          "domain": "housekeeper.com",
-          "title": "Find Cleaners, Housekeepers & Housekeeping Services in Pacolet"
+          "domain": "bbb.org",
+          "title": "BBB: janitor Pacolet"
         },
         {
           "pos": 6,
-          "domain": "yelp.com",
-          "title": "THE BEST 10 HOME CLEANING NEAR SUNNY ACRES RD, PACOLET"
+          "domain": "care.com",
+          "title": "Care.com: housekeeping Pacolet"
         },
         {
           "pos": 7,
-          "domain": "wfskills.com",
-          "title": "House Cleaning in Pacolet, South Carolina"
+          "domain": "care.com",
+          "title": "Care.com: cleaning ladies Pacolet"
         },
         {
           "pos": 8,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Pacolet, SC"
+          "domain": "prod.bbb.org",
+          "title": "BBB: maid service Pacolet"
         },
         {
           "pos": 9,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Central Pacolet, SC"
-        }
-      ],
-      "competitors": [
+          "domain": "prod.bbb.org",
+          "title": "BBB: wall cleaning Pacolet"
+        },
         {
-          "pos": 8,
-          "domain": "homeglowcleaningservices.com",
-          "name": "Home Glow Cleaning Services"
+          "pos": 10,
+          "domain": "prod.bbb.org",
+          "title": "BBB: clean up services Pacolet"
         }
       ],
-      "tip": "Só diretórios e a Home Glow aparecem; a Home Glow mostra preço a partir de $179 por visita. Colocar faixa de preço e FAQ na página de Pacolet para entrar nesse espaço.",
+      "competitors": [],
+      "tip": "Só diretórios (Care.com, Angi, BBB) aparecem; nenhuma empresa local com site próprio. Boa chance: reforçar a página de Pacolet com preço inicial, avaliações do Google e FAQ para ocupar o espaço de empresa local.",
       "error": null
     },
     "pickens-sc": {
