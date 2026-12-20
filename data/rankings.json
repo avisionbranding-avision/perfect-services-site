@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:45:00Z",
+  "updatedAt": "2026-12-20T15:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -328,7 +328,7 @@
     "wellford-sc": {
       "city": "Wellford, SC",
       "query": "house cleaning Wellford SC",
-      "checkedAt": "2026-12-19T18:45:00Z",
+      "checkedAt": "2026-12-20T15:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -340,22 +340,22 @@
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "House cleaning Wellford"
+          "title": "Care.com house cleaning Wellford"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Cleaning Wellford"
+          "title": "Angi cleaning Wellford"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Housekeeping Wellford"
+          "title": "Care.com housekeeping Wellford"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "House cleaning Wellford"
+          "title": "house cleaning Wellford"
         },
         {
           "pos": 6,
@@ -383,14 +383,8 @@
           "title": "Disinfecting Services"
         }
       ],
-      "competitors": [
-        {
-          "pos": 11,
-          "domain": "experience.com",
-          "name": "Gold Crown Cleaning Service, LLC"
-        }
-      ],
-      "tip": "O topo é só de diretórios que mostram nota e número de avaliações (Angi e HomeAdvisor); mostrar a nota 5,0 do Google e o preço inicial na página de Wellford ajuda a competir.",
+      "competitors": [],
+      "tip": "Topo dominado por diretórios; Angi e HomeAdvisor mostram empresas com nota e quantidade de avaliações. Mostrar nota do Google e avaliações reais na página de Wellford para competir.",
       "error": null
     },
     "startex-sc": {
@@ -1229,7 +1223,7 @@
     "gantt-sc": {
       "city": "Gantt, SC",
       "query": "house cleaning Gantt SC",
-      "checkedAt": "2026-12-19T18:45:00Z",
+      "checkedAt": "2026-12-20T15:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1241,7 +1235,7 @@
         {
           "pos": 2,
           "domain": "thumbtack.com",
-          "title": "Canton Cleaning Company"
+          "title": "Thumbtack (outra cidade)"
         },
         {
           "pos": 3,
@@ -1261,7 +1255,7 @@
         {
           "pos": 6,
           "domain": "thumbtack.com",
-          "title": "NJSC Services"
+          "title": "thumbtack.com"
         },
         {
           "pos": 7,
@@ -1271,7 +1265,7 @@
         {
           "pos": 8,
           "domain": "thumbtack.com",
-          "title": "SC Preferred Cleaners"
+          "title": "thumbtack.com"
         },
         {
           "pos": 9,
@@ -1281,34 +1275,28 @@
         {
           "pos": 10,
           "domain": "angi.com",
-          "title": "cleaning (Gable)"
+          "title": "angi.com (Gable)"
         }
       ],
-      "competitors": [
-        {
-          "pos": 1,
-          "domain": "thebuildermarket.com",
-          "name": "Castle Keepers House Cleaning (lista de Gantt)"
-        }
-      ],
-      "tip": "Nenhuma empresa local de Gantt domina; os resultados são de outras cidades. Página de Gantt com 'Gantt, SC' no título, área atendida e preço inicial pode ocupar o espaço.",
+      "competitors": [],
+      "tip": "A busca quase não traz resultados de Gantt (vêm outras cidades da SC): a concorrência é fraca. Uma página de Gantt bem localizada, com serviços e áreas vizinhas, pode chegar ao topo.",
       "error": null
     },
     "roebuck-sc": {
       "city": "Roebuck, SC",
       "query": "house cleaning Roebuck SC",
-      "checkedAt": "2026-12-19T18:45:00Z",
+      "checkedAt": "2026-12-20T15:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House cleaning Roebuck"
+          "title": "Care.com house cleaning Roebuck"
         },
         {
           "pos": 2,
-          "domain": "angi.com",
+          "domain": "match.angi.com",
           "title": "Compare Quotes from House Cleaning Services"
         },
         {
@@ -1329,7 +1317,7 @@
         {
           "pos": 6,
           "domain": "angi.com",
-          "title": "cleaning"
+          "title": "Angi cleaning Roebuck"
         },
         {
           "pos": 7,
@@ -1344,7 +1332,7 @@
         {
           "pos": 9,
           "domain": "bbb.org",
-          "title": "Janitor Roebuck"
+          "title": "BBB janitor Roebuck"
         },
         {
           "pos": 10,
@@ -1352,32 +1340,26 @@
           "title": "Window Cleaning"
         }
       ],
-      "competitors": [
-        {
-          "pos": 3,
-          "domain": "angi.com",
-          "name": "First Class Cleaners LLC (nota 4,70 em 46 avaliações)"
-        }
-      ],
-      "tip": "O topo é só de diretórios; a Angi mostra First Class Cleaners com nota 4,7. Mostrar nossa nota 5,0 do Google e preço por visita na página de Roebuck.",
+      "competitors": [],
+      "tip": "Só diretórios no topo; a Angi destaca uma empresa com nota 4,7. Mostrar avaliações e um bloco de limpeza de mudança (move-out) na página de Roebuck.",
       "error": null
     },
     "boiling-springs-sc": {
       "city": "Boiling Springs, SC",
       "query": "house cleaning Boiling Springs SC",
-      "checkedAt": "2026-12-19T18:45:00Z",
+      "checkedAt": "2026-12-20T15:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House cleaning Boiling Springs"
+          "title": "Care.com house cleaning Boiling Springs"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Housekeeping Boiling Springs"
+          "title": "Housekeeping page 2"
         },
         {
           "pos": 3,
@@ -1392,7 +1374,7 @@
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Housekeeping Boiling Springs"
+          "title": "Housekeeping page 3"
         },
         {
           "pos": 6,
@@ -1402,7 +1384,7 @@
         {
           "pos": 7,
           "domain": "thumbtack.com",
-          "title": "Carolina Cleaning & Staging Service"
+          "title": "Thumbtack pro"
         },
         {
           "pos": 8,
@@ -1412,7 +1394,7 @@
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Cost of house cleaning Boiling Springs"
+          "title": "Care.com cost"
         },
         {
           "pos": 10,
@@ -1420,25 +1402,14 @@
           "title": "Cleaning one time service"
         }
       ],
-      "competitors": [
-        {
-          "pos": 7,
-          "domain": "thumbtack.com",
-          "name": "Carolina Cleaning & Staging Service"
-        },
-        {
-          "pos": 13,
-          "domain": "thumbtack.com",
-          "name": "Tidy Cleaning"
-        }
-      ],
-      "tip": "Care.com domina o topo com preço médio por hora; colocar preço inicial e nota do Google na página de Boiling Springs e citar Spartanburg.",
+      "competitors": [],
+      "tip": "Care.com domina e mostra preço médio por hora. Colocar uma faixa de preço de referência e perguntas frequentes na página de Boiling Springs.",
       "error": null
     },
     "marietta-sc": {
       "city": "Marietta, SC",
       "query": "house cleaning Marietta SC",
-      "checkedAt": "2026-12-19T18:45:00Z",
+      "checkedAt": "2026-12-20T15:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1450,7 +1421,7 @@
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "House cleaning Marietta"
+          "title": "Care.com house cleaning Marietta"
         },
         {
           "pos": 3,
@@ -1460,7 +1431,7 @@
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Housekeeping Marietta"
+          "title": "Housekeeping Marietta page 2"
         },
         {
           "pos": 5,
@@ -1485,7 +1456,7 @@
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Cleaning lady Marietta page 2"
+          "title": "Cleaning lady page 2"
         },
         {
           "pos": 10,
@@ -1494,7 +1465,7 @@
         }
       ],
       "competitors": [],
-      "tip": "A busca mistura Marietta, SC com Marietta, GA (Cleaning Authority, Merry Maids); deixar claro 'Marietta, South Carolina' no título e no texto da página.",
+      "tip": "A busca mistura Marietta, SC com Marietta, GA (franquias de GA). Deixar claro 'Marietta, SC (Greenville County)' no título e no texto da página.",
       "error": null
     },
     "landrum-sc": {
@@ -2661,79 +2632,63 @@
     "williamston-sc": {
       "city": "Williamston, SC",
       "query": "house cleaning Williamston SC",
-      "checkedAt": "2026-12-19T15:40:00Z",
+      "checkedAt": "2026-12-20T15:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House Cleaning Services in Williamston, SC"
+          "title": "Find Trusted House Cleaning Services in Williamston, SC"
         },
         {
           "pos": 2,
-          "domain": "yellowpages.com",
-          "title": "Best 30 House Cleaning in Williamston, SC"
+          "domain": "angi.com",
+          "title": "Angi cleaning Williamston"
         },
         {
           "pos": 3,
-          "domain": "housekeeper.com",
-          "title": "Housekeepers in Williamston, SC"
+          "domain": "match.angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 4,
-          "domain": "ariscleaningservices.com",
-          "title": "Affordable Cleaning Service in Williamston, SC"
+          "domain": "care.com",
+          "title": "Evans Cleaning Service"
         },
         {
           "pos": 5,
-          "domain": "myhomet.com",
-          "title": "House Cleaning in Williamston, SC"
+          "domain": "homeadvisor.com",
+          "title": "Cleaning one time service"
         },
         {
           "pos": 6,
-          "domain": "gototalcarecleaning.com",
-          "title": "House Cleaning Williamston, SC"
+          "domain": "care.com",
+          "title": "Cleaning lady Williamston"
         },
         {
           "pos": 7,
-          "domain": "cvpressurewash.com",
-          "title": "Pressure Washing Williamston SC"
+          "domain": "care.com",
+          "title": "Housekeepers Williamston"
         },
         {
           "pos": 8,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Williamston, SC"
+          "domain": "care.com",
+          "title": "Housekeepers Williamston page 2"
         },
         {
           "pos": 9,
-          "domain": "nestlyhomeservices.com",
-          "title": "Williamston, SC House & Deep Cleaning"
+          "domain": "homeadvisor.com",
+          "title": "house cleaning Williamston"
+        },
+        {
+          "pos": 10,
+          "domain": "homeadvisor.com",
+          "title": "Maid Service"
         }
       ],
-      "competitors": [
-        {
-          "pos": 4,
-          "domain": "ariscleaningservices.com",
-          "name": "Aris Cleaning Services"
-        },
-        {
-          "pos": 6,
-          "domain": "gototalcarecleaning.com",
-          "name": "TotalCare Cleaning"
-        },
-        {
-          "pos": 8,
-          "domain": "homeglowcleaningservices.com",
-          "name": "Home Glow"
-        },
-        {
-          "pos": 9,
-          "domain": "nestlyhomeservices.com",
-          "name": "Nestly Home Services"
-        }
-      ],
-      "tip": "Vários concorrentes mostram preço na página (a partir de $81 a $199 por visita). Destacar na página de Williamston a faixa de preço, a visita grátis e as avaliações do Google.",
+      "competitors": [],
+      "tip": "Só diretórios (Care.com, Angi, HomeAdvisor) aparecem; nenhuma empresa local com site próprio. Oportunidade: reforçar a página de Williamston com serviços, preço de referência e avaliações do Google.",
       "error": null
     },
     "pacolet-sc": {
