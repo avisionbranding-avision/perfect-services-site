@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:40:00Z",
+  "updatedAt": "2026-12-21T15:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -1032,14 +1032,14 @@
     "simpsonville-sc": {
       "city": "Simpsonville, SC",
       "query": "house cleaning Simpsonville SC",
-      "checkedAt": "2026-12-20T18:35:00Z",
+      "checkedAt": "2026-12-21T15:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House cleaning Simpsonville"
+          "title": "Care.com house cleaning Simpsonville"
         },
         {
           "pos": 2,
@@ -1048,7 +1048,7 @@
         },
         {
           "pos": 3,
-          "domain": "angi.com",
+          "domain": "match.angi.com",
           "title": "Compare Quotes from House Cleaning Services"
         },
         {
@@ -1059,7 +1059,7 @@
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "Cleaning Services Simpsonville"
+          "title": "Cleaning Services (BBB)"
         },
         {
           "pos": 6,
@@ -1068,13 +1068,13 @@
         },
         {
           "pos": 7,
-          "domain": "angi.com",
+          "domain": "match.angi.com",
           "title": "Compare Quotes from Cleaning Services"
         },
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "Compare Quotes from One-Time Cleaning Services"
+          "title": "One-Time Cleaning Services"
         },
         {
           "pos": 9,
@@ -1091,7 +1091,7 @@
         {
           "pos": 2,
           "domain": "maidpro.com",
-          "name": "MaidPro Simpsonville"
+          "name": "MaidPro"
         },
         {
           "pos": 9,
@@ -1099,7 +1099,7 @@
           "name": "Purely Cleaning Solutions"
         }
       ],
-      "tip": "A franquia MaidPro tem página própria da cidade em 2º; reforçar a página de Simpsonville com título local claro, avaliações do Google e um FAQ de preços para disputar a busca com ela.",
+      "tip": "A franquia MaidPro é a única empresa com site próprio no topo. Destacar na página de Simpsonville o atendimento local feito pelos donos, as avaliações do Google e o orçamento grátis para se diferenciar da franquia.",
       "error": null
     },
     "berea-sc": {
@@ -1568,19 +1568,19 @@
     "landrum-sc": {
       "city": "Landrum, SC",
       "query": "house cleaning Landrum SC",
-      "checkedAt": "2026-12-20T18:35:00Z",
+      "checkedAt": "2026-12-21T15:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House cleaning Landrum"
+          "title": "Care.com house cleaning Landrum"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "house cleaning"
+          "title": "house cleaning (Angi)"
         },
         {
           "pos": 3,
@@ -1590,7 +1590,7 @@
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "house cleaning Landrum"
+          "title": "house cleaning Landrum SC"
         },
         {
           "pos": 5,
@@ -1609,22 +1609,22 @@
         },
         {
           "pos": 8,
-          "domain": "angi.com",
+          "domain": "match.angi.com",
           "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Housekeepers Landrum page 0"
+          "title": "Housekeepers Landrum (page 0)"
         },
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Housekeepers Landrum page 3"
+          "title": "Housekeepers Landrum (page 3)"
         }
       ],
       "competitors": [],
-      "tip": "Nenhuma empresa local aparece, só diretórios; a página de Landrum pode ganhar com conteúdo local específico (ruas, bairros, tipos de casa) e avaliações visíveis.",
+      "tip": "Resultado dominado por diretórios e nenhuma empresa local com site aparece. Boa chance: página de Landrum com preços em faixa, FAQ e menção à proximidade de Greer e Tryon.",
       "error": null
     },
     "spartanburg-sc": {
@@ -1668,28 +1668,28 @@
     "fountain-inn-sc": {
       "city": "Fountain Inn, SC",
       "query": "house cleaning Fountain Inn SC",
-      "checkedAt": "2026-12-20T18:35:00Z",
+      "checkedAt": "2026-12-21T15:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House cleaning Fountain Inn"
+          "title": "Care.com house cleaning Fountain Inn"
         },
         {
           "pos": 2,
           "domain": "bbb.org",
-          "title": "House Cleaning Fountain Inn"
+          "title": "Showing: 1,218 results for House Cleaning"
         },
         {
           "pos": 3,
-          "domain": "angi.com",
+          "domain": "match.angi.com",
           "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 4,
-          "domain": "angi.com",
+          "domain": "match.angi.com",
           "title": "Compare Quotes from Cleaning Services"
         },
         {
@@ -1700,12 +1700,12 @@
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "Cleaning Services Fountain Inn"
+          "title": "Cleaning Services (BBB)"
         },
         {
           "pos": 7,
           "domain": "homeadvisor.com",
-          "title": "house cleaning Fountain Inn"
+          "title": "house cleaning Fountain Inn SC"
         },
         {
           "pos": 8,
@@ -1720,11 +1720,11 @@
         {
           "pos": 10,
           "domain": "angi.com",
-          "title": "Cleaning Fountain Inn"
+          "title": "Cleaning (Angi)"
         }
       ],
       "competitors": [],
-      "tip": "Topo 100% diretórios; criar na página de Fountain Inn um bloco curto de preços de referência e perguntas frequentes, que os diretórios não mostram.",
+      "tip": "Nenhuma empresa com site próprio nas 10 primeiras posições. Publicar na página de Fountain Inn faixa de preço, FAQ e avaliações do Google para ocupar essa lacuna.",
       "error": null
     },
     "woodruff-sc": {
@@ -1782,7 +1782,7 @@
     "powdersville-sc": {
       "city": "Powdersville, SC",
       "query": "house cleaning Powdersville SC",
-      "checkedAt": "2026-12-20T18:35:00Z",
+      "checkedAt": "2026-12-21T15:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1799,7 +1799,7 @@
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "House cleaning Easley"
+          "title": "house cleaning (Easley)"
         },
         {
           "pos": 4,
@@ -1814,7 +1814,7 @@
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "House cleaning Pelzer"
+          "title": "213 results for House Cleaning (Pelzer)"
         },
         {
           "pos": 7,
@@ -1829,12 +1829,12 @@
         {
           "pos": 9,
           "domain": "bbb.org",
-          "title": "House cleaning Clemson"
+          "title": "1,222 results for House Cleaning (Clemson)"
         },
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "House cleaning Pickens"
+          "title": "1,224 results for House Cleaning (Pickens)"
         }
       ],
       "competitors": [
@@ -1849,7 +1849,7 @@
           "name": "SNP 365 Cleaners"
         }
       ],
-      "tip": "Os resultados nem são de Powdersville; há espaço para a nossa página ranquear com conteúdo local forte (Powdersville, Piedmont e Easley) e avaliações do Google em destaque.",
+      "tip": "Busca fraca: só perfis genéricos e de cidades vizinhas. A página de Powdersville pode subir rápido citando Easley, Greenville e Piedmont, com FAQ e preços em faixa.",
       "error": null
     },
     "tryon-nc": {
@@ -1902,33 +1902,33 @@
     "piedmont-sc": {
       "city": "Piedmont, SC",
       "query": "house cleaning Piedmont SC",
-      "checkedAt": "2026-12-20T18:35:00Z",
+      "checkedAt": "2026-12-21T15:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House cleaning Piedmont"
+          "title": "Care.com house cleaning Piedmont"
         },
         {
           "pos": 2,
-          "domain": "angi.com",
+          "domain": "match.angi.com",
           "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "house cleaning"
+          "title": "house cleaning (Angi)"
         },
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "house cleaning Piedmont"
+          "title": "house cleaning Piedmont SC"
         },
         {
           "pos": 5,
-          "domain": "angi.com",
+          "domain": "match.angi.com",
           "title": "Compare Quotes from Cleaning Services"
         },
         {
@@ -1944,7 +1944,7 @@
         {
           "pos": 8,
           "domain": "angi.com",
-          "title": "Cleaning Piedmont"
+          "title": "Cleaning (Angi)"
         },
         {
           "pos": 9,
@@ -1954,11 +1954,17 @@
         {
           "pos": 10,
           "domain": "thumbtack.com",
-          "title": "Over Moon Residential Solutions"
+          "title": "Over the Moon Residential Solutions"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios no topo e nenhuma empresa local; a página de Piedmont pode se destacar com serviços listados, área atendida e avaliações reais do Google.",
+      "competitors": [
+        {
+          "pos": 10,
+          "domain": "thumbtack.com",
+          "name": "Over the Moon Residential Solutions"
+        }
+      ],
+      "tip": "Só diretórios; Care.com mostra tarifa média por hora. Colocar na página de Piedmont um comparativo de preço por visita e avaliações do Google para competir com esses diretórios.",
       "error": null
     },
     "pauline-sc": {
@@ -2564,7 +2570,7 @@
     "williamston-sc": {
       "city": "Williamston, SC",
       "query": "house cleaning Williamston SC",
-      "checkedAt": "2026-12-20T15:45:00Z",
+      "checkedAt": "2026-12-21T15:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2576,7 +2582,7 @@
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi cleaning Williamston"
+          "title": "Cleaning companies in Williamston (Angi)"
         },
         {
           "pos": 3,
@@ -2586,7 +2592,7 @@
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Evans Cleaning Service"
+          "title": "Evans Cleaning Service (Care.com)"
         },
         {
           "pos": 5,
@@ -2596,31 +2602,37 @@
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Cleaning lady Williamston"
+          "title": "Cleaning lady in Williamston, SC"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Housekeepers Williamston"
+          "title": "Housekeepers in Williamston, SC"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Housekeepers Williamston page 2"
+          "domain": "homeadvisor.com",
+          "title": "House cleaning Williamston SC"
         },
         {
           "pos": 9,
           "domain": "homeadvisor.com",
-          "title": "house cleaning Williamston"
+          "title": "Maid Service"
         },
         {
           "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "Maid Service"
+          "domain": "thebuildermarket.com",
+          "title": "Top-Rated Cleaning & Maid Services in Williamston, SC"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios (Care.com, Angi, HomeAdvisor) aparecem; nenhuma empresa local com site próprio. Oportunidade: reforçar a página de Williamston com serviços, preço de referência e avaliações do Google.",
+      "competitors": [
+        {
+          "pos": 4,
+          "domain": "care.com",
+          "name": "Evans Cleaning Service"
+        }
+      ],
+      "tip": "Só diretórios (Care.com, Angi, HomeAdvisor) aparecem; nenhuma empresa própria no topo. Reforçar a página de Williamston com preço-base, avaliações do Google e FAQ para ser a primeira empresa com site próprio.",
       "error": null
     },
     "pacolet-sc": {
