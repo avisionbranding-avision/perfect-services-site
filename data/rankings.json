@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:40:00Z",
+  "updatedAt": "2026-12-21T12:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -248,63 +248,89 @@
     "wellford-sc": {
       "city": "Wellford, SC",
       "query": "house cleaning Wellford SC",
-      "checkedAt": "2026-12-20T15:45:00Z",
+      "checkedAt": "2026-12-21T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "house cleaning"
+          "title": "Top 10 Best House cleaners in Wellford, SC"
         },
         {
           "pos": 2,
-          "domain": "care.com",
-          "title": "Care.com house cleaning Wellford"
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Wellford, SC"
         },
         {
           "pos": 3,
-          "domain": "angi.com",
-          "title": "Angi cleaning Wellford"
+          "domain": "yellowpages.com",
+          "title": "Best 30 House Cleaning in Wellford, SC with Reviews"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Care.com housekeeping Wellford"
+          "domain": "mollymaid.com",
+          "title": "Apartment and Condo Cleaning Services in Wellford, SC"
         },
         {
           "pos": 5,
-          "domain": "homeadvisor.com",
-          "title": "house cleaning Wellford"
+          "domain": "myhomet.com",
+          "title": "House Cleaning in Wellford, South Carolina"
         },
         {
           "pos": 6,
-          "domain": "homeadvisor.com",
-          "title": "Range Hood Clean"
+          "domain": "milanamaid.com",
+          "title": "Cleaning Services in Wellford, SC"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Cleaning lady Wellford"
+          "domain": "jcmaidservices.com",
+          "title": "Trusted Maid Services in Wellford, South Carolina"
         },
         {
           "pos": 8,
-          "domain": "homeadvisor.com",
-          "title": "Cleaning one time service"
+          "domain": "instaservice.com",
+          "title": "Full House Cleaning Services in Wellford"
         },
         {
           "pos": 9,
-          "domain": "homeadvisor.com",
-          "title": "Cleaning Maid Services Wellford"
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Wellford, SC"
         },
         {
           "pos": 10,
-          "domain": "bbb.org",
-          "title": "Disinfecting Services"
+          "domain": "nestlyhomeservices.com",
+          "title": "Wellford, SC House Cleaning"
         }
       ],
-      "competitors": [],
-      "tip": "Topo dominado por diretórios; Angi e HomeAdvisor mostram empresas com nota e quantidade de avaliações. Mostrar nota do Google e avaliações reais na página de Wellford para competir.",
+      "competitors": [
+        {
+          "pos": 2,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
+        },
+        {
+          "pos": 6,
+          "domain": "milanamaid.com",
+          "name": "Milana Maid"
+        },
+        {
+          "pos": 7,
+          "domain": "jcmaidservices.com",
+          "name": "JC Maid Service"
+        },
+        {
+          "pos": 9,
+          "domain": "homeglowcleaningservices.com",
+          "name": "Home Glow Cleaning Services"
+        },
+        {
+          "pos": 10,
+          "domain": "nestlyhomeservices.com",
+          "name": "Nestly"
+        }
+      ],
+      "tip": "Diretórios (Angi, Yellow Pages) lideram; completar os perfis do Angi e Yellow Pages e destacar na página de Wellford a limpeza profunda e a de mudança, serviços que os concorrentes listam com preço.",
       "error": null
     },
     "startex-sc": {
@@ -1225,249 +1251,318 @@
     "gantt-sc": {
       "city": "Gantt, SC",
       "query": "house cleaning Gantt SC",
-      "checkedAt": "2026-12-20T15:45:00Z",
+      "checkedAt": "2026-12-21T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "thebuildermarket.com",
-          "title": "Top-Rated Cleaning & Maid Services Near You in Gantt, SC"
+          "domain": "yelp.com",
+          "title": "TOP 10 BEST House Cleaning Services near Gantt, SC"
         },
         {
           "pos": 2,
-          "domain": "thumbtack.com",
-          "title": "Thumbtack (outra cidade)"
+          "domain": "yelp.com",
+          "title": "HOME CLEANING NEAR GANTT, SC 29605"
         },
         {
           "pos": 3,
-          "domain": "thumbtack.com",
-          "title": "Sc cleaning services"
+          "domain": "houserepair911.com",
+          "title": "House Cleaning in Gantt, SC — 24/7 Vetted Local Pros"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "South Carolina Housekeeping Services"
+          "domain": "hellocleaners.us",
+          "title": "Move-In Cleaning in Gantt, SC"
         },
         {
           "pos": 5,
-          "domain": "angi.com",
-          "title": "house cleaning (Gaston)"
+          "domain": "olivacleaningservices.com",
+          "title": "House Cleaning in Gantt, SC"
         },
         {
           "pos": 6,
-          "domain": "thumbtack.com",
-          "title": "thumbtack.com"
+          "domain": "hellocleaners.us",
+          "title": "Deep Cleaning in Gantt, SC"
         },
         {
           "pos": 7,
-          "domain": "maids.com",
-          "title": "House Cleaning Services in South Carolina"
+          "domain": "hellocleaners.us",
+          "title": "Hoarder / Heavy-Duty Cleaning in Gantt, SC"
         },
         {
           "pos": 8,
-          "domain": "thumbtack.com",
-          "title": "thumbtack.com"
+          "domain": "hellocleaners.us",
+          "title": "Move-Out Cleaning in Gantt, SC"
         },
         {
           "pos": 9,
-          "domain": "angi.com",
-          "title": "house cleaning (Gresham)"
+          "domain": "hellocleaners.us",
+          "title": "Same-Day Cleaning in Gantt, SC"
         },
         {
           "pos": 10,
-          "domain": "angi.com",
-          "title": "angi.com (Gable)"
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Gantt, SC"
         }
       ],
-      "competitors": [],
-      "tip": "A busca quase não traz resultados de Gantt (vêm outras cidades da SC): a concorrência é fraca. Uma página de Gantt bem localizada, com serviços e áreas vizinhas, pode chegar ao topo.",
+      "competitors": [
+        {
+          "pos": 3,
+          "domain": "houserepair911.com",
+          "name": "House Repair 911"
+        },
+        {
+          "pos": 4,
+          "domain": "hellocleaners.us",
+          "name": "Hellocleaners"
+        },
+        {
+          "pos": 5,
+          "domain": "olivacleaningservices.com",
+          "name": "Oliva Cleaning Services"
+        },
+        {
+          "pos": 10,
+          "domain": "homeglowcleaningservices.com",
+          "name": "Home Glow Cleaning Services"
+        }
+      ],
+      "tip": "Os concorrentes têm uma página por serviço em Gantt (mudança, profunda, mesmo dia) com preço inicial; criar conteúdo local de Gantt com preço-base e links para as páginas de serviço.",
       "error": null
     },
     "roebuck-sc": {
       "city": "Roebuck, SC",
       "query": "house cleaning Roebuck SC",
-      "checkedAt": "2026-12-20T15:45:00Z",
+      "checkedAt": "2026-12-21T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "Care.com house cleaning Roebuck"
+          "domain": "angi.com",
+          "title": "Top 10 Best House cleaners in Roebuck, SC"
         },
         {
           "pos": 2,
-          "domain": "match.angi.com",
-          "title": "Compare Quotes from House Cleaning Services"
+          "domain": "mapquest.com",
+          "title": "Christina's house's cleaning, Roebuck, SC 29376"
         },
         {
           "pos": 3,
-          "domain": "angi.com",
-          "title": "house cleaning"
+          "domain": "yelp.com",
+          "title": "TOP 10 BEST House Cleaners near Roebuck, SC"
         },
         {
           "pos": 4,
-          "domain": "homeadvisor.com",
-          "title": "house cleaning Roebuck"
+          "domain": "yelp.com",
+          "title": "HOME CLEANING NEAR ROEBUCK, SC 29376"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Cleaning lady Roebuck"
+          "domain": "yelp.com",
+          "title": "HOME CLEANING NEAR ROEBUCK, SC"
         },
         {
           "pos": 6,
-          "domain": "angi.com",
-          "title": "Angi cleaning Roebuck"
+          "domain": "housekeeper.com",
+          "title": "Cleaners & Housekeepers in Roebuck, South Carolina"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Cleaning lady Roebuck page 2"
+          "domain": "ariscleaningservices.com",
+          "title": "Professional Cleaning Service in Roebuck, SC"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Move-out cleaning Roebuck"
+          "domain": "wfskills.com",
+          "title": "House Cleaning in Roebuck, South Carolina"
         },
         {
           "pos": 9,
-          "domain": "bbb.org",
-          "title": "BBB janitor Roebuck"
-        },
-        {
-          "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "Window Cleaning"
+          "domain": "en.wikipedia.org",
+          "title": "Roberson-Everett-Roebuck House"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios no topo; a Angi destaca uma empresa com nota 4,7. Mostrar avaliações e um bloco de limpeza de mudança (move-out) na página de Roebuck.",
+      "competitors": [
+        {
+          "pos": 2,
+          "domain": "mapquest.com",
+          "name": "Christina's House Cleaning"
+        },
+        {
+          "pos": 7,
+          "domain": "ariscleaningservices.com",
+          "name": "Aris Cleaning Services"
+        }
+      ],
+      "tip": "Poucas empresas reais aparecem: só diretórios e autônomas. Boa chance; publicar um artigo local de Roebuck (perto de Spartanburg e Boiling Springs) e completar Yelp e Angi.",
       "error": null
     },
     "boiling-springs-sc": {
       "city": "Boiling Springs, SC",
       "query": "house cleaning Boiling Springs SC",
-      "checkedAt": "2026-12-20T15:45:00Z",
+      "checkedAt": "2026-12-21T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "Care.com house cleaning Boiling Springs"
+          "domain": "maidpro.com",
+          "title": "MaidPro Boiling Springs, SC"
         },
         {
           "pos": 2,
-          "domain": "care.com",
-          "title": "Housekeeping page 2"
+          "domain": "yellowpages.com",
+          "title": "Best 30 House Cleaning in Boiling Springs, SC with Reviews"
         },
         {
           "pos": 3,
-          "domain": "care.com",
-          "title": "Housekeeping Boiling Springs"
+          "domain": "m.yelp.com",
+          "title": "TOP 10 BEST Home Cleaning near Boiling Springs, SC"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Cleaning lady Boiling Springs"
+          "domain": "yelp.com",
+          "title": "HOME CLEANING NEAR BOILING SPRINGS, SC 29316"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Housekeeping page 3"
+          "domain": "myhomet.com",
+          "title": "House Cleaning in Boiling Springs, South Carolina"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Housekeepers Boiling Springs"
+          "domain": "gototalcarecleaning.com",
+          "title": "House Cleaning Boiling Springs, SC"
         },
         {
           "pos": 7,
-          "domain": "thumbtack.com",
-          "title": "Thumbtack pro"
+          "domain": "milanamaid.com",
+          "title": "House Cleaning in Boiling Springs, SC"
         },
         {
           "pos": 8,
-          "domain": "homeadvisor.com",
-          "title": "Range Hood Clean"
+          "domain": "milanamaid.com",
+          "title": "Deep House Cleaning in Boiling Springs, SC"
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com cost"
+          "domain": "tinacleans.com",
+          "title": "TinaCleans"
         },
         {
           "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "Cleaning one time service"
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Boiling Springs, SC"
         }
       ],
-      "competitors": [],
-      "tip": "Care.com domina e mostra preço médio por hora. Colocar uma faixa de preço de referência e perguntas frequentes na página de Boiling Springs.",
+      "competitors": [
+        {
+          "pos": 1,
+          "domain": "maidpro.com",
+          "name": "MaidPro"
+        },
+        {
+          "pos": 6,
+          "domain": "gototalcarecleaning.com",
+          "name": "TotalCare Cleaning"
+        },
+        {
+          "pos": 7,
+          "domain": "milanamaid.com",
+          "name": "Milana Maid"
+        },
+        {
+          "pos": 9,
+          "domain": "tinacleans.com",
+          "name": "TinaCleans"
+        },
+        {
+          "pos": 10,
+          "domain": "homeglowcleaningservices.com",
+          "name": "Home Glow Cleaning Services"
+        }
+      ],
+      "tip": "Franquia (MaidPro) no topo e concorrentes com preço e orçamento online; adicionar na página de Boiling Springs preço-base, FAQ e um botão de orçamento rápido, e linkar os artigos locais.",
       "error": null
     },
     "marietta-sc": {
       "city": "Marietta, SC",
       "query": "house cleaning Marietta SC",
-      "checkedAt": "2026-12-20T15:45:00Z",
+      "checkedAt": "2026-12-21T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "angi.com",
-          "title": "house cleaning"
+          "domain": "local.yahoo.com",
+          "title": "House Cleaning in Marietta, SC"
         },
         {
           "pos": 2,
-          "domain": "care.com",
-          "title": "Care.com house cleaning Marietta"
+          "domain": "angi.com",
+          "title": "Top 10 Best House cleaners in Slater-Marietta, SC"
         },
         {
           "pos": 3,
-          "domain": "homeadvisor.com",
-          "title": "house cleaning"
+          "domain": "care.com",
+          "title": "Find THE BEST Housekeepers Near Me in Marietta, SC"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Housekeeping Marietta page 2"
+          "domain": "thecleaningauthority.com",
+          "title": "Marietta House Cleaning Services (Marietta, GA)"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Housekeeping Marietta"
+          "domain": "twomaidscleaning.com",
+          "title": "Professional House Cleaning Services (Marietta, GA)"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "Cleaning lady Marietta"
+          "domain": "yelp.com",
+          "title": "Home Cleaning near Slater-Marietta, SC"
         },
         {
           "pos": 7,
-          "domain": "angi.com",
-          "title": "cleaning"
+          "domain": "yelp.com",
+          "title": "HOME CLEANING NEAR SLATER-MARIETTA, SC 29661"
         },
         {
           "pos": 8,
-          "domain": "homeadvisor.com",
-          "title": "Range Hood Clean"
+          "domain": "marietta-sc.lcbcleaning.com",
+          "title": "Best Disinfection & Sanitization in Marietta, SC"
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "Cleaning lady page 2"
+          "domain": "instaservice.com",
+          "title": "Full House Cleaning Services in Marietta"
         },
         {
           "pos": 10,
-          "domain": "care.com",
-          "title": "Move-out cleaning Marietta"
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Slater-Marietta, SC"
         }
       ],
-      "competitors": [],
-      "tip": "A busca mistura Marietta, SC com Marietta, GA (franquias de GA). Deixar claro 'Marietta, SC (Greenville County)' no título e no texto da página.",
+      "competitors": [
+        {
+          "pos": 8,
+          "domain": "marietta-sc.lcbcleaning.com",
+          "name": "LCB Cleaning"
+        },
+        {
+          "pos": 9,
+          "domain": "instaservice.com",
+          "name": "InstaService"
+        },
+        {
+          "pos": 10,
+          "domain": "homeglowcleaningservices.com",
+          "name": "Home Glow Cleaning Services"
+        }
+      ],
+      "tip": "Marietta SC se confunde com Marietta GA; deixar claro 'Marietta, SC (Greenville County)' no título e no texto da página e citar Travelers Rest e Slater-Marietta.",
       "error": null
     },
     "landrum-sc": {
@@ -2381,69 +2476,89 @@
     "flat-rock-nc": {
       "city": "Flat Rock, NC",
       "query": "house cleaning Flat Rock NC",
-      "checkedAt": "2026-12-20T12:45:00Z",
+      "checkedAt": "2026-12-21T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "House cleaning Flat Rock NC (Care.com)"
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Flat Rock, North Carolina"
         },
         {
           "pos": 2,
-          "domain": "angi.com",
-          "title": "House cleaning Flat Rock (Angi)"
+          "domain": "yelp.com",
+          "title": "TOP 10 BEST House Cleaning Services in Flat Rock, NC"
         },
         {
           "pos": 3,
-          "domain": "care.com",
-          "title": "Housekeeping Flat Rock NC"
+          "domain": "yelp.com",
+          "title": "Home Cleaning near Flat Rock, NC 27043"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Housekeepers Flat Rock NC"
+          "domain": "housekeeper.com",
+          "title": "Find Cleaners, Housekeepers & Housekeeping Services in Flat Rock"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Housekeeping services Flat Rock NC"
+          "domain": "yelp.com",
+          "title": "TOP 10 BEST Home Cleaning in Flat Rock, NC"
         },
         {
           "pos": 6,
-          "domain": "care.com",
-          "title": "House cleaning East Flat Rock NC"
+          "domain": "callmyservices.org",
+          "title": "Cleaning Services Flat Rock, NC"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Housekeeping services Flat Rock NC (p2)"
+          "domain": "ariscleaningservices.com",
+          "title": "Professional Cleaning Service in Flat Rock, NC"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Housekeepers Flat Rock NC (p2)"
+          "domain": "laclean4you.com",
+          "title": "Home Cleaning Services in Flat Rock, NC"
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "Cleaning lady Flat Rock NC"
+          "domain": "glowwaveservices.com",
+          "title": "House Cleaning in Flat Rock, NC"
         },
         {
           "pos": 10,
-          "domain": "care.com",
-          "title": "Cleaning lady East Flat Rock NC"
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Flat Rock, NC"
         }
       ],
       "competitors": [
         {
-          "pos": 14,
-          "domain": "homeadvisor.com",
-          "name": "HeyMaid"
+          "pos": 1,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
+        },
+        {
+          "pos": 7,
+          "domain": "ariscleaningservices.com",
+          "name": "Aris Cleaning Services"
+        },
+        {
+          "pos": 8,
+          "domain": "laclean4you.com",
+          "name": "L&A Cleaning"
+        },
+        {
+          "pos": 9,
+          "domain": "glowwaveservices.com",
+          "name": "GlowWave"
+        },
+        {
+          "pos": 10,
+          "domain": "homeglowcleaningservices.com",
+          "name": "Home Glow Cleaning Services"
         }
       ],
-      "tip": "Só diretórios (Care.com, Angi) aparecem; a página de Flat Rock pode competir com título e texto locais claros, citando Hendersonville e Tryon como vizinhas.",
+      "tip": "O 1º resultado é uma franquia (Molly Maid) e há concorrentes que mostram preço na página (Home Glow); criar um bloco de preço-base e FAQ na página de Flat Rock e linkar a partir de Hendersonville e Saluda.",
       "error": null
     },
     "williamston-sc": {

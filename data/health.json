@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-21T09:40:00Z",
+  "checkedAt": "2026-12-21T12:40:00Z",
   "overall": "ok",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "537 páginas geradas"
+      "detail": "539 páginas geradas"
     },
     {
       "id": "links",
@@ -18,19 +18,19 @@
       "id": "posts_json",
       "label": "Artigos",
       "status": "ok",
-      "detail": "662 artigos válidos (mais 10 antigos)"
+      "detail": "664 artigos válidos (mais 10 antigos)"
     },
     {
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Rotina de ontem (20/12) publicou às 10:02 UTC; a de hoje roda às 10:00 UTC"
+      "detail": "Rotina de hoje (21/12) publicou às 10:02 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "Aguardando a rotina de hoje; ontem foram 2 artigos"
+      "detail": "2 artigos de hoje (meta: 2)"
     },
     {
       "id": "gbp_posts",
@@ -60,23 +60,28 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "537 URLs no sitemap, igual ao previsto"
+      "detail": "539 URLs no sitemap, igual ao esperado"
     },
     {
       "id": "gtm",
       "label": "Google Tag Manager",
       "status": "ok",
-      "detail": "Código do Google Tag Manager presente na home e no artigo mais novo"
+      "detail": "Google Tag Manager presente na home e no artigo mais novo"
     },
     {
       "id": "lead_form",
       "label": "Formulário de contato",
       "status": "ok",
-      "detail": "Formulário envia para /api/lead no build do Cloudflare"
+      "detail": "Formulário envia para /api/lead e a função existe"
     }
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-21T12:40:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-21T09:40:00Z",
       "overall": "ok",
@@ -369,11 +374,6 @@
     },
     {
       "at": "2026-12-14T03:45:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-12-14T00:45:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
     }
