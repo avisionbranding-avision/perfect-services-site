@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:40:00Z",
+  "updatedAt": "2026-12-21T03:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -284,7 +284,7 @@
     "startex-sc": {
       "city": "Startex, SC",
       "query": "house cleaning Startex SC",
-      "checkedAt": "2026-12-20T06:50:00Z",
+      "checkedAt": "2026-12-21T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -301,7 +301,7 @@
         {
           "pos": 3,
           "domain": "yelp.com",
-          "title": "Top 10 Best House Cleaners near Startex, SC"
+          "title": "TOP 10 BEST House Cleaners near Startex, SC"
         },
         {
           "pos": 4,
@@ -334,14 +334,20 @@
           "title": "Estate Cleanout in Startex, SC"
         }
       ],
-      "competitors": [],
-      "tip": "Nenhuma empresa local no topo, só diretórios e plataforma; boa chance: reforçar a página de Startex com serviços, cidades vizinhas (Wellford, Duncan) e o telefone.",
+      "competitors": [
+        {
+          "pos": 2,
+          "domain": "homeaglow.com",
+          "name": "Homeaglow (plataforma de reservas)"
+        }
+      ],
+      "tip": "Só diretórios e uma plataforma de reservas aparecem; ainda não há empresa local forte. Dá para ganhar: reforçar a página de Startex com Greer a poucos minutos, estimativa grátis e telefone visível.",
       "error": null
     },
     "reidville-sc": {
       "city": "Reidville, SC",
       "query": "house cleaning Reidville SC",
-      "checkedAt": "2026-12-20T06:50:00Z",
+      "checkedAt": "2026-12-21T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -368,7 +374,7 @@
         {
           "pos": 5,
           "domain": "curbappealgreenville.com",
-          "title": "House Washing in Reidville"
+          "title": "#1 Rated House Washing in Reidville"
         },
         {
           "pos": 6,
@@ -395,7 +401,7 @@
         {
           "pos": 1,
           "domain": "mollymaid.com",
-          "name": "Molly Maid"
+          "name": "Molly Maid of Greenville"
         },
         {
           "pos": 7,
@@ -403,12 +409,17 @@
           "name": "Fresh & Shine"
         },
         {
+          "pos": 8,
+          "domain": "olivacleaningservices.com",
+          "name": "Oliva Cleaning Services"
+        },
+        {
           "pos": 9,
           "domain": "sparklingandbeyond.com",
           "name": "Sparkling and Beyond"
         }
       ],
-      "tip": "Molly Maid lidera com página dedicada; criar conteúdo de Reidville com limpeza pesada e mudança, e preço de partida só se confirmado pela equipe.",
+      "tip": "Molly Maid ocupa duas posições (casa e apartamento/condomínio); a Fresh & Shine promete preço em 15 minutos. Na página de Reidville, destacar resposta rápida na estimativa e a limpeza de mudança, que um concorrente já explora.",
       "error": null
     },
     "five-forks-sc": {
@@ -466,19 +477,19 @@
     "inman-sc": {
       "city": "Inman, SC",
       "query": "house cleaning Inman SC",
-      "checkedAt": "2026-12-20T06:50:00Z",
+      "checkedAt": "2026-12-21T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "housekeeper.com",
-          "title": "Inman House Cleaner Available"
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Inman, SC"
         },
         {
           "pos": 2,
           "domain": "yelp.com",
-          "title": "Best 10 Home Cleaning near Inman, SC"
+          "title": "THE BEST 10 HOME CLEANING near INMAN, SC 29349"
         },
         {
           "pos": 3,
@@ -502,18 +513,18 @@
         },
         {
           "pos": 7,
+          "domain": "grossbusterscleaningllc.com",
+          "title": "Residential Cleaning Services in Inman, SC"
+        },
+        {
+          "pos": 8,
           "domain": "southernshine.net",
           "title": "Home - Southern Shine"
         },
         {
-          "pos": 8,
+          "pos": 9,
           "domain": "gcssolutionsllc.com",
           "title": "Cleaning Services Inman SC"
-        },
-        {
-          "pos": 9,
-          "domain": "grossbusterscleaningllc.com",
-          "title": "Residential Cleaning Services in Inman, SC"
         },
         {
           "pos": 10,
@@ -522,6 +533,11 @@
         }
       ],
       "competitors": [
+        {
+          "pos": 1,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid of Greenville"
+        },
         {
           "pos": 3,
           "domain": "gototalcarecleaning.com",
@@ -539,27 +555,22 @@
         },
         {
           "pos": 7,
-          "domain": "southernshine.net",
-          "name": "Southern Shine"
-        },
-        {
-          "pos": 9,
           "domain": "grossbusterscleaningllc.com",
           "name": "Gross Busters Cleaning Services"
         },
         {
-          "pos": 10,
-          "domain": "homeglowcleaningservices.com",
-          "name": "Home Glow Cleaning Services"
+          "pos": 8,
+          "domain": "southernshine.net",
+          "name": "Southern Shine"
         }
       ],
-      "tip": "Vários concorrentes mostram preço ou avaliações na página; destacar na página de Inman as nossas avaliações do Google e os serviços (limpeza pesada, mudança).",
+      "tip": "A Southern Shine cita mais de 400 avaliações do Google e a Milana Maid usa relatório com fotos. Na página de Inman, mostrar a nota do Google (5,0) e explicar o que é feito em cada visita.",
       "error": null
     },
     "greenville-sc": {
       "city": "Greenville, SC",
       "query": "house cleaning Greenville SC",
-      "checkedAt": "2026-12-20T06:50:00Z",
+      "checkedAt": "2026-12-21T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -576,7 +587,7 @@
         {
           "pos": 3,
           "domain": "yelp.com",
-          "title": "Top 10 Best House Cleaning Services in Greenville, SC"
+          "title": "TOP 10 BEST House Cleaning Services in Greenville, SC"
         },
         {
           "pos": 4,
@@ -596,7 +607,7 @@
         {
           "pos": 7,
           "domain": "squeakycleansc.com",
-          "title": "Squeaky Clean - Window & House Cleaning Greenville, SC"
+          "title": "Squeaky Clean - Window & House Cleaning"
         },
         {
           "pos": 8,
@@ -636,12 +647,22 @@
           "name": "Busy Beez Cleaning"
         },
         {
+          "pos": 8,
+          "domain": "cleancogreenville.com",
+          "name": "CleanCo Greenville"
+        },
+        {
           "pos": 9,
           "domain": "greenvilleclean.com",
           "name": "Greenville Clean"
+        },
+        {
+          "pos": 10,
+          "domain": "greencleanville.com",
+          "name": "Green Cleanville"
         }
       ],
-      "tip": "Mercado dominado por franquias; Greenville Clean mostra preços na página. Vale uma seção de preço de partida e avaliações na página de Greenville, só com valores confirmados.",
+      "tip": "Franquias dominam o topo e a Greenville Clean publica preços. Na página de Greenville, mostrar o que está incluso em cada serviço, o processo da estimativa grátis e o diferencial de limpeza feita à mão por casal de donos.",
       "error": null
     },
     "mauldin-sc": {
@@ -1777,7 +1798,7 @@
     "saluda-nc": {
       "city": "Saluda, NC",
       "query": "house cleaning Saluda NC",
-      "checkedAt": "2026-12-20T06:50:00Z",
+      "checkedAt": "2026-12-21T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1829,7 +1850,7 @@
         {
           "pos": 10,
           "domain": "squeakycleany.com",
-          "title": "Professional Cleaning Service in Saluda, North Carolina"
+          "title": "Professional Cleaning Service In Saluda, North Carolina"
         }
       ],
       "competitors": [
@@ -1849,7 +1870,7 @@
           "name": "Squeaky Cleany"
         }
       ],
-      "tip": "Poucas empresas locais; a página de Saluda pode ganhar com a distância de Greer, os planos (semanal, quinzenal, mensal) e um bloco de perguntas frequentes.",
+      "tip": "Poucas empresas locais de limpeza de casas aparecem, só diretórios e algumas de Asheville. Na página de Saluda, deixar claro que atendemos a região e destacar estimativa grátis e limpeza pesada/de mudança.",
       "error": null
     },
     "columbus-nc": {
@@ -2442,14 +2463,14 @@
     "hendersonville-nc": {
       "city": "Hendersonville, NC",
       "query": "house cleaning Hendersonville NC",
-      "checkedAt": "2026-12-20T03:50:00Z",
+      "checkedAt": "2026-12-21T03:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "10 Best House cleaners in Hendersonville, NC - Dec 2026 (Verified Reviews)"
+          "title": "10 Best House cleaners in Hendersonville, NC"
         },
         {
           "pos": 2,
@@ -2459,17 +2480,17 @@
         {
           "pos": 3,
           "domain": "homeyou.com",
-          "title": "House Cleaning in Hendersonville, NC - Costs 06 / 2026 - homeyou"
+          "title": "House Cleaning in Hendersonville, NC - Costs"
         },
         {
           "pos": 4,
           "domain": "yelp.com",
-          "title": "TOP 10 BEST House Cleaning Services in Hendersonville, NC - Yelp"
+          "title": "Top 10 Best House Cleaning Services in Hendersonville, NC"
         },
         {
           "pos": 5,
-          "domain": "servpro.com",
-          "title": "Residential & Commercial Cleaning Company"
+          "domain": "thetoolboxpro.com",
+          "title": "House Cleaning Hendersonville, NC"
         },
         {
           "pos": 6,
@@ -2499,6 +2520,11 @@
           "name": "Molly Maid"
         },
         {
+          "pos": 5,
+          "domain": "thetoolboxpro.com",
+          "name": "The Toolbox Pro"
+        },
+        {
           "pos": 6,
           "domain": "orchidscleaningservice.com",
           "name": "Orchids Cleaning Service"
@@ -2512,14 +2538,9 @@
           "pos": 8,
           "domain": "theorganicmaids.com",
           "name": "The Organic Maids"
-        },
-        {
-          "pos": 9,
-          "domain": "homeglowcleaningservices.com",
-          "name": "Home Glow Cleaning Services"
         }
       ],
-      "tip": "Molly Maid e Home Glow mostram preço inicial (a partir de $189 recorrente, $269 limpeza profunda) e a Organic Maids destaca produtos não tóxicos; mostrar faixa de preço, seguro e orçamento grátis na página de Hendersonville.",
+      "tip": "Vários concorrentes mostram faixa de preço na página (ex.: a partir de $189 por visita); na página de Hendersonville, explicar como funciona a estimativa grátis e mostrar o tipo de limpeza incluído em cada serviço.",
       "error": null
     }
   }
