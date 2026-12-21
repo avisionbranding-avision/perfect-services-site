@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T10:02:31.742Z",
+ "generatedAt": "2026-12-21T10:02:32.108Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 537,
+  "urls": 539,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": -135,
   "fixedPagesTotal": 531,
-  "posts": 672,
+  "posts": 674,
   "legacyPosts": 10,
-  "queueRemaining": 336,
+  "queueRemaining": 334,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -128,7 +128,7 @@
    "miles": 11,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 13
+   "posts": 14
   },
   {
    "name": "Mauldin",
@@ -138,7 +138,7 @@
    "miles": 12,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 12
+   "posts": 13
   },
   {
    "name": "Travelers Rest",
@@ -453,6 +453,22 @@
  ],
  "recentPosts": [
   {
+   "title": "How to choose a commercial cleaning company in Greenville",
+   "slug": "how-to-choose-a-commercial-cleaning-company-in-greenville",
+   "url": "https://perfectservicespaintingcleaning.com/blog/how-to-choose-a-commercial-cleaning-company-in-greenville",
+   "city": "Greenville, SC",
+   "service": "Office cleaning",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Pet-safe cleaning tips for Mauldin homes",
+   "slug": "pet-safe-cleaning-tips-for-mauldin-homes",
+   "url": "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-mauldin-homes",
+   "city": "Mauldin, SC",
+   "service": "Green cleaning",
+   "date": "2026-12-21"
+  },
+  {
    "title": "After-party cleaning in Taylors: what to do the next morning",
    "slug": "after-party-cleaning-in-taylors-what-to-do-the-next-morning",
    "url": "https://perfectservicespaintingcleaning.com/blog/after-party-cleaning-in-taylors-what-to-do-the-next-morning",
@@ -754,22 +770,6 @@
    "url": "https://perfectservicespaintingcleaning.com/blog/airbnb-turnover-cleaning-checklist-for-marietta-hosts",
    "city": "Marietta, SC",
    "service": "Airbnb cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Apartment cleaning checklist for Landrum renters",
-   "slug": "apartment-cleaning-checklist-for-landrum-renters",
-   "url": "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-checklist-for-landrum-renters",
-   "city": "Landrum, SC",
-   "service": "Apartment cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Apartment cleaning for allergy-sensitive homes in Greer",
-   "slug": "apartment-cleaning-for-allergy-sensitive-homes-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-for-allergy-sensitive-homes-in-greer",
-   "city": "Greer, SC",
-   "service": "Apartment cleaning",
    "date": "2026-12-02"
   }
  ],
@@ -1236,6 +1236,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/how-to-choose-a-commercial-cleaning-company-in-greenville",
+  "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-mauldin-homes",
   "https://perfectservicespaintingcleaning.com/blog/after-party-cleaning-in-taylors-what-to-do-the-next-morning",
   "https://perfectservicespaintingcleaning.com/blog/how-cleaning-affects-your-airbnb-reviews-in-simpsonville",
   "https://perfectservicespaintingcleaning.com/blog/after-the-remodel-how-to-clean-up-construction-dust-in-your-greenville-home",
@@ -1313,14 +1315,14 @@
  ],
  "nextTopics": [
   {
-   "title": "Pet-safe cleaning tips for Mauldin homes",
-   "city": "Mauldin, SC",
-   "service": "Eco-Friendly Green Cleaning"
+   "title": "Brazilian cleaners vs. a typical cleaning service in Spartanburg",
+   "city": "Spartanburg, SC",
+   "service": "Brazilian House Cleaning"
   },
   {
-   "title": "How to choose a commercial cleaning company in Greenville",
-   "city": "Greenville, SC",
-   "service": "Commercial & Office Cleaning"
+   "title": "Small-space cleaning tips for Simpsonville apartments and condos",
+   "city": "Simpsonville, SC",
+   "service": "Apartment & Condo Cleaning"
   }
  ]
 }
