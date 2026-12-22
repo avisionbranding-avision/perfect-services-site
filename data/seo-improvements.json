@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T03:40:00Z",
-  "now": "Revisei as dicas de 6 cidades (Hendersonville, Taylors, Mauldin, Campobello, Columbus, Easley) e os 12 controles do site; nenhuma melhoria automática pendente.",
+  "updatedAt": "2026-12-22T06:40:00Z",
+  "now": "Revisei 664 artigos (descrições, títulos, tamanho, frases proibidas e aberturas repetidas: nada a corrigir) e as dicas de 6 cidades; nenhum item automático aberto para aplicar.",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -897,6 +897,34 @@
       "foundAt": "2026-12-20",
       "doneAt": "2026-12-20T21:40:00Z",
       "result": "Descrição com 154 caracteres; vai ao ar no deploy das 7h."
+    },
+    {
+      "id": "seo-parker-colorado-2026-12-22",
+      "title": "Parker: poucas empresas locais na busca; reforçar título e preço inicial",
+      "area": "local",
+      "owner": "claude",
+      "status": "aberta",
+      "priority": 3,
+      "page": "https://perfectservicespaintingcleaning.com/areas/parker-sc/",
+      "why": "Na busca 'house cleaning Parker SC' de hoje, os resultados são em boa parte pressure washing, limpeza de entulho e empresas do Colorado: há espaço para uma página local forte.",
+      "action": "Título 'House Cleaning in Parker, SC' com preço inicial, orçamento grátis e o que está incluso.",
+      "foundAt": "2026-12-22",
+      "doneAt": null,
+      "result": null
+    },
+    {
+      "id": "seo-travelers-rest-bairros-2026-12-22",
+      "title": "Travelers Rest: citar bairros atendidos e preço inicial",
+      "area": "local",
+      "owner": "claude",
+      "status": "aberta",
+      "priority": 3,
+      "page": "https://perfectservicespaintingcleaning.com/areas/travelers-rest-sc/",
+      "why": "Concorrentes na busca de hoje citam preço inicial por visita (TotalCare) e bairros como centro e The Cliffs (Spotless Magic).",
+      "action": "Adicionar bairros reais atendidos, preço inicial e nota do Google na página.",
+      "foundAt": "2026-12-22",
+      "doneAt": null,
+      "result": null
     }
   ]
 }
