@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:40:00Z",
+  "updatedAt": "2026-12-22T09:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -364,7 +364,7 @@
     "wellford-sc": {
       "city": "Wellford, SC",
       "query": "house cleaning Wellford SC",
-      "checkedAt": "2026-12-21T12:40:00Z",
+      "checkedAt": "2026-12-22T09:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -380,8 +380,8 @@
         },
         {
           "pos": 3,
-          "domain": "yellowpages.com",
-          "title": "Best 30 House Cleaning in Wellford, SC with Reviews"
+          "domain": "yelp.com",
+          "title": "Top 10 Best Home Cleaning near Wellford, SC - Yelp"
         },
         {
           "pos": 4,
@@ -439,14 +439,9 @@
           "pos": 9,
           "domain": "homeglowcleaningservices.com",
           "name": "Home Glow Cleaning Services"
-        },
-        {
-          "pos": 10,
-          "domain": "nestlyhomeservices.com",
-          "name": "Nestly"
         }
       ],
-      "tip": "Diretórios (Angi, Yellow Pages) lideram; completar os perfis do Angi e Yellow Pages e destacar na página de Wellford a limpeza profunda e a de mudança, serviços que os concorrentes listam com preço.",
+      "tip": "Molly Maid tem páginas separadas por serviço (apartamento/condomínio, mudança); criar blocos próprios em Wellford para mudança e apartamento e linkar os artigos da cidade.",
       "error": null
     },
     "startex-sc": {
@@ -1300,19 +1295,19 @@
     "gantt-sc": {
       "city": "Gantt, SC",
       "query": "house cleaning Gantt SC",
-      "checkedAt": "2026-12-21T12:40:00Z",
+      "checkedAt": "2026-12-22T09:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "yelp.com",
-          "title": "TOP 10 BEST House Cleaning Services near Gantt, SC"
+          "title": "Top 10 Best House Cleaning Services near Gantt, SC - Yelp"
         },
         {
           "pos": 2,
           "domain": "yelp.com",
-          "title": "HOME CLEANING NEAR GANTT, SC 29605"
+          "title": "Best 10 Home Cleaning near Gantt, SC 29605 - Yelp"
         },
         {
           "pos": 3,
@@ -1357,14 +1352,9 @@
       ],
       "competitors": [
         {
-          "pos": 3,
-          "domain": "houserepair911.com",
-          "name": "House Repair 911"
-        },
-        {
           "pos": 4,
           "domain": "hellocleaners.us",
-          "name": "Hellocleaners"
+          "name": "Hello Cleaners"
         },
         {
           "pos": 5,
@@ -1377,40 +1367,40 @@
           "name": "Home Glow Cleaning Services"
         }
       ],
-      "tip": "Os concorrentes têm uma página por serviço em Gantt (mudança, profunda, mesmo dia) com preço inicial; criar conteúdo local de Gantt com preço-base e links para as páginas de serviço.",
+      "tip": "Hello Cleaners ocupa 5 posições com uma página por serviço em Gantt; reforçar a página de Gantt com links para mudança, limpeza profunda e atendimento no mesmo dia.",
       "error": null
     },
     "roebuck-sc": {
       "city": "Roebuck, SC",
       "query": "house cleaning Roebuck SC",
-      "checkedAt": "2026-12-21T12:40:00Z",
+      "checkedAt": "2026-12-22T09:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "angi.com",
-          "title": "Top 10 Best House cleaners in Roebuck, SC"
+          "domain": "local.yahoo.com",
+          "title": "House Cleaning in Roebuck, SC"
         },
         {
           "pos": 2,
           "domain": "mapquest.com",
-          "title": "Christina's house's cleaning, Roebuck, SC 29376"
+          "title": "Christina's house's cleaning, Roebuck, SC 29376 - MapQuest"
         },
         {
           "pos": 3,
           "domain": "yelp.com",
-          "title": "TOP 10 BEST House Cleaners near Roebuck, SC"
+          "title": "Top 10 Best House Cleaners near Roebuck, SC - Yelp"
         },
         {
           "pos": 4,
           "domain": "yelp.com",
-          "title": "HOME CLEANING NEAR ROEBUCK, SC 29376"
+          "title": "Best 10 Home Cleaning near Roebuck, SC - Yelp"
         },
         {
           "pos": 5,
           "domain": "yelp.com",
-          "title": "HOME CLEANING NEAR ROEBUCK, SC"
+          "title": "Best 10 Home Cleaning near Roebuck, SC 29376 - Yelp"
         },
         {
           "pos": 6,
@@ -1435,23 +1425,18 @@
       ],
       "competitors": [
         {
-          "pos": 2,
-          "domain": "mapquest.com",
-          "name": "Christina's House Cleaning"
-        },
-        {
           "pos": 7,
           "domain": "ariscleaningservices.com",
           "name": "Aris Cleaning Services"
         }
       ],
-      "tip": "Poucas empresas reais aparecem: só diretórios e autônomas. Boa chance; publicar um artigo local de Roebuck (perto de Spartanburg e Boiling Springs) e completar Yelp e Angi.",
+      "tip": "A busca em Roebuck é dominada por diretórios e poucos concorrentes diretos; uma página bem completa (CEP 29376, serviços, perfil no Yelp/Yahoo) tem boa chance de entrar no top 10.",
       "error": null
     },
     "boiling-springs-sc": {
       "city": "Boiling Springs, SC",
       "query": "house cleaning Boiling Springs SC",
-      "checkedAt": "2026-12-21T12:40:00Z",
+      "checkedAt": "2026-12-22T09:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1467,13 +1452,13 @@
         },
         {
           "pos": 3,
-          "domain": "m.yelp.com",
-          "title": "TOP 10 BEST Home Cleaning near Boiling Springs, SC"
+          "domain": "yelp.com",
+          "title": "Top 10 Best Home Cleaning near Boiling Springs, SC - Yelp"
         },
         {
           "pos": 4,
           "domain": "yelp.com",
-          "title": "HOME CLEANING NEAR BOILING SPRINGS, SC 29316"
+          "title": "Best 10 Home Cleaning near Boiling Springs, SC 29316 - Yelp"
         },
         {
           "pos": 5,
@@ -1533,13 +1518,13 @@
           "name": "Home Glow Cleaning Services"
         }
       ],
-      "tip": "Franquia (MaidPro) no topo e concorrentes com preço e orçamento online; adicionar na página de Boiling Springs preço-base, FAQ e um botão de orçamento rápido, e linkar os artigos locais.",
+      "tip": "MaidPro lidera e vários concorrentes mostram preço por visita (a partir de US$125); colocar preço inicial e perguntas frequentes na página de Boiling Springs e cadastrar o Yellow Pages.",
       "error": null
     },
     "marietta-sc": {
       "city": "Marietta, SC",
       "query": "house cleaning Marietta SC",
-      "checkedAt": "2026-12-21T12:40:00Z",
+      "checkedAt": "2026-12-22T09:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1556,32 +1541,32 @@
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Find THE BEST Housekeepers Near Me in Marietta, SC"
+          "title": "Find The Best Housekeepers Near Me in Marietta, SC"
         },
         {
           "pos": 4,
           "domain": "thecleaningauthority.com",
-          "title": "Marietta House Cleaning Services (Marietta, GA)"
+          "title": "Marietta House Cleaning Services"
         },
         {
           "pos": 5,
           "domain": "twomaidscleaning.com",
-          "title": "Professional House Cleaning Services (Marietta, GA)"
+          "title": "Professional House Cleaning Services"
         },
         {
           "pos": 6,
           "domain": "yelp.com",
-          "title": "Home Cleaning near Slater-Marietta, SC"
+          "title": "Top 10 Best Home Cleaning near Slater-Marietta, SC - Yelp"
         },
         {
           "pos": 7,
           "domain": "yelp.com",
-          "title": "HOME CLEANING NEAR SLATER-MARIETTA, SC 29661"
+          "title": "Best 10 Home Cleaning near Slater-Marietta, SC 29661 - Yelp"
         },
         {
           "pos": 8,
           "domain": "marietta-sc.lcbcleaning.com",
-          "title": "Best Disinfection & Sanitization in Marietta, SC"
+          "title": "Best Disinfection & Sanitization in Marietta, SC Near Me"
         },
         {
           "pos": 9,
@@ -1596,11 +1581,6 @@
       ],
       "competitors": [
         {
-          "pos": 8,
-          "domain": "marietta-sc.lcbcleaning.com",
-          "name": "LCB Cleaning"
-        },
-        {
           "pos": 9,
           "domain": "instaservice.com",
           "name": "InstaService"
@@ -1611,7 +1591,7 @@
           "name": "Home Glow Cleaning Services"
         }
       ],
-      "tip": "Marietta SC se confunde com Marietta GA; deixar claro 'Marietta, SC (Greenville County)' no título e no texto da página e citar Travelers Rest e Slater-Marietta.",
+      "tip": "Parte dos resultados é de Marietta, GA; usar 'Slater-Marietta, SC', CEP 29661 e Travelers Rest no título e no texto da página para separar a busca de Marietta, GA.",
       "error": null
     },
     "landrum-sc": {
@@ -2416,29 +2396,29 @@
     "chesnee-sc": {
       "city": "Chesnee, SC",
       "query": "house cleaning Chesnee SC",
-      "checkedAt": "2026-12-21T09:40:00Z",
+      "checkedAt": "2026-12-22T09:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "yelp.com",
-          "title": "House cleaning near Chesnee, SC - Yelp"
+          "title": "Top 10 Best House Cleaning Services near Chesnee, SC - Yelp"
         },
         {
           "pos": 2,
-          "domain": "yelp.com",
-          "title": "Home cleaning near Chesnee - Yelp"
-        },
-        {
-          "pos": 3,
           "domain": "housekeeper.com",
           "title": "Cleaners & Housekeepers in Chesnee"
         },
         {
+          "pos": 3,
+          "domain": "yelp.com",
+          "title": "Home Cleaning near Chesnee, SC - Yelp"
+        },
+        {
           "pos": 4,
           "domain": "yelp.com",
-          "title": "Home cleaning near Chesnee 29323 - Yelp"
+          "title": "Home Cleaning near Chesnee 29323 - Yelp"
         },
         {
           "pos": 5,
@@ -2463,12 +2443,12 @@
         {
           "pos": 9,
           "domain": "nestlyhomeservices.com",
-          "title": "Chesnee Maid & House Cleaning"
+          "title": "Chesnee, SC Maid & House Cleaning From $139"
         },
         {
           "pos": 10,
           "domain": "realpros.ai",
-          "title": "Best House Cleaners in Chesnee"
+          "title": "Best House Cleaners in Chesnee, SC (29323)"
         }
       ],
       "competitors": [
@@ -2490,10 +2470,10 @@
         {
           "pos": 9,
           "domain": "nestlyhomeservices.com",
-          "name": "Nestly Home Services"
+          "name": "Nestly"
         }
       ],
-      "tip": "Os 4 primeiros são diretórios; empresas como Tidy Touch e Home Glow já mostram preço (a partir de ~$160) na página. Colocar preço inicial, FAQ e avaliações do Google na página de Chesnee.",
+      "tip": "Vários concorrentes mostram preço inicial na página (a partir de US$139 a US$250); mostrar uma faixa de preço e o que está incluso na página de Chesnee ajuda a disputar a busca.",
       "error": null
     },
     "flat-rock-nc": {

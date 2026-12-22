@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T06:40:00Z",
-  "now": "Revisei 664 artigos (descrições, títulos, tamanho, frases proibidas e aberturas repetidas: nada a corrigir) e as dicas de 6 cidades; nenhum item automático aberto para aplicar.",
+  "updatedAt": "2026-12-22T09:40:00Z",
+  "now": "Revisei 664 artigos (descrições, títulos, tamanho, links internos, frases proibidas e aberturas repetidas: nada a corrigir) e as dicas de 6 cidades; nenhum item automático aberto para aplicar.",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -922,6 +922,34 @@
       "page": "https://perfectservicespaintingcleaning.com/areas/travelers-rest-sc/",
       "why": "Concorrentes na busca de hoje citam preço inicial por visita (TotalCare) e bairros como centro e The Cliffs (Spotless Magic).",
       "action": "Adicionar bairros reais atendidos, preço inicial e nota do Google na página.",
+      "foundAt": "2026-12-22",
+      "doneAt": null,
+      "result": null
+    },
+    {
+      "id": "seo-marietta-slater-2026-12-22",
+      "title": "Marietta SC: usar 'Slater-Marietta' e CEP 29661 para separar de Marietta, GA",
+      "area": "local",
+      "owner": "claude",
+      "status": "aberta",
+      "priority": 3,
+      "page": "https://perfectservicespaintingcleaning.com/areas/marietta-sc/",
+      "why": "Na busca de hoje, 2 resultados do topo (The Cleaning Authority e Two Maids) são de Marietta, Geórgia.",
+      "action": "No título, na descrição e no texto da página de Marietta, citar Slater-Marietta, SC 29661 e Travelers Rest.",
+      "foundAt": "2026-12-22",
+      "doneAt": null,
+      "result": null
+    },
+    {
+      "id": "seo-gantt-servicos-2026-12-22",
+      "title": "Gantt: reforçar links para mudança, limpeza profunda e mesmo dia",
+      "area": "local",
+      "owner": "claude",
+      "status": "aberta",
+      "priority": 4,
+      "page": "https://perfectservicespaintingcleaning.com/areas/gantt-sc/",
+      "why": "Hello Cleaners aparece 5 vezes no top 10 de Gantt, com uma página por serviço.",
+      "action": "Na página de Gantt, linkar de forma destacada as páginas de mudança, limpeza profunda e atendimento rápido.",
       "foundAt": "2026-12-22",
       "doneAt": null,
       "result": null
