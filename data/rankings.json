@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:40:00Z",
+  "updatedAt": "2026-12-22T21:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -447,147 +447,136 @@
     "startex-sc": {
       "city": "Startex, SC",
       "query": "house cleaning Startex SC",
-      "checkedAt": "2026-12-22T00:40:00Z",
+      "checkedAt": "2026-12-22T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Top 10 Best House cleaners in Startex, SC"
+          "title": "House cleaning in Startex, SC"
         },
         {
           "pos": 2,
-          "domain": "mollymaid.com",
-          "title": "House Cleaning Services in Startex, SC"
+          "domain": "homeadvisor.com",
+          "title": "House cleaning Startex, SC"
         },
         {
           "pos": 3,
-          "domain": "homeaglow.com",
-          "title": "Homeaglow House Cleaning Services - Startex"
+          "domain": "care.com",
+          "title": "Cleaning lady in Startex, SC"
         },
         {
           "pos": 4,
-          "domain": "angi.com",
-          "title": "Top 10 Best Couch cleaners in Startex, SC"
+          "domain": "care.com",
+          "title": "Cleaning lady in Startex, SC"
         },
         {
           "pos": 5,
-          "domain": "yelp.com",
-          "title": "Top 10 Best House Cleaners near Startex, SC"
+          "domain": "angi.com",
+          "title": "Cleaning in Startex, SC"
         },
         {
           "pos": 6,
-          "domain": "homeaglow.com",
-          "title": "Homeaglow Maid Services - Startex"
+          "domain": "care.com",
+          "title": "Housekeepers in Startex, SC (página 2)"
         },
         {
           "pos": 7,
-          "domain": "homeaglow.com",
-          "title": "House Cleaning Services in South Carolina"
+          "domain": "care.com",
+          "title": "Cleaning lady in Startex, SC (página 2)"
         },
         {
           "pos": 8,
-          "domain": "homeaglow.com",
-          "title": "Homeaglow Room Cleaning Services - Startex"
+          "domain": "care.com",
+          "title": "Housekeepers in Startex, SC (página 3)"
         },
         {
           "pos": 9,
-          "domain": "goloadup.com",
-          "title": "Estate Cleanout in Startex, SC"
-        }
-      ],
-      "competitors": [
-        {
-          "pos": 2,
-          "domain": "mollymaid.com",
-          "name": "Molly Maid"
+          "domain": "care.com",
+          "title": "Cleaning lady in Startex, SC (página 3)"
         },
         {
-          "pos": 3,
-          "domain": "homeaglow.com",
-          "name": "Homeaglow"
+          "pos": 10,
+          "domain": "bbb.org",
+          "title": "Janitor - Startex SC"
         }
       ],
-      "tip": "Molly Maid e Homeaglow dominam com páginas de cidade e oferta de entrada; destacar na página de Startex a proximidade com Greer, o orçamento grátis e avaliações do Google.",
+      "competitors": [],
+      "tip": "Só diretórios e perfis individuais aparecem; nenhuma empresa de Startex com site próprio. Oportunidade: página de Startex com serviços, bairros atendidos e avaliações do Google em destaque.",
       "error": null
     },
     "reidville-sc": {
       "city": "Reidville, SC",
       "query": "house cleaning Reidville SC",
-      "checkedAt": "2026-12-22T00:40:00Z",
+      "checkedAt": "2026-12-22T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "mollymaid.com",
-          "title": "House Cleaning Services in Reidville, SC"
+          "domain": "angi.com",
+          "title": "House cleaning in Reidville, SC"
         },
         {
           "pos": 2,
-          "domain": "yellowpages.com",
-          "title": "Best 30 House Cleaning in Reidville, SC with Reviews"
+          "domain": "homeadvisor.com",
+          "title": "House cleaning Reidville, SC"
         },
         {
           "pos": 3,
-          "domain": "mollymaid.com",
-          "title": "Apartment and Condo Cleaning Services in Reidville, SC"
+          "domain": "homeadvisor.com",
+          "title": "Dryer vent clean - Reidville, SC"
         },
         {
           "pos": 4,
-          "domain": "servpro.com",
-          "title": "Reidville Fire and Water Damage Restoration and Cleaning Services"
+          "domain": "homeadvisor.com",
+          "title": "Powerwashing - Reidville, SC"
         },
         {
           "pos": 5,
-          "domain": "curbappealgreenville.com",
-          "title": "#1 Rated House Washing in Reidville"
+          "domain": "homeadvisor.com",
+          "title": "Post construction clean up - Reidville, SC"
         },
         {
           "pos": 6,
-          "domain": "cvpressurewash.com",
-          "title": "House Washing Services in Reidville"
+          "domain": "merrymaids.com",
+          "title": "Merry Maids - Spartanburg area, home cleaning"
         },
         {
           "pos": 7,
-          "domain": "freshandshine-cleaning.com",
-          "title": "Cleaning Services in Greenville & Spartanburg, SC"
+          "domain": "instaservice.com",
+          "title": "Bedroom cleaning in Reidville, South Carolina"
         },
         {
           "pos": 8,
-          "domain": "olivacleaningservices.com",
-          "title": "Move Out Cleaning in Reidville, SC"
+          "domain": "merrymaids.com",
+          "title": "Merry Maids - Spartanburg area, maid service"
         },
         {
           "pos": 9,
-          "domain": "sparklingandbeyond.com",
-          "title": "Professional Deep Cleaning Services"
+          "domain": "angi.com",
+          "title": "A Little House Cleaning Service"
+        },
+        {
+          "pos": 10,
+          "domain": "maidpro.com",
+          "title": "MaidPro Greer, SC"
         }
       ],
       "competitors": [
         {
-          "pos": 1,
-          "domain": "mollymaid.com",
-          "name": "Molly Maid"
+          "pos": 6,
+          "domain": "merrymaids.com",
+          "name": "Merry Maids (Spartanburg area)"
         },
         {
-          "pos": 7,
-          "domain": "freshandshine-cleaning.com",
-          "name": "Fresh & Shine"
-        },
-        {
-          "pos": 8,
-          "domain": "olivacleaningservices.com",
-          "name": "Oliva Cleaning Services"
-        },
-        {
-          "pos": 9,
-          "domain": "sparklingandbeyond.com",
-          "name": "Sparkling and Beyond"
+          "pos": 10,
+          "domain": "maidpro.com",
+          "name": "MaidPro Greer, SC"
         }
       ],
-      "tip": "Molly Maid ocupa 1º e 3º com páginas por serviço; criar bloco de mudança (move-out) e limpeza profunda na página de Reidville e mostrar preço inicial.",
+      "tip": "Franquias (Merry Maids, MaidPro) já aparecem; destacar na página de Reidville a proximidade com Greer, avaliações do Google e atendimento familiar para competir com elas.",
       "error": null
     },
     "five-forks-sc": {
@@ -666,177 +655,152 @@
     "inman-sc": {
       "city": "Inman, SC",
       "query": "house cleaning Inman SC",
-      "checkedAt": "2026-12-22T00:40:00Z",
+      "checkedAt": "2026-12-22T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "mollymaid.com",
-          "title": "House Cleaning Services in Inman, SC"
+          "domain": "care.com",
+          "title": "House cleaning in Inman, SC"
         },
         {
           "pos": 2,
-          "domain": "yelp.com",
-          "title": "The Best 10 Home Cleaning near Inman, SC 29349"
+          "domain": "angi.com",
+          "title": "Williams Family Solutions LLC"
         },
         {
           "pos": 3,
-          "domain": "gototalcarecleaning.com",
-          "title": "House Cleaning Inman, SC"
+          "domain": "angi.com",
+          "title": "House cleaning in Inman, SC"
         },
         {
           "pos": 4,
-          "domain": "thriveandshinemaids.com",
-          "title": "House Cleaning in Inman, SC"
+          "domain": "care.com",
+          "title": "Housekeeping in Inman, SC"
         },
         {
           "pos": 5,
-          "domain": "milanamaid.com",
-          "title": "Cleaning Services in Inman, SC"
+          "domain": "angi.com",
+          "title": "Cleaning in Inman, SC"
         },
         {
           "pos": 6,
-          "domain": "milanamaid.com",
-          "title": "Home Cleaning Services in Inman, SC"
+          "domain": "maidpro.com",
+          "title": "MaidPro Inman, SC"
         },
         {
           "pos": 7,
-          "domain": "grossbusterscleaningllc.com",
-          "title": "Residential Cleaning Services in Inman, SC"
+          "domain": "care.com",
+          "title": "Housekeepers in Inman, SC"
         },
         {
           "pos": 8,
-          "domain": "southernshine.net",
-          "title": "Home - Southern Shine"
+          "domain": "care.com",
+          "title": "Housekeeping in Inman, SC (página 3)"
         },
         {
           "pos": 9,
-          "domain": "gcssolutionsllc.com",
-          "title": "Cleaning Services Inman SC"
+          "domain": "care.com",
+          "title": "Cleaning lady in Inman, SC (página 3)"
         },
         {
           "pos": 10,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Inman, SC"
+          "domain": "bbb.org",
+          "title": "Maid service - Inman SC"
         }
       ],
       "competitors": [
         {
-          "pos": 1,
-          "domain": "mollymaid.com",
-          "name": "Molly Maid"
-        },
-        {
-          "pos": 3,
-          "domain": "gototalcarecleaning.com",
-          "name": "TotalCare Cleaning"
-        },
-        {
-          "pos": 4,
-          "domain": "thriveandshinemaids.com",
-          "name": "Thrive & Shine Maids"
-        },
-        {
-          "pos": 5,
-          "domain": "milanamaid.com",
-          "name": "Milana Maid"
-        },
-        {
-          "pos": 8,
-          "domain": "southernshine.net",
-          "name": "Southern Shine"
+          "pos": 6,
+          "domain": "maidpro.com",
+          "name": "MaidPro Inman, SC"
         }
       ],
-      "tip": "TotalCare mostra preço por visita e Southern Shine mostra mais de 400 avaliações; colocar na página de Inman a faixa de preço, o seguro e as avaliações do Google.",
+      "tip": "MaidPro aparece com nota 4,8 e 161 avaliações no resultado; mostrar na página de Inman as avaliações 5 estrelas do Google, o preço de partida e o orçamento grátis.",
       "error": null
     },
     "greenville-sc": {
       "city": "Greenville, SC",
       "query": "house cleaning Greenville SC",
-      "checkedAt": "2026-12-22T00:40:00Z",
+      "checkedAt": "2026-12-22T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "maidpro.com",
-          "title": "MaidPro Greenville, SC"
+          "domain": "homeadvisor.com",
+          "title": "House cleaning in Greenville, SC"
         },
         {
           "pos": 2,
-          "domain": "mollymaid.com",
-          "title": "House Cleaning Services in Greenville, South Carolina"
+          "domain": "thumbtack.com",
+          "title": "Maids in Greenville, SC"
         },
         {
           "pos": 3,
-          "domain": "yelp.com",
-          "title": "Top 10 Best House Cleaning Services in Greenville, SC"
+          "domain": "thecleaningauthority.com",
+          "title": "The Cleaning Authority - East Greenville, house cleaning"
         },
         {
           "pos": 4,
-          "domain": "thecleaningauthority.com",
-          "title": "Cleaning Service in Greenville, SC"
+          "domain": "bbb.org",
+          "title": "House cleaning - Greenville SC"
         },
         {
           "pos": 5,
-          "domain": "busybeezcleaning.com",
-          "title": "House Cleaning in Greenville, SC"
+          "domain": "angi.com",
+          "title": "House cleaning in Greenville, SC"
         },
         {
           "pos": 6,
-          "domain": "chanelcleaningservicesllc.com",
-          "title": "House Cleaning Services in Greenville, SC 29605"
+          "domain": "thumbtack.com",
+          "title": "House cleaning in Greenville, SC"
         },
         {
           "pos": 7,
-          "domain": "squeakycleansc.com",
-          "title": "Squeaky Clean - Window & House Cleaning Greenville, SC"
+          "domain": "care.com",
+          "title": "House cleaning in Greenville, SC"
         },
         {
           "pos": 8,
-          "domain": "cleancogreenville.com",
-          "title": "Home - CleanCo Greenville"
+          "domain": "maidpro.com",
+          "title": "MaidPro Greer, SC"
         },
         {
           "pos": 9,
-          "domain": "greenvilleclean.com",
-          "title": "Greenville Clean"
+          "domain": "angi.com",
+          "title": "A Little House Cleaning Service"
         },
         {
           "pos": 10,
-          "domain": "greencleanville.com",
-          "title": "Green Cleanville"
+          "domain": "homeadvisor.com",
+          "title": "House cleaning Greenville, SC"
         }
       ],
       "competitors": [
         {
-          "pos": 1,
-          "domain": "maidpro.com",
-          "name": "MaidPro"
-        },
-        {
-          "pos": 2,
-          "domain": "mollymaid.com",
-          "name": "Molly Maid"
-        },
-        {
-          "pos": 4,
+          "pos": 3,
           "domain": "thecleaningauthority.com",
-          "name": "The Cleaning Authority"
+          "name": "The Cleaning Authority (East Greenville)"
         },
         {
-          "pos": 5,
-          "domain": "busybeezcleaning.com",
-          "name": "Busy Beez Cleaning"
+          "pos": 8,
+          "domain": "maidpro.com",
+          "name": "MaidPro Greer, SC"
         },
         {
-          "pos": 7,
-          "domain": "squeakycleansc.com",
-          "name": "Squeaky Clean"
+          "pos": 14,
+          "domain": "maidpro.com",
+          "name": "MaidPro Greenville"
+        },
+        {
+          "pos": 17,
+          "domain": "merrymaids.com",
+          "name": "Merry Maids (Greenville County)"
         }
       ],
-      "tip": "Query muito disputada por franquias; competir com termos de bairro e serviço (deep cleaning, Airbnb, pós-obra) e reforçar links de artigos para a página de Greenville.",
+      "tip": "Mercado disputado por franquias (The Cleaning Authority, MaidPro, Merry Maids); na página de Greenville, destacar o diferencial local e brasileiro, planos recorrentes, avaliações do Google e orçamento grátis; links de artigos de Greenville ajudam.",
       "error": null
     },
     "mauldin-sc": {
@@ -2220,74 +2184,69 @@
     "saluda-nc": {
       "city": "Saluda, NC",
       "query": "house cleaning Saluda NC",
-      "checkedAt": "2026-12-22T00:40:00Z",
+      "checkedAt": "2026-12-22T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "angi.com",
-          "title": "Top 10 Best House cleaners in Saluda, NC"
+          "domain": "care.com",
+          "title": "House cleaning in Saluda, NC"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Top 10 Best Cleaning & maid services pros in Saluda, NC"
+          "title": "House cleaning in Saluda, NC"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "House Cleaning Services in Saluda, NC"
+          "title": "Housekeeping in Saluda, NC"
         },
         {
           "pos": 4,
-          "domain": "homeyou.com",
-          "title": "5 Best Cleaning Companies in NC (2026), Saluda 28773"
+          "domain": "care.com",
+          "title": "Housekeepers in Saluda, NC (página 3)"
         },
         {
           "pos": 5,
-          "domain": "yellowpages.com",
-          "title": "Best 30 Janitorial Service in Saluda, NC with Reviews"
+          "domain": "maidpro.com",
+          "title": "MaidPro Saluda, NC"
         },
         {
           "pos": 6,
-          "domain": "clarityhousewash.com",
-          "title": "Window Cleaning, Soft Washing Saluda, NC"
+          "domain": "homeadvisor.com",
+          "title": "House cleaning Saluda, NC"
         },
         {
           "pos": 7,
-          "domain": "glowwaveservices.com",
-          "title": "House Cleaning in Saluda, NC"
+          "domain": "angi.com",
+          "title": "Compare quotes from house cleaning services"
         },
         {
           "pos": 8,
-          "domain": "heymaid.com",
-          "title": "House Cleaning Services"
+          "domain": "care.com",
+          "title": "Cleaning lady in Saluda, NC"
         },
         {
           "pos": 9,
-          "domain": "wncwashpros.com",
-          "title": "House Washing in Saluda, NC"
+          "domain": "homeadvisor.com",
+          "title": "House cleaning - Saluda, NC"
         },
         {
           "pos": 10,
-          "domain": "squeakycleany.com",
-          "title": "Professional Cleaning Service In Saluda, North Carolina"
+          "domain": "care.com",
+          "title": "Cleaning lady in Saluda, NC (página 0)"
         }
       ],
       "competitors": [
         {
-          "pos": 7,
-          "domain": "glowwaveservices.com",
-          "name": "GlowWave"
-        },
-        {
-          "pos": 10,
-          "domain": "squeakycleany.com",
-          "name": "Squeaky Cleany"
+          "pos": 5,
+          "domain": "maidpro.com",
+          "name": "MaidPro Saluda, NC (escritório de Hendersonville)"
         }
       ],
-      "tip": "Poucos concorrentes locais reais (só diretórios no topo); boa chance de subir com uma página de Saluda com serviços, área atendida e avaliações.",
+      "tip": "Só a MaidPro (de Hendersonville) e diretórios aparecem; destacar na página de Saluda que atendemos o Upstate e o sul da Carolina do Norte, com orçamento grátis e avaliações do Google.",
       "error": null
     },
     "columbus-nc": {
@@ -3001,7 +2960,7 @@
     "liberty-sc": {
       "city": "Liberty, SC",
       "query": "house cleaning Liberty SC",
-      "checkedAt": "2026-12-21T21:40:00Z",
+      "checkedAt": "2026-12-22T21:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -3017,13 +2976,43 @@
         },
         {
           "pos": 3,
+          "domain": "care.com",
+          "title": "Housekeeping in Liberty, SC (página 3)"
+        },
+        {
+          "pos": 4,
           "domain": "bbb.org",
           "title": "Maid service - Liberty SC"
         },
         {
-          "pos": 4,
+          "pos": 5,
+          "domain": "care.com",
+          "title": "Cleaning lady in Liberty, SC"
+        },
+        {
+          "pos": 6,
+          "domain": "care.com",
+          "title": "Housekeepers in Liberty, SC"
+        },
+        {
+          "pos": 7,
           "domain": "angi.com",
           "title": "Cleaning companies in Liberty, SC"
+        },
+        {
+          "pos": 8,
+          "domain": "bbb.org",
+          "title": "Cleaning services - Liberty SC"
+        },
+        {
+          "pos": 9,
+          "domain": "bbb.org",
+          "title": "Commercial cleaning services - Liberty SC"
+        },
+        {
+          "pos": 10,
+          "domain": "care.com",
+          "title": "Housekeepers in Liberty, SC (página 2)"
         }
       ],
       "competitors": [
@@ -3033,7 +3022,7 @@
           "name": "CrystalClear Cleaning Co."
         }
       ],
-      "tip": "Só diretórios aparecem no topo (Care.com, Thumbtack, BBB, Angi); destacar na página de Liberty o atendimento local, avaliações reais e orçamento grátis para competir.",
+      "tip": "Só diretórios aparecem no topo (Care.com, Thumbtack, BBB, Angi) e nenhuma empresa local com site próprio; reforçar na página de Liberty o atendimento local, avaliações do Google e preço de partida para ganhar espaço.",
       "error": null
     },
     "hendersonville-nc": {
