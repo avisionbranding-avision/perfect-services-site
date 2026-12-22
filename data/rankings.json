@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:40:00Z",
+  "updatedAt": "2026-12-22T00:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -478,7 +478,7 @@
     "startex-sc": {
       "city": "Startex, SC",
       "query": "house cleaning Startex SC",
-      "checkedAt": "2026-12-21T03:45:00Z",
+      "checkedAt": "2026-12-22T00:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -489,38 +489,38 @@
         },
         {
           "pos": 2,
+          "domain": "mollymaid.com",
+          "title": "House Cleaning Services in Startex, SC"
+        },
+        {
+          "pos": 3,
           "domain": "homeaglow.com",
           "title": "Homeaglow House Cleaning Services - Startex"
         },
         {
-          "pos": 3,
-          "domain": "yelp.com",
-          "title": "TOP 10 BEST House Cleaners near Startex, SC"
-        },
-        {
           "pos": 4,
-          "domain": "homeaglow.com",
-          "title": "Homeaglow Maid Services - Startex"
-        },
-        {
-          "pos": 5,
-          "domain": "homeaglow.com",
-          "title": "Homeaglow Room Cleaning Services - Startex"
-        },
-        {
-          "pos": 6,
-          "domain": "homeaglow.com",
-          "title": "House Cleaning Services in South Carolina"
-        },
-        {
-          "pos": 7,
           "domain": "angi.com",
           "title": "Top 10 Best Couch cleaners in Startex, SC"
         },
         {
+          "pos": 5,
+          "domain": "yelp.com",
+          "title": "Top 10 Best House Cleaners near Startex, SC"
+        },
+        {
+          "pos": 6,
+          "domain": "homeaglow.com",
+          "title": "Homeaglow Maid Services - Startex"
+        },
+        {
+          "pos": 7,
+          "domain": "homeaglow.com",
+          "title": "House Cleaning Services in South Carolina"
+        },
+        {
           "pos": 8,
-          "domain": "goloadup.com",
-          "title": "Property Cleanout in Startex, SC"
+          "domain": "homeaglow.com",
+          "title": "Homeaglow Room Cleaning Services - Startex"
         },
         {
           "pos": 9,
@@ -531,17 +531,22 @@
       "competitors": [
         {
           "pos": 2,
+          "domain": "mollymaid.com",
+          "name": "Molly Maid"
+        },
+        {
+          "pos": 3,
           "domain": "homeaglow.com",
-          "name": "Homeaglow (plataforma de reservas)"
+          "name": "Homeaglow"
         }
       ],
-      "tip": "Só diretórios e uma plataforma de reservas aparecem; ainda não há empresa local forte. Dá para ganhar: reforçar a página de Startex com Greer a poucos minutos, estimativa grátis e telefone visível.",
+      "tip": "Molly Maid e Homeaglow dominam com páginas de cidade e oferta de entrada; destacar na página de Startex a proximidade com Greer, o orçamento grátis e avaliações do Google.",
       "error": null
     },
     "reidville-sc": {
       "city": "Reidville, SC",
       "query": "house cleaning Reidville SC",
-      "checkedAt": "2026-12-21T03:45:00Z",
+      "checkedAt": "2026-12-22T00:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -595,7 +600,7 @@
         {
           "pos": 1,
           "domain": "mollymaid.com",
-          "name": "Molly Maid of Greenville"
+          "name": "Molly Maid"
         },
         {
           "pos": 7,
@@ -613,7 +618,7 @@
           "name": "Sparkling and Beyond"
         }
       ],
-      "tip": "Molly Maid ocupa duas posições (casa e apartamento/condomínio); a Fresh & Shine promete preço em 15 minutos. Na página de Reidville, destacar resposta rápida na estimativa e a limpeza de mudança, que um concorrente já explora.",
+      "tip": "Molly Maid ocupa 1º e 3º com páginas por serviço; criar bloco de mudança (move-out) e limpeza profunda na página de Reidville e mostrar preço inicial.",
       "error": null
     },
     "five-forks-sc": {
@@ -651,7 +656,7 @@
     "inman-sc": {
       "city": "Inman, SC",
       "query": "house cleaning Inman SC",
-      "checkedAt": "2026-12-21T03:45:00Z",
+      "checkedAt": "2026-12-22T00:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -663,7 +668,7 @@
         {
           "pos": 2,
           "domain": "yelp.com",
-          "title": "THE BEST 10 HOME CLEANING near INMAN, SC 29349"
+          "title": "The Best 10 Home Cleaning near Inman, SC 29349"
         },
         {
           "pos": 3,
@@ -710,7 +715,7 @@
         {
           "pos": 1,
           "domain": "mollymaid.com",
-          "name": "Molly Maid of Greenville"
+          "name": "Molly Maid"
         },
         {
           "pos": 3,
@@ -728,23 +733,18 @@
           "name": "Milana Maid"
         },
         {
-          "pos": 7,
-          "domain": "grossbusterscleaningllc.com",
-          "name": "Gross Busters Cleaning Services"
-        },
-        {
           "pos": 8,
           "domain": "southernshine.net",
           "name": "Southern Shine"
         }
       ],
-      "tip": "A Southern Shine cita mais de 400 avaliações do Google e a Milana Maid usa relatório com fotos. Na página de Inman, mostrar a nota do Google (5,0) e explicar o que é feito em cada visita.",
+      "tip": "TotalCare mostra preço por visita e Southern Shine mostra mais de 400 avaliações; colocar na página de Inman a faixa de preço, o seguro e as avaliações do Google.",
       "error": null
     },
     "greenville-sc": {
       "city": "Greenville, SC",
       "query": "house cleaning Greenville SC",
-      "checkedAt": "2026-12-21T03:45:00Z",
+      "checkedAt": "2026-12-22T00:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -761,7 +761,7 @@
         {
           "pos": 3,
           "domain": "yelp.com",
-          "title": "TOP 10 BEST House Cleaning Services in Greenville, SC"
+          "title": "Top 10 Best House Cleaning Services in Greenville, SC"
         },
         {
           "pos": 4,
@@ -781,7 +781,7 @@
         {
           "pos": 7,
           "domain": "squeakycleansc.com",
-          "title": "Squeaky Clean - Window & House Cleaning"
+          "title": "Squeaky Clean - Window & House Cleaning Greenville, SC"
         },
         {
           "pos": 8,
@@ -821,22 +821,12 @@
           "name": "Busy Beez Cleaning"
         },
         {
-          "pos": 8,
-          "domain": "cleancogreenville.com",
-          "name": "CleanCo Greenville"
-        },
-        {
-          "pos": 9,
-          "domain": "greenvilleclean.com",
-          "name": "Greenville Clean"
-        },
-        {
-          "pos": 10,
-          "domain": "greencleanville.com",
-          "name": "Green Cleanville"
+          "pos": 7,
+          "domain": "squeakycleansc.com",
+          "name": "Squeaky Clean"
         }
       ],
-      "tip": "Franquias dominam o topo e a Greenville Clean publica preços. Na página de Greenville, mostrar o que está incluso em cada serviço, o processo da estimativa grátis e o diferencial de limpeza feita à mão por casal de donos.",
+      "tip": "Query muito disputada por franquias; competir com termos de bairro e serviço (deep cleaning, Airbnb, pós-obra) e reforçar links de artigos para a página de Greenville.",
       "error": null
     },
     "mauldin-sc": {
@@ -2134,7 +2124,7 @@
     "saluda-nc": {
       "city": "Saluda, NC",
       "query": "house cleaning Saluda NC",
-      "checkedAt": "2026-12-21T03:45:00Z",
+      "checkedAt": "2026-12-22T00:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2156,12 +2146,12 @@
         {
           "pos": 4,
           "domain": "homeyou.com",
-          "title": "5 Best Cleaning Companies in NC, Saluda 28773"
+          "title": "5 Best Cleaning Companies in NC (2026), Saluda 28773"
         },
         {
           "pos": 5,
           "domain": "yellowpages.com",
-          "title": "Best 30 Janitorial Service in Saluda, NC"
+          "title": "Best 30 Janitorial Service in Saluda, NC with Reviews"
         },
         {
           "pos": 6,
@@ -2193,12 +2183,7 @@
         {
           "pos": 7,
           "domain": "glowwaveservices.com",
-          "name": "GlowWave Services"
-        },
-        {
-          "pos": 8,
-          "domain": "heymaid.com",
-          "name": "HeyMaid"
+          "name": "GlowWave"
         },
         {
           "pos": 10,
@@ -2206,7 +2191,7 @@
           "name": "Squeaky Cleany"
         }
       ],
-      "tip": "Poucas empresas locais de limpeza de casas aparecem, só diretórios e algumas de Asheville. Na página de Saluda, deixar claro que atendemos a região e destacar estimativa grátis e limpeza pesada/de mudança.",
+      "tip": "Poucos concorrentes locais reais (só diretórios no topo); boa chance de subir com uma página de Saluda com serviços, área atendida e avaliações.",
       "error": null
     },
     "columbus-nc": {
@@ -2770,53 +2755,64 @@
     "pacolet-sc": {
       "city": "Pacolet, SC",
       "query": "house cleaning Pacolet SC",
-      "checkedAt": "2026-12-21T00:40:00Z",
+      "checkedAt": "2026-12-22T00:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "care.com",
-          "title": "Care.com: house cleaning Pacolet, SC"
+          "domain": "local.yahoo.com",
+          "title": "House Cleaning in Pacolet, SC"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Pacolet"
+          "title": "Top 10 Best House cleaners in Pacolet, SC"
         },
         {
           "pos": 3,
-          "domain": "care.com",
-          "title": "Care.com: housekeepers Pacolet"
+          "domain": "yelp.com",
+          "title": "The Best 10 Home Cleaning near Pacolet, SC 29372"
         },
         {
           "pos": 4,
-          "domain": "angi.com",
-          "title": "Angi: cleaning Pacolet"
+          "domain": "housekeeper.com",
+          "title": "Find Cleaners, Housekeepers & Housekeeping Services in Pacolet"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping Pacolet"
+          "domain": "yelp.com",
+          "title": "Best 10 Home Cleaning near Sunny Acres Rd, Pacolet"
         },
         {
           "pos": 6,
-          "domain": "bbb.org",
-          "title": "BBB: janitor, Pacolet"
+          "domain": "housekeeper.com",
+          "title": "Experienced Housekeeper in Pacolet, SC"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Pacolet"
+          "domain": "wfskills.com",
+          "title": "House Cleaning in Pacolet, South Carolina"
         },
         {
           "pos": 8,
-          "domain": "bbb.org",
-          "title": "BBB: maid service, Pacolet"
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Pacolet, SC"
+        },
+        {
+          "pos": 9,
+          "domain": "homeglowcleaningservices.com",
+          "title": "House Cleaning in Central Pacolet, SC"
         }
       ],
-      "competitors": [],
-      "tip": "Só diretórios (Care.com, Angi, BBB) aparecem; nenhuma empresa local com site próprio. Reforçar a página de Pacolet com área atendida, o telefone e o pedido de orçamento para disputar o espaço.",
+      "competitors": [
+        {
+          "pos": 8,
+          "domain": "homeglowcleaningservices.com",
+          "name": "Home Glow Cleaning Services"
+        }
+      ],
+      "tip": "O 1º e o 8º resultado mostram preços na página (a partir de US$ 179 por visita); criar um bloco de preços e FAQ na página de Pacolet e linkar artigos locais.",
       "error": null
     },
     "pickens-sc": {
