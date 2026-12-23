@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T15:35:00Z",
-  "now": "Revisei as buscas de 6 cidades (Pickens, Five Forks, Spartanburg, Woodruff, Tryon, Pauline); nenhuma melhoria automática aberta; sem novos problemas técnicos.",
+  "updatedAt": "2026-12-23T18:35:00Z",
+  "now": "Revisei as buscas de 6 cidades (Pelzer, Startex, Reidville, Inman, Greenville, Saluda); 1 descrição de artigo corrigida (Mauldin); sem problemas técnicos novos.",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -981,6 +981,20 @@
       "foundAt": "2026-12-23",
       "doneAt": "2026-12-23",
       "result": "Título agora tem 56 caracteres"
+    },
+    {
+      "id": "seo-desc-mauldin-weekly-2026-12-23b",
+      "title": "Descrição do artigo semanal vs. quinzenal em Mauldin ajustada para 159 caracteres",
+      "area": "conteudo",
+      "owner": "auto",
+      "status": "feita",
+      "priority": 4,
+      "page": "https://perfectservicespaintingcleaning.com/blog/mauldin-sc/",
+      "why": "A descrição tinha 164 caracteres (limite 160).",
+      "action": "Encurtar mantendo cidade, serviço e benefício.",
+      "foundAt": "2026-12-23",
+      "doneAt": "2026-12-23",
+      "result": "Descrição com 159 caracteres; vai ao ar às 7h."
     }
   ]
 }
