@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:45:00Z",
+  "updatedAt": "2026-12-23T00:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -93,24 +93,24 @@
     "taylors-sc": {
       "city": "Taylors, SC",
       "query": "house cleaning Taylors SC",
-      "checkedAt": "2026-12-22T03:40:00Z",
+      "checkedAt": "2026-12-23T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Taylors SC"
+          "title": "Care.com: house cleaning Taylors"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: cleaning Taylors SC"
+          "title": "Angi: cleaning Taylors"
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning Taylors"
+          "title": "BBB: house cleaning Taylors"
         },
         {
           "pos": 4,
@@ -119,8 +119,8 @@
         },
         {
           "pos": 5,
-          "domain": "match.angi.com",
-          "title": "Compare Quotes from House Cleaning Services"
+          "domain": "angi.com",
+          "title": "Angi: compare quotes Taylors"
         },
         {
           "pos": 6,
@@ -131,10 +131,15 @@
           "pos": 7,
           "domain": "care.com",
           "title": "Care.com: cleaning lady Taylors"
+        },
+        {
+          "pos": 8,
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: Taylors"
         }
       ],
       "competitors": [],
-      "tip": "Os primeiros resultados são diretórios com nota e preço por hora (Care.com, Angi); mostrar na página de Taylors a nota do Google, o que está incluso na limpeza e um botão de orçamento.",
+      "tip": "Diretórios dominam e mostram nota e número de avaliações (Angi 4,5 com 134). Destacar avaliações reais do Google e faixa de preço na página de Taylors.",
       "error": null
     },
     "duncan-sc": {
@@ -806,29 +811,29 @@
     "mauldin-sc": {
       "city": "Mauldin, SC",
       "query": "house cleaning Mauldin SC",
-      "checkedAt": "2026-12-22T03:40:00Z",
+      "checkedAt": "2026-12-23T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Mauldin SC"
+          "title": "Care.com: house cleaning Mauldin"
         },
         {
           "pos": 2,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Cleaning one time service"
+          "title": "HomeAdvisor: one-time cleaning Mauldin"
         },
         {
           "pos": 3,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: house cleaners Mauldin"
+          "title": "Thumbtack: 13 house cleaners Mauldin"
         },
         {
           "pos": 4,
-          "domain": "match.angi.com",
-          "title": "Compare Quotes from House Cleaning Services"
+          "domain": "angi.com",
+          "title": "Angi: compare quotes Mauldin"
         },
         {
           "pos": 5,
@@ -844,10 +849,15 @@
           "pos": 7,
           "domain": "care.com",
           "title": "Care.com: housekeeping Mauldin"
+        },
+        {
+          "pos": 8,
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: Mauldin"
         }
       ],
       "competitors": [],
-      "tip": "Thumbtack e Angi mostram nota e número de avaliações; adicionar bloco de avaliações reais e FAQ de preços na página de Mauldin.",
+      "tip": "Care.com, Thumbtack e Angi mostram preço por hora e avaliações. Mostrar preço de referência e avaliações na página de Mauldin e abrir o perfil na Thumbtack.",
       "error": null
     },
     "travelers-rest-sc": {
@@ -941,14 +951,14 @@
     "campobello-sc": {
       "city": "Campobello, SC",
       "query": "house cleaning Campobello SC",
-      "checkedAt": "2026-12-22T03:40:00Z",
+      "checkedAt": "2026-12-23T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Campobello SC"
+          "title": "Care.com: house cleaning Campobello"
         },
         {
           "pos": 2,
@@ -958,7 +968,7 @@
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Cleaning one time service"
+          "title": "HomeAdvisor: one-time cleaning Campobello"
         },
         {
           "pos": 4,
@@ -978,26 +988,16 @@
         {
           "pos": 7,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: House Cleaning"
+          "title": "HomeAdvisor: Campobello"
         },
         {
           "pos": 8,
           "domain": "care.com",
           "title": "Care.com: housekeepers Campobello"
-        },
-        {
-          "pos": 9,
-          "domain": "angi.com",
-          "title": "Angi: cleaning Campobello"
-        },
-        {
-          "pos": 10,
-          "domain": "thumbtack.com",
-          "title": "Thumbtack: Jackie cleaning service"
         }
       ],
       "competitors": [],
-      "tip": "Poucos concorrentes locais e com poucas avaliações; boa chance de subir com uma página de Campobello com serviços, área atendida e avaliações do Google.",
+      "tip": "Poucas empresas locais e só diretórios no topo; boa chance de subir. Reforçar a página de Campobello com avaliações, FAQ e serviços de mudança, e cadastrar a empresa no Angi/HomeAdvisor.",
       "error": null
     },
     "moore-sc": {
@@ -2252,7 +2252,7 @@
     "columbus-nc": {
       "city": "Columbus, NC",
       "query": "house cleaning Columbus NC",
-      "checkedAt": "2026-12-22T03:40:00Z",
+      "checkedAt": "2026-12-23T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2264,7 +2264,7 @@
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Columbus NC"
+          "title": "Angi: house cleaning Columbus"
         },
         {
           "pos": 3,
@@ -2293,25 +2293,25 @@
         },
         {
           "pos": 8,
-          "domain": "merrymaids.com",
-          "title": "Merry Maids Columbus"
+          "domain": "angi.com",
+          "title": "Angi: Helping Hands Cleaning & More"
         }
       ],
       "competitors": [],
-      "tip": "A busca mistura outras cidades chamadas Columbus; deixar claro 'Columbus, NC (Polk County)' no título e no texto da página para competir pela busca local.",
+      "tip": "Diretórios dominam e parte dos resultados é de outra Columbus. Deixar claro \"Columbus, NC\" no título e no texto da página e destacar a distância a partir de Greer.",
       "error": null
     },
     "easley-sc": {
       "city": "Easley, SC",
       "query": "house cleaning Easley SC",
-      "checkedAt": "2026-12-22T03:40:00Z",
+      "checkedAt": "2026-12-23T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Easley SC"
+          "title": "Care.com: house cleaning Easley"
         },
         {
           "pos": 2,
@@ -2341,7 +2341,7 @@
         {
           "pos": 7,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: house cleaners Easley"
+          "title": "Thumbtack: 10 house cleaners Easley"
         },
         {
           "pos": 8,
@@ -2350,7 +2350,7 @@
         }
       ],
       "competitors": [],
-      "tip": "Diretórios dominam; Thumbtack e Angi mostram nota e avaliações. Destacar avaliações do Google e preço de referência na página de Easley.",
+      "tip": "Diretórios dominam; Angi mostra 4,6 com 139 avaliações e Thumbtack mostra quantidade de profissionais. Destacar avaliações do Google e preços na página de Easley.",
       "error": null
     },
     "gray-court-sc": {
@@ -2809,64 +2809,53 @@
     "pacolet-sc": {
       "city": "Pacolet, SC",
       "query": "house cleaning Pacolet SC",
-      "checkedAt": "2026-12-22T00:40:00Z",
+      "checkedAt": "2026-12-23T00:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "local.yahoo.com",
-          "title": "House Cleaning in Pacolet, SC"
+          "domain": "care.com",
+          "title": "Care.com: house cleaning Pacolet"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Top 10 Best House cleaners in Pacolet, SC"
+          "title": "Angi: house cleaning Pacolet"
         },
         {
           "pos": 3,
-          "domain": "yelp.com",
-          "title": "The Best 10 Home Cleaning near Pacolet, SC 29372"
+          "domain": "care.com",
+          "title": "Care.com: housekeepers Pacolet"
         },
         {
           "pos": 4,
-          "domain": "housekeeper.com",
-          "title": "Find Cleaners, Housekeepers & Housekeeping Services in Pacolet"
+          "domain": "angi.com",
+          "title": "Angi: cleaning Pacolet"
         },
         {
           "pos": 5,
-          "domain": "yelp.com",
-          "title": "Best 10 Home Cleaning near Sunny Acres Rd, Pacolet"
+          "domain": "care.com",
+          "title": "Care.com: housekeeping Pacolet"
         },
         {
           "pos": 6,
-          "domain": "housekeeper.com",
-          "title": "Experienced Housekeeper in Pacolet, SC"
+          "domain": "bbb.org",
+          "title": "BBB: janitor Pacolet"
         },
         {
           "pos": 7,
-          "domain": "wfskills.com",
-          "title": "House Cleaning in Pacolet, South Carolina"
+          "domain": "care.com",
+          "title": "Care.com: cleaning lady Pacolet"
         },
         {
           "pos": 8,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Pacolet, SC"
-        },
-        {
-          "pos": 9,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Central Pacolet, SC"
+          "domain": "bbb.org",
+          "title": "BBB: maid service Pacolet"
         }
       ],
-      "competitors": [
-        {
-          "pos": 8,
-          "domain": "homeglowcleaningservices.com",
-          "name": "Home Glow Cleaning Services"
-        }
-      ],
-      "tip": "O 1º e o 8º resultado mostram preços na página (a partir de US$ 179 por visita); criar um bloco de preços e FAQ na página de Pacolet e linkar artigos locais.",
+      "competitors": [],
+      "tip": "Só diretórios (Care.com, Angi, BBB) aparecem; Angi mostra nota 4,5 com 96 avaliações. Reforçar a página de Pacolet com avaliações do Google e perguntas frequentes, e concluir os perfis em Angi e BBB.",
       "error": null
     },
     "pickens-sc": {
