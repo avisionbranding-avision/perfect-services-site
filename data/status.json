@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T10:02:17.437Z",
+ "generatedAt": "2026-12-23T10:02:26.752Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 541,
+  "urls": 543,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": -135,
   "fixedPagesTotal": 531,
-  "posts": 676,
+  "posts": 678,
   "legacyPosts": 10,
-  "queueRemaining": 332,
+  "queueRemaining": 330,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -38,7 +38,7 @@
    "miles": 4,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 13
+   "posts": 14
   },
   {
    "name": "Duncan",
@@ -138,7 +138,7 @@
    "miles": 12,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 13
+   "posts": 14
   },
   {
    "name": "Travelers Rest",
@@ -453,6 +453,22 @@
  ],
  "recentPosts": [
   {
+   "title": "Pet-safe cleaning tips for Taylors homes",
+   "slug": "pet-safe-cleaning-tips-for-taylors-homes",
+   "url": "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-taylors-homes",
+   "city": "Taylors, SC",
+   "service": "Green cleaning",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Weekly vs. biweekly maid service in Mauldin: which is right for you?",
+   "slug": "weekly-vs-biweekly-maid-service-in-mauldin-which-is-right-for-you",
+   "url": "https://perfectservicespaintingcleaning.com/blog/weekly-vs-biweekly-maid-service-in-mauldin-which-is-right-for-you",
+   "city": "Mauldin, SC",
+   "service": "House cleaning",
+   "date": "2026-12-23"
+  },
+  {
    "title": "Brazilian cleaners vs. a typical cleaning service in Spartanburg",
    "slug": "brazilian-cleaners-vs-a-typical-cleaning-service-in-spartanburg",
    "url": "https://perfectservicespaintingcleaning.com/blog/brazilian-cleaners-vs-a-typical-cleaning-service-in-spartanburg",
@@ -755,22 +771,6 @@
    "city": "Taylors, SC",
    "service": "Apartment cleaning",
    "date": "2026-12-03"
-  },
-  {
-   "title": "A guide to eco-friendly house cleaning in Fountain Inn",
-   "slug": "a-guide-to-eco-friendly-house-cleaning-in-fountain-inn",
-   "url": "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-fountain-inn",
-   "city": "Fountain Inn, SC",
-   "service": "Green cleaning",
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Airbnb cleaning for allergy-sensitive homes in Greer",
-   "slug": "airbnb-cleaning-for-allergy-sensitive-homes-in-greer",
-   "url": "https://perfectservicespaintingcleaning.com/blog/airbnb-cleaning-for-allergy-sensitive-homes-in-greer",
-   "city": "Greer, SC",
-   "service": "Airbnb cleaning",
-   "date": "2026-12-02"
   }
  ],
  "inspectQueue": [
@@ -1236,6 +1236,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-taylors-homes",
+  "https://perfectservicespaintingcleaning.com/blog/weekly-vs-biweekly-maid-service-in-mauldin-which-is-right-for-you",
   "https://perfectservicespaintingcleaning.com/blog/brazilian-cleaners-vs-a-typical-cleaning-service-in-spartanburg",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-simpsonville-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/how-to-choose-a-commercial-cleaning-company-in-greenville",
@@ -1317,14 +1319,14 @@
  ],
  "nextTopics": [
   {
-   "title": "Pet-safe cleaning tips for Taylors homes",
-   "city": "Taylors, SC",
-   "service": "Eco-Friendly Green Cleaning"
+   "title": "Brazilian cleaners vs. a typical cleaning service in Greenville",
+   "city": "Greenville, SC",
+   "service": "Brazilian House Cleaning"
   },
   {
-   "title": "Weekly vs. biweekly maid service in Mauldin: which is right for you?",
-   "city": "Mauldin, SC",
-   "service": "House Cleaning & Maid Service"
+   "title": "How cleaning affects your Airbnb reviews in Spartanburg",
+   "city": "Spartanburg, SC",
+   "service": "Airbnb & Vacation Rental Cleaning"
   }
  ]
 }
