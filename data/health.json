@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-23T09:45:00Z",
+  "checkedAt": "2026-12-23T12:45:00Z",
   "overall": "ok",
   "checks": [
     {
       "id": "build",
       "label": "Geração do site",
       "status": "ok",
-      "detail": "541 páginas geradas"
+      "detail": "543 páginas geradas"
     },
     {
       "id": "links",
@@ -24,13 +24,13 @@
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Rotina de ontem (22/12) publicou às 10:02 UTC; próxima às 10:00 UTC"
+      "detail": "Rotina de hoje (23/12) publicou às 10:02 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "2 artigos de 22/12 (meta: 2); os de hoje saem às 10:00 UTC"
+      "detail": "2 artigos de hoje (meta: 2)"
     },
     {
       "id": "gbp_posts",
@@ -60,7 +60,7 @@
       "id": "sitemap",
       "label": "Sitemap",
       "status": "ok",
-      "detail": "541 URLs, igual ao esperado"
+      "detail": "543 URLs, igual ao esperado"
     },
     {
       "id": "gtm",
@@ -75,8 +75,16 @@
       "detail": "Formulário envia para /api/lead nas páginas de cidade e serviço"
     }
   ],
-  "fixes": [],
+  "fixes": [
+    "Descrição do artigo de pet-safe em Taylors encurtada para 150 caracteres",
+    "Título do artigo semanal vs. quinzenal em Mauldin encurtado para 56 caracteres"
+  ],
   "history": [
+    {
+      "at": "2026-12-23T12:45:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo; 2 melhorias automáticas em artigos"
+    },
     {
       "at": "2026-12-23T09:45:00Z",
       "overall": "ok",
@@ -369,11 +377,6 @@
     },
     {
       "at": "2026-12-16T03:40:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-12-16T00:40:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
     }

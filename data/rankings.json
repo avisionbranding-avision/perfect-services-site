@@ -1,93 +1,78 @@
 {
-  "updatedAt": "2026-12-23T09:45:00Z",
+  "updatedAt": "2026-12-23T12:45:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
       "city": "Greer, SC",
       "query": "house cleaning Greer SC",
-      "checkedAt": "2026-12-22T15:40:00Z",
+      "checkedAt": "2026-12-23T12:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "angi.com",
-          "title": "Top 10 Best House cleaners in Greer, SC"
+          "domain": "care.com",
+          "title": "Care.com: house cleaning Greer SC"
         },
         {
           "pos": 2,
-          "domain": "maidpro.com",
-          "title": "MaidPro Greer,SC"
+          "domain": "care.com",
+          "title": "Care.com: house cleaning Greer SC (página 2)"
         },
         {
           "pos": 3,
-          "domain": "mollymaid.com",
-          "title": "House Cleaning Services in Greer, SC"
+          "domain": "angi.com",
+          "title": "Angi: house cleaning Greer SC"
         },
         {
           "pos": 4,
-          "domain": "yelp.com",
-          "title": "TOP 10 BEST House Cleaning Services in Greer, SC"
+          "domain": "angi.com",
+          "title": "Angi: compare quotes Greer SC"
         },
         {
           "pos": 5,
-          "domain": "busybeezcleaning.com",
-          "title": "House Cleaning Services in Greer, SC"
+          "domain": "maidpro.com",
+          "title": "MaidPro Greer, SC"
         },
         {
           "pos": 6,
-          "domain": "delbritservices.com",
-          "title": "House Cleaning in Greer SC DelBrit Office Cleaning Service"
+          "domain": "thecleaningauthority.com",
+          "title": "The Cleaning Authority: Greer"
         },
         {
           "pos": 7,
-          "domain": "greenvillehousecleaning.com",
-          "title": "House Cleaning Services in Greer, SC"
+          "domain": "angi.com",
+          "title": "Angi: An Artistic Touch Cleaning Service"
         },
         {
           "pos": 8,
-          "domain": "olenascleaningservices.com",
-          "title": "House Cleaning Service near Greer, SC - Olena's Cleaning Services"
+          "domain": "care.com",
+          "title": "Care.com: cleaning lady Greer SC"
         },
         {
           "pos": 9,
-          "domain": "upstatecleaners.com",
-          "title": "Professional Home Cleaning Services in Greer, SC"
+          "domain": "angi.com",
+          "title": "Angi: compare quotes Greer SC (maid service)"
         },
         {
           "pos": 10,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Greer, SC"
+          "domain": "bbb.org",
+          "title": "BBB: maid service Greer SC"
         }
       ],
       "competitors": [
         {
-          "pos": 2,
-          "domain": "maidpro.com",
-          "name": "MaidPro Greer,SC"
-        },
-        {
-          "pos": 3,
-          "domain": "mollymaid.com",
-          "name": "House Cleaning Services in Greer, SC"
-        },
-        {
           "pos": 5,
-          "domain": "busybeezcleaning.com",
-          "name": "House Cleaning Services in Greer, SC"
+          "domain": "maidpro.com",
+          "name": "MaidPro Greer, SC"
         },
         {
           "pos": 6,
-          "domain": "delbritservices.com",
-          "name": "House Cleaning in Greer SC DelBrit Office Cleaning Service"
-        },
-        {
-          "pos": 7,
-          "domain": "greenvillehousecleaning.com",
-          "name": "House Cleaning Services in Greer, SC"
+          "domain": "thecleaningauthority.com",
+          "name": "The Cleaning Authority"
         }
       ],
-      "tip": "Ainda fora do top 10 em Greer; as concorrentes mostram preço inicial (Home Glow $179) e avaliações. Colocar nota do Google, preço inicial e FAQ no topo da página de Greer.",
+      "tip": "MaidPro aparece com nota 4,8 e 161 avaliações; mostrar na página de Greer a nota do Google, preço inicial e orçamento grátis para competir com as franquias.",
       "error": null
     },
     "taylors-sc": {
@@ -145,162 +130,125 @@
     "duncan-sc": {
       "city": "Duncan, SC",
       "query": "house cleaning Duncan SC",
-      "checkedAt": "2026-12-22T15:40:00Z",
+      "checkedAt": "2026-12-23T12:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "maidpro.com",
-          "title": "MaidPro Duncan,SC"
+          "domain": "care.com",
+          "title": "Care.com: house cleaning Duncan SC"
         },
         {
           "pos": 2,
-          "domain": "yellowpages.com",
-          "title": "Best 30 House Cleaning in Duncan, SC with Reviews"
+          "domain": "angi.com",
+          "title": "Angi: house cleaning Duncan SC"
         },
         {
           "pos": 3,
-          "domain": "housekeeper.com",
-          "title": "Find Cleaners, Housekeepers & Housekeeping Services in Duncan, South Carolina"
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: house cleaning Duncan SC"
         },
         {
           "pos": 4,
-          "domain": "yelp.com",
-          "title": "THE BEST 10 HOME CLEANING NEAR DUNCAN, SC 29334"
+          "domain": "care.com",
+          "title": "Care.com: housekeeping Duncan SC"
         },
         {
           "pos": 5,
-          "domain": "yelp.com",
-          "title": "TOP 10 BEST Home Cleaners near Duncan, SC"
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: maid service Duncan SC"
         },
         {
           "pos": 6,
-          "domain": "castle-keepers.com",
-          "title": "Best House Cleaning Services in Duncan, SC"
+          "domain": "bbb.org",
+          "title": "BBB: maid service Duncan SC"
         },
         {
           "pos": 7,
-          "domain": "gototalcarecleaning.com",
-          "title": "House Cleaning Duncan, SC"
+          "domain": "care.com",
+          "title": "Care.com: cleaning lady Duncan SC"
         },
         {
           "pos": 8,
-          "domain": "en.wikipedia.org",
-          "title": "Duncan House (Beaufort, North Carolina)"
+          "domain": "care.com",
+          "title": "Care.com: housekeeping Duncan SC (página 2)"
         },
         {
           "pos": 9,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Duncan, SC"
-        }
-      ],
-      "competitors": [
-        {
-          "pos": 1,
-          "domain": "maidpro.com",
-          "name": "MaidPro Duncan,SC"
+          "domain": "angi.com",
+          "title": "Angi: maid service Duncan SC"
         },
         {
-          "pos": 6,
-          "domain": "castle-keepers.com",
-          "name": "Best House Cleaning Services in Duncan, SC"
-        },
-        {
-          "pos": 9,
-          "domain": "homeglowcleaningservices.com",
-          "name": "House Cleaning in Duncan, SC"
+          "pos": 10,
+          "domain": "angi.com",
+          "title": "Angi: cleaning Duncan SC"
         }
       ],
-      "tip": "MaidPro lidera e Castle Keepers destaca limpeza ecológica; reforçar na página de Duncan o serviço ecológico, preço inicial e orçamento grátis.",
+      "competitors": [],
+      "tip": "Só diretórios no topo, sem empresa local própria; reforçar na página de Duncan preço inicial, perguntas frequentes e a proximidade com Greer para ocupar o espaço.",
       "error": null
     },
     "lyman-sc": {
       "city": "Lyman, SC",
       "query": "house cleaning Lyman SC",
-      "checkedAt": "2026-12-22T15:40:00Z",
+      "checkedAt": "2026-12-23T12:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "mollymaid.com",
-          "title": "House Cleaning Services in Lyman, SC"
+          "domain": "angi.com",
+          "title": "Angi: house cleaning Lyman SC"
         },
         {
           "pos": 2,
-          "domain": "yellowpages.com",
-          "title": "Best 30 House Cleaning in Lyman, SC with Reviews"
+          "domain": "care.com",
+          "title": "Care.com: house cleaning Lyman SC"
         },
         {
           "pos": 3,
-          "domain": "yelp.com",
-          "title": "THE BEST 10 HOME CLEANING near LYMAN, SC 29365"
+          "domain": "bbb.org",
+          "title": "BBB: house cleaning Lyman SC"
         },
         {
           "pos": 4,
-          "domain": "housekeeper.com",
-          "title": "Caring Housekeeper/ House Cleaner Provider in Lyman & Surrounding area"
+          "domain": "angi.com",
+          "title": "Angi: compare quotes Lyman SC"
         },
         {
           "pos": 5,
-          "domain": "castle-keepers.com",
-          "title": "Best House Cleaning Service in Lyman, SC"
+          "domain": "angi.com",
+          "title": "Angi: maid service Lyman SC"
         },
         {
           "pos": 6,
-          "domain": "ariscleaningservices.com",
-          "title": "Top Cleaning Service in Lyman, SC"
+          "domain": "bbb.org",
+          "title": "BBB: maid service Lyman SC"
         },
         {
           "pos": 7,
-          "domain": "myhomet.com",
-          "title": "House Cleaning in Lyman, South Carolina"
+          "domain": "care.com",
+          "title": "Care.com: housekeeping Lyman SC"
         },
         {
           "pos": 8,
-          "domain": "milanamaid.com",
-          "title": "Home Cleaning Services in Lyman, SC"
+          "domain": "care.com",
+          "title": "Care.com: cleaning lady Lyman SC"
         },
         {
           "pos": 9,
-          "domain": "lyman-sc.janitorialservicenewmarket.com",
-          "title": "House Cleaning in Lyman, SC — Janitorial Service Co."
+          "domain": "care.com",
+          "title": "Care.com: cleaning lady Lyman SC (página 2)"
         },
         {
           "pos": 10,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Lyman, SC"
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: house cleaning Lyman SC"
         }
       ],
-      "competitors": [
-        {
-          "pos": 1,
-          "domain": "mollymaid.com",
-          "name": "House Cleaning Services in Lyman, SC"
-        },
-        {
-          "pos": 5,
-          "domain": "castle-keepers.com",
-          "name": "Best House Cleaning Service in Lyman, SC"
-        },
-        {
-          "pos": 6,
-          "domain": "ariscleaningservices.com",
-          "name": "Top Cleaning Service in Lyman, SC"
-        },
-        {
-          "pos": 8,
-          "domain": "milanamaid.com",
-          "name": "Home Cleaning Services in Lyman, SC"
-        },
-        {
-          "pos": 9,
-          "domain": "lyman-sc.janitorialservicenewmarket.com",
-          "name": "House Cleaning in Lyman, SC — Janitorial Service Co."
-        }
-      ],
-      "tip": "Castle Keepers cita desde 1994 e Home Glow mostra preço público; na página de Lyman, mostrar preço inicial, FAQ e a área atendida.",
+      "competitors": [],
+      "tip": "Só diretórios no topo; na página de Lyman, mostrar preço inicial, orçamento grátis e perguntas frequentes, já que nenhuma empresa local tem site no topo.",
       "error": null
     },
     "wade-hampton-sc": {
@@ -2330,74 +2278,69 @@
     "gray-court-sc": {
       "city": "Gray Court, SC",
       "query": "house cleaning Gray Court SC",
-      "checkedAt": "2026-12-22T15:40:00Z",
+      "checkedAt": "2026-12-23T12:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "local.yahoo.com",
-          "title": "Memes House Cleaning and More in Gray Court, SC"
+          "domain": "bbb.org",
+          "title": "BBB: house cleaning Gray Court SC"
         },
         {
           "pos": 2,
-          "domain": "care.com",
-          "title": "House Cleaning Services in Gray Court, SC"
+          "domain": "angi.com",
+          "title": "Angi: house cleaning Gray Court SC"
         },
         {
           "pos": 3,
-          "domain": "mollymaid.com",
-          "title": "House Cleaning Services in Gray Court, SC"
+          "domain": "care.com",
+          "title": "Care.com: house cleaning Gray Court SC"
         },
         {
           "pos": 4,
-          "domain": "yelp.com",
-          "title": "THE BEST 10 Home Cleaning near GRAY COURT, SC 29645"
+          "domain": "care.com",
+          "title": "Care.com: cleaning lady Gray Court SC"
         },
         {
           "pos": 5,
-          "domain": "housekeeper.com",
-          "title": "Find Individuals in Gray Court, South Carolina"
+          "domain": "angi.com",
+          "title": "Angi: cleaning Gray Court SC"
         },
         {
           "pos": 6,
-          "domain": "yelp.com",
-          "title": "TOP 10 BEST Home Cleaning near Gray Court, SC"
+          "domain": "bbb.org",
+          "title": "BBB: cleaning services Gray Court SC"
         },
         {
           "pos": 7,
-          "domain": "servpro.com",
-          "title": "Gray Court Fire and Water Damage Restoration and Cleaning Services"
+          "domain": "bbb.org",
+          "title": "BBB: estate cleaning Gray Court SC"
         },
         {
           "pos": 8,
-          "domain": "mollymaid.com",
-          "title": "Move-In and Move-Out Cleaning in Gray Court"
+          "domain": "care.com",
+          "title": "Care.com: move-out cleaning Gray Court SC"
         },
         {
           "pos": 9,
-          "domain": "mapquest.com",
-          "title": "Curtis Cleaners, Gray Court, SC 29645"
+          "domain": "bbb.org",
+          "title": "BBB: maid service Gray Court SC"
         },
         {
           "pos": 10,
-          "domain": "realpros.ai",
-          "title": "Best House Cleaners in Gray Court, SC (29645)"
+          "domain": "bbb.org",
+          "title": "BBB: floor cleaning Gray Court SC"
         }
       ],
       "competitors": [
         {
-          "pos": 3,
-          "domain": "mollymaid.com",
-          "name": "House Cleaning Services in Gray Court, SC"
-        },
-        {
-          "pos": 8,
-          "domain": "mollymaid.com",
-          "name": "Move-In and Move-Out Cleaning in Gray Court"
+          "pos": 12,
+          "domain": "instaservice.com",
+          "name": "InstaService: 3-bedroom cleaning Gray Court"
         }
       ],
-      "tip": "Só diretórios e a franquia Molly Maid aparecem; destacar na página de Gray Court mudança (move-in/move-out), preço inicial e nota do Google.",
+      "tip": "Só diretórios e BBB no topo; destacar na página de Gray Court o orçamento grátis, preço inicial e a proximidade com Greer e Fountain Inn.",
       "error": null
     },
     "pelzer-sc": {
@@ -2616,147 +2559,131 @@
     "flat-rock-nc": {
       "city": "Flat Rock, NC",
       "query": "house cleaning Flat Rock NC",
-      "checkedAt": "2026-12-22T12:45:00Z",
+      "checkedAt": "2026-12-23T12:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com logo"
+          "title": "Care.com: house cleaning Flat Rock NC"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "house cleaning"
+          "title": "Angi: house cleaning Flat Rock NC"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com logo"
+          "title": "Care.com: housekeeping Flat Rock NC"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com logo"
+          "title": "Care.com: housekeepers Flat Rock NC"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com logo"
+          "title": "Care.com: housekeeping services Flat Rock NC"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com logo"
+          "title": "Care.com: house cleaning East Flat Rock NC"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Share details about your housekeeping service needs"
+          "title": "Care.com: cleaning lady Flat Rock NC"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com logo"
+          "domain": "angi.com",
+          "title": "Angi: cleaning Flat Rock NC"
         },
         {
           "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com logo"
+          "domain": "homeadvisor.com",
+          "title": "HeyMaid (HomeAdvisor)"
         },
         {
           "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com logo"
+          "domain": "bbb.org",
+          "title": "BBB: house cleaning Fletcher NC"
         }
       ],
       "competitors": [
         {
-          "pos": 14,
+          "pos": 9,
           "domain": "homeadvisor.com",
-          "name": "HeyMaid"
+          "name": "HeyMaid (Tryon, Flat Rock, Hendersonville)"
         }
       ],
-      "tip": "Só diretórios no topo (Care.com e Angi); o texto da busca cita SunRiver Maids e HeyMaid com orçamento. Destacar na página de Flat Rock orçamento grátis, preço inicial e a nota 5,0 do Google.",
+      "tip": "Só diretórios no topo e quase nenhuma empresa local; destacar na página de Flat Rock preço inicial, orçamento grátis e a área atendida (Hendersonville e Tryon).",
       "error": null
     },
     "williamston-sc": {
       "city": "Williamston, SC",
       "query": "house cleaning Williamston SC",
-      "checkedAt": "2026-12-22T15:40:00Z",
+      "checkedAt": "2026-12-23T12:45:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House Cleaning Services in Williamston, SC - Hire Local House Cleaners"
+          "title": "Care.com: house cleaning Williamston SC"
         },
         {
           "pos": 2,
-          "domain": "yellowpages.com",
-          "title": "Best 30 House Cleaning in Williamston, SC with Reviews"
+          "domain": "angi.com",
+          "title": "Angi: cleaning Williamston SC"
         },
         {
           "pos": 3,
-          "domain": "yelp.com",
-          "title": "THE BEST 10 HOME CLEANING NEAR WILLIAMSTON, SC"
+          "domain": "angi.com",
+          "title": "Angi: compare quotes Williamston SC"
         },
         {
           "pos": 4,
-          "domain": "ariscleaningservices.com",
-          "title": "Affordable Cleaning Service in Williamston, SC"
+          "domain": "care.com",
+          "title": "Care.com: Evans Cleaning Service"
         },
         {
           "pos": 5,
-          "domain": "myhomet.com",
-          "title": "House Cleaning in Williamston, South Carolina"
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: one-time cleaning Williamston SC"
         },
         {
           "pos": 6,
-          "domain": "gototalcarecleaning.com",
-          "title": "House Cleaning Williamston, SC"
+          "domain": "care.com",
+          "title": "Care.com: cleaning lady Williamston SC"
         },
         {
           "pos": 7,
-          "domain": "cvpressurewash.com",
-          "title": "Pressure Washing Williamston SC"
+          "domain": "care.com",
+          "title": "Care.com: housekeepers Williamston SC"
         },
         {
           "pos": 8,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Williamston, SC"
+          "domain": "care.com",
+          "title": "Care.com: housekeepers Williamston SC (página 2)"
         },
         {
           "pos": 9,
-          "domain": "nestlyhomeservices.com",
-          "title": "Williamston, South Carolina House & Deep Cleaning"
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: house cleaning Williamston SC"
+        },
+        {
+          "pos": 10,
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: maid service Williamston SC"
         }
       ],
-      "competitors": [
-        {
-          "pos": 4,
-          "domain": "ariscleaningservices.com",
-          "name": "Affordable Cleaning Service in Williamston, SC"
-        },
-        {
-          "pos": 7,
-          "domain": "cvpressurewash.com",
-          "name": "Pressure Washing Williamston SC"
-        },
-        {
-          "pos": 8,
-          "domain": "homeglowcleaningservices.com",
-          "name": "House Cleaning in Williamston, SC"
-        },
-        {
-          "pos": 9,
-          "domain": "nestlyhomeservices.com",
-          "name": "Williamston, South Carolina House & Deep Cleaning"
-        }
-      ],
-      "tip": "Os resultados mostram preço por visita (a partir de $81 a $199) e diretórios; mostrar preço inicial, orçamento grátis e FAQ na página de Williamston para competir.",
+      "competitors": [],
+      "tip": "Só diretórios no topo; na página de Williamston, mostrar faixa de preço, orçamento grátis e perguntas frequentes para ganhar de listas genéricas.",
       "error": null
     },
     "pacolet-sc": {

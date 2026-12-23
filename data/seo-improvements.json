@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T09:45:00Z",
-  "now": "Revisei os resultados de busca de 6 cidades (Chesnee, Simpsonville, Landrum, Fountain Inn, Powdersville, Piedmont) e conferi build, links, GTM e formulário; nenhuma melhoria automática pendente.",
+  "updatedAt": "2026-12-23T12:45:00Z",
+  "now": "Revisei 6 artigos recentes e as buscas de 6 cidades (Flat Rock, Greer, Duncan, Lyman, Gray Court, Williamston); 2 melhorias automáticas aplicadas.",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -953,6 +953,34 @@
       "foundAt": "2026-12-22",
       "doneAt": null,
       "result": null
+    },
+    {
+      "id": "seo-desc-taylors-pet-2026-12-23",
+      "title": "Encurtar a descrição do artigo de pet-safe em Taylors (176 → 150 caracteres)",
+      "area": "conteudo",
+      "owner": "auto",
+      "status": "feita",
+      "priority": 4,
+      "page": "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-taylors-homes.html",
+      "why": "Descrição acima de 160 caracteres é cortada no Google.",
+      "action": "Descrição reescrita com cidade, serviço e benefício.",
+      "foundAt": "2026-12-23",
+      "doneAt": "2026-12-23",
+      "result": "Descrição agora tem 150 caracteres"
+    },
+    {
+      "id": "seo-titulo-mauldin-weekly-2026-12-23",
+      "title": "Encurtar o título do artigo semanal vs. quinzenal em Mauldin (68 → 56 caracteres)",
+      "area": "conteudo",
+      "owner": "auto",
+      "status": "feita",
+      "priority": 4,
+      "page": "https://perfectservicespaintingcleaning.com/blog/weekly-vs-biweekly-maid-service-in-mauldin-which-is-right-for-you.html",
+      "why": "Título acima de 65 caracteres é cortado nos resultados.",
+      "action": "Título encurtado mantendo cidade e serviço.",
+      "foundAt": "2026-12-23",
+      "doneAt": "2026-12-23",
+      "result": "Título agora tem 56 caracteres"
     }
   ]
 }
