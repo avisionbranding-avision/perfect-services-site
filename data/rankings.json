@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-24T06:40:00Z",
+  "updatedAt": "2026-12-24T09:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
       "city": "Greer, SC",
       "query": "house cleaning Greer SC",
-      "checkedAt": "2026-12-23T12:45:00Z",
+      "checkedAt": "2026-12-24T09:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Greer SC"
+          "title": "Care.com: house cleaning Greer"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Greer SC (página 2)"
+          "title": "Care.com Greer p2"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Greer SC"
+          "title": "house cleaning"
         },
         {
           "pos": 4,
-          "domain": "angi.com",
-          "title": "Angi: compare quotes Greer SC"
+          "domain": "match.angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 5,
@@ -37,34 +37,24 @@
         {
           "pos": 6,
           "domain": "thecleaningauthority.com",
-          "title": "The Cleaning Authority: Greer"
+          "title": "The Cleaning Authority: house cleaning"
         },
         {
           "pos": 7,
           "domain": "angi.com",
-          "title": "Angi: An Artistic Touch Cleaning Service"
+          "title": "An Artistic Touch Cleaning Service"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Greer SC"
-        },
-        {
-          "pos": 9,
-          "domain": "angi.com",
-          "title": "Angi: compare quotes Greer SC (maid service)"
-        },
-        {
-          "pos": 10,
-          "domain": "bbb.org",
-          "title": "BBB: maid service Greer SC"
+          "title": "Care.com: cleaning lady Greer"
         }
       ],
       "competitors": [
         {
           "pos": 5,
           "domain": "maidpro.com",
-          "name": "MaidPro Greer, SC"
+          "name": "MaidPro Greer (4.8 estrelas, 161 avaliações)"
         },
         {
           "pos": 6,
@@ -72,7 +62,7 @@
           "name": "The Cleaning Authority"
         }
       ],
-      "tip": "MaidPro aparece com nota 4,8 e 161 avaliações; mostrar na página de Greer a nota do Google, preço inicial e orçamento grátis para competir com as franquias.",
+      "tip": "MaidPro mostra 4.8 estrelas e 161 avaliações no resultado; destacar a nota do Google e avaliações reais na página de Greer, além de ficar nos diretórios Angi e Care.com.",
       "error": null
     },
     "taylors-sc": {
@@ -166,125 +156,85 @@
     "duncan-sc": {
       "city": "Duncan, SC",
       "query": "house cleaning Duncan SC",
-      "checkedAt": "2026-12-23T12:45:00Z",
+      "checkedAt": "2026-12-24T09:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Duncan SC"
+          "title": "Care.com: house cleaning Duncan"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Duncan SC"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Duncan SC"
+          "title": "Serving Duncan, SC and surrounding areas"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Duncan SC"
+          "title": "Care.com: housekeeping Duncan"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: maid service Duncan SC"
+          "title": "Compare Quotes from Cleaning Services"
         },
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB: maid service Duncan SC"
-        },
-        {
-          "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Duncan SC"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping Duncan SC (página 2)"
-        },
-        {
-          "pos": 9,
-          "domain": "angi.com",
-          "title": "Angi: maid service Duncan SC"
-        },
-        {
-          "pos": 10,
-          "domain": "angi.com",
-          "title": "Angi: cleaning Duncan SC"
+          "title": "BBB: maid service Duncan"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios no topo, sem empresa local própria; reforçar na página de Duncan preço inicial, perguntas frequentes e a proximidade com Greer para ocupar o espaço.",
+      "tip": "Resultados dominados por Care.com, Angi e HomeAdvisor; mostrar preço inicial, orçamento grátis e links para Greer e Lyman na página de Duncan.",
       "error": null
     },
     "lyman-sc": {
       "city": "Lyman, SC",
       "query": "house cleaning Lyman SC",
-      "checkedAt": "2026-12-23T12:45:00Z",
+      "checkedAt": "2026-12-24T09:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Lyman SC"
+          "title": "house cleaning"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Lyman SC"
+          "title": "Care.com: house cleaning Lyman"
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "BBB: house cleaning Lyman SC"
+          "title": "BBB: house cleaning Lyman"
         },
         {
           "pos": 4,
-          "domain": "angi.com",
-          "title": "Angi: compare quotes Lyman SC"
+          "domain": "match.angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 5,
-          "domain": "angi.com",
-          "title": "Angi: maid service Lyman SC"
+          "domain": "match.angi.com",
+          "title": "Compare Quotes from Cleaning Services"
         },
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB: maid service Lyman SC"
-        },
-        {
-          "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping Lyman SC"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Lyman SC"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Lyman SC (página 2)"
-        },
-        {
-          "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Lyman SC"
+          "title": "BBB: maid service Lyman"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios no topo; na página de Lyman, mostrar preço inicial, orçamento grátis e perguntas frequentes, já que nenhuma empresa local tem site no topo.",
+      "tip": "Só diretórios no topo; a página de Lyman pode se destacar com preço inicial, perguntas frequentes e a distância curta de Greer.",
       "error": null
     },
     "wade-hampton-sc": {
@@ -2246,69 +2196,43 @@
     "gray-court-sc": {
       "city": "Gray Court, SC",
       "query": "house cleaning Gray Court SC",
-      "checkedAt": "2026-12-23T12:45:00Z",
+      "checkedAt": "2026-12-24T09:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "bbb.org",
-          "title": "BBB: house cleaning Gray Court SC"
+          "title": "House Cleaning (1,249 resultados)"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Gray Court SC"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Gray Court SC"
+          "title": "Care.com: house cleaning Gray Court"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Gray Court SC"
+          "title": "Care.com: cleaning lady Gray Court"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi: cleaning Gray Court SC"
+          "title": "Angi: cleaning Gray Court"
         },
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB: cleaning services Gray Court SC"
-        },
-        {
-          "pos": 7,
-          "domain": "bbb.org",
-          "title": "BBB: estate cleaning Gray Court SC"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Care.com: move-out cleaning Gray Court SC"
-        },
-        {
-          "pos": 9,
-          "domain": "bbb.org",
-          "title": "BBB: maid service Gray Court SC"
-        },
-        {
-          "pos": 10,
-          "domain": "bbb.org",
-          "title": "BBB: floor cleaning Gray Court SC"
+          "title": "BBB: cleaning services Gray Court"
         }
       ],
-      "competitors": [
-        {
-          "pos": 12,
-          "domain": "instaservice.com",
-          "name": "InstaService: 3-bedroom cleaning Gray Court"
-        }
-      ],
-      "tip": "Só diretórios e BBB no topo; destacar na página de Gray Court o orçamento grátis, preço inicial e a proximidade com Greer e Fountain Inn.",
+      "competitors": [],
+      "tip": "Só diretórios no topo (BBB, Angi, Care.com); mostrar orçamento grátis, preço inicial e a nota do Google na página de Gray Court.",
       "error": null
     },
     "pelzer-sc": {
@@ -2438,7 +2362,7 @@
     "chesnee-sc": {
       "city": "Chesnee, SC",
       "query": "house cleaning Chesnee SC",
-      "checkedAt": "2026-12-23T09:45:00Z",
+      "checkedAt": "2026-12-24T09:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2460,7 +2384,7 @@
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Chesnee"
+          "title": "Care.com: housekeeping Chesnee p2"
         },
         {
           "pos": 5,
@@ -2481,88 +2405,53 @@
           "pos": 8,
           "domain": "homeyou.com",
           "title": "Bryant Builders"
-        },
-        {
-          "pos": 9,
-          "domain": "bbb.org",
-          "title": "BBB: house cleaning Easley"
-        },
-        {
-          "pos": 10,
-          "domain": "angi.com",
-          "title": "A Little House Cleaning Service"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios (Angi, Care.com, BBB) aparecem em Chesnee e nenhuma empresa local de limpeza tem site no topo; reforçar a página de Chesnee com preço inicial, área atendida e FAQ para ocupar o espaço.",
+      "tip": "Só diretórios (Angi, Care.com, BBB) no topo; nenhuma empresa local com site próprio. A página de Chesnee pode ganhar com preço inicial, orçamento grátis e perguntas frequentes.",
       "error": null
     },
     "flat-rock-nc": {
       "city": "Flat Rock, NC",
       "query": "house cleaning Flat Rock NC",
-      "checkedAt": "2026-12-23T12:45:00Z",
+      "checkedAt": "2026-12-24T09:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Flat Rock NC"
+          "title": "Care.com: house cleaning Flat Rock"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Flat Rock NC"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Flat Rock NC"
+          "title": "Care.com: housekeeping Flat Rock"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Flat Rock NC"
+          "title": "Care.com housekeepers Flat Rock"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Care.com: housekeeping services Flat Rock NC"
-        },
-        {
-          "pos": 6,
-          "domain": "care.com",
-          "title": "Care.com: house cleaning East Flat Rock NC"
-        },
-        {
-          "pos": 7,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Flat Rock NC"
-        },
-        {
-          "pos": 8,
-          "domain": "angi.com",
-          "title": "Angi: cleaning Flat Rock NC"
-        },
-        {
-          "pos": 9,
           "domain": "homeadvisor.com",
-          "title": "HeyMaid (HomeAdvisor)"
-        },
-        {
-          "pos": 10,
-          "domain": "bbb.org",
-          "title": "BBB: house cleaning Fletcher NC"
+          "title": "HeyMaid"
         }
       ],
       "competitors": [
         {
-          "pos": 9,
+          "pos": null,
           "domain": "homeadvisor.com",
-          "name": "HeyMaid (Tryon, Flat Rock, Hendersonville)"
+          "name": "HeyMaid (atende Tryon, Flat Rock e Hendersonville; preço fechado antes do serviço)"
         }
       ],
-      "tip": "Só diretórios no topo e quase nenhuma empresa local; destacar na página de Flat Rock preço inicial, orçamento grátis e a área atendida (Hendersonville e Tryon).",
+      "tip": "HeyMaid promete preço fechado antes do serviço; destacar orçamento grátis e preço inicial na página de Flat Rock.",
       "error": null
     },
     "williamston-sc": {
