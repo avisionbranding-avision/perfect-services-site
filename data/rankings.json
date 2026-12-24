@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:45:00Z",
+  "updatedAt": "2026-12-24T15:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -376,146 +376,111 @@
     "startex-sc": {
       "city": "Startex, SC",
       "query": "house cleaning Startex SC",
-      "checkedAt": "2026-12-23T18:35:00Z",
+      "checkedAt": "2026-12-24T15:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "house cleaning Startex SC"
+          "title": "house cleaning – Angi Startex"
         },
         {
           "pos": 2,
           "domain": "homeadvisor.com",
-          "title": "house cleaning Startex SC"
+          "title": "house cleaning Startex SC – HomeAdvisor"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Cleaning lady in Startex, SC"
+          "title": "Cleaning lady Startex SC – Care.com"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Cleaning lady in Startex, SC"
+          "title": "Cleaning lady Startex SC – Care.com"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "cleaning Startex"
+          "title": "cleaning – Angi Startex"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Housekeepers in Startex, SC"
+          "title": "Housekeepers Startex SC – Care.com"
         },
         {
           "pos": 7,
-          "domain": "care.com",
-          "title": "Cleaning lady Startex page 2"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Housekeepers Startex page 3"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Cleaning lady Startex page 3"
-        },
-        {
-          "pos": 10,
           "domain": "bbb.org",
-          "title": "Janitor Startex (BBB)"
+          "title": "Janitor in Startex – BBB"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios aparecem para Startex e nenhuma empresa de limpeza local foi confirmada; a página de Startex pode ganhar com texto sobre a proximidade com Greer, FAQ e chamada para orçamento grátis.",
+      "tip": "Cidade pequena sem empresa local no topo; destacar na página de Startex a proximidade com Greer (atendimento rápido) e as avaliações 5 estrelas do Google.",
       "error": null
     },
     "reidville-sc": {
       "city": "Reidville, SC",
       "query": "house cleaning Reidville SC",
-      "checkedAt": "2026-12-23T18:35:00Z",
+      "checkedAt": "2026-12-24T15:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "house cleaning Reidville SC"
+          "title": "house cleaning – Angi Reidville"
         },
         {
           "pos": 2,
           "domain": "homeadvisor.com",
-          "title": "house cleaning Reidville SC"
+          "title": "house cleaning Reidville SC – HomeAdvisor"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "Dryer Vent Clean Reidville"
+          "title": "Dryer Vent Clean – HomeAdvisor Reidville"
         },
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "Powerwashing Reidville"
+          "title": "Powerwashing Reidville – HomeAdvisor"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "Post Construction Clean up Reidville"
+          "title": "Post Construction Clean up – HomeAdvisor"
         },
         {
           "pos": 6,
           "domain": "merrymaids.com",
-          "title": "Merry Maids of Spartanburg area"
+          "title": "Merry Maids of Spartanburg Area"
         },
         {
           "pos": 7,
           "domain": "instaservice.com",
-          "title": "Bedroom Cleaning in Reidville, South Carolina"
+          "title": "Bedroom Cleaning in Reidville – InstaService"
         },
         {
           "pos": 8,
-          "domain": "merrymaids.com",
-          "title": "Merry Maids maid service"
-        },
-        {
-          "pos": 9,
           "domain": "angi.com",
-          "title": "A Little House Cleaning Service"
-        },
-        {
-          "pos": 10,
-          "domain": "maidpro.com",
-          "title": "MaidPro Greer, SC"
+          "title": "A Little House Cleaning Service – Angi"
         }
       ],
       "competitors": [
         {
           "pos": 6,
           "domain": "merrymaids.com",
-          "name": "Merry Maids"
+          "name": "Merry Maids of Spartanburg Area"
         },
         {
           "pos": 7,
           "domain": "instaservice.com",
-          "name": "InstaService"
-        },
-        {
-          "pos": 8,
-          "domain": "merrymaids.com",
-          "name": "Merry Maids"
-        },
-        {
-          "pos": 10,
-          "domain": "maidpro.com",
-          "name": "MaidPro"
+          "name": "Bedroom Cleaning in Reidville – InstaService"
         }
       ],
-      "tip": "Franquias (Merry Maids, MaidPro) aparecem junto com diretórios; destacar na página de Reidville o atendimento local brasileiro, orçamento grátis em casa e avaliações reais do Google para se diferenciar.",
+      "tip": "Merry Maids e MaidPro (franquias) aparecem com recorrência semanal/quinzenal; na página de Reidville, destacar planos recorrentes, avaliações do Google e o atendimento familiar local.",
       "error": null
     },
     "five-forks-sc": {
@@ -589,34 +554,34 @@
     "inman-sc": {
       "city": "Inman, SC",
       "query": "house cleaning Inman SC",
-      "checkedAt": "2026-12-23T18:35:00Z",
+      "checkedAt": "2026-12-24T15:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House Cleaning in Inman, SC | Care.com"
+          "title": "House Cleaning in Inman, SC – Care.com"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Williams Family Solutions LLC"
+          "title": "Williams Family Solutions LLC – Angi"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "house cleaning Inman SC"
+          "title": "house cleaning – Angi Inman"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Housekeeping in Inman, SC"
+          "title": "Housekeeping Inman SC – Care.com"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "cleaning Inman SC"
+          "title": "cleaning – Angi Inman"
         },
         {
           "pos": 6,
@@ -626,110 +591,85 @@
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Housekeepers in Inman, SC"
+          "title": "Housekeepers Inman SC – Care.com"
         },
         {
           "pos": 8,
-          "domain": "care.com",
-          "title": "Housekeeping Inman page 3"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Cleaning lady Inman page 3"
-        },
-        {
-          "pos": 10,
           "domain": "bbb.org",
-          "title": "Maid service Inman (BBB)"
+          "title": "Maid service in Inman – BBB"
         }
       ],
       "competitors": [
         {
           "pos": 6,
           "domain": "maidpro.com",
-          "name": "MaidPro"
-        },
-        {
-          "pos": 2,
-          "domain": "angi.com",
-          "name": "Williams Family Solutions LLC"
+          "name": "MaidPro Inman, SC"
         }
       ],
-      "tip": "MaidPro Inman mostra nota 4,8 com 161 avaliações no resultado; mostrar a nota do Google e avaliações reais na página de Inman e ter perfil no BBB/Angi ajuda a competir.",
+      "tip": "A MaidPro mostra nota 4,8 com 161 avaliações no snippet; na página de Inman, exibir a nota 5,0 do Google e avaliações reais para competir.",
       "error": null
     },
     "greenville-sc": {
       "city": "Greenville, SC",
       "query": "house cleaning Greenville SC",
-      "checkedAt": "2026-12-23T18:35:00Z",
+      "checkedAt": "2026-12-24T15:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "homeadvisor.com",
-          "title": "Serving Greenville, SC and surrounding areas"
+          "title": "House cleaning Greenville SC – HomeAdvisor"
         },
         {
           "pos": 2,
           "domain": "thumbtack.com",
-          "title": "Check out 12 house cleaners in your area"
+          "title": "Check out 12 house cleaners in your area – Thumbtack"
         },
         {
           "pos": 3,
           "domain": "thecleaningauthority.com",
-          "title": "house cleaning (East Greenville)"
+          "title": "The Cleaning Authority – East Greenville"
         },
         {
           "pos": 4,
           "domain": "bbb.org",
-          "title": "House Cleaning Greenville (BBB)"
+          "title": "House Cleaning in Greenville – BBB"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "house cleaning Greenville"
+          "title": "house cleaning – Angi Greenville"
         },
         {
           "pos": 6,
           "domain": "thumbtack.com",
-          "title": "Check out 15 house cleaners in your area"
+          "title": "Check out 15 house cleaners – Thumbtack"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "House Cleaning in Greenville, SC | Care.com"
+          "title": "House Cleaning in Greenville SC – Care.com"
         },
         {
           "pos": 8,
           "domain": "maidpro.com",
           "title": "MaidPro Greer, SC"
-        },
-        {
-          "pos": 9,
-          "domain": "angi.com",
-          "title": "A Little House Cleaning Service"
-        },
-        {
-          "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "House Cleaning Greenville SC"
         }
       ],
       "competitors": [
         {
           "pos": 3,
           "domain": "thecleaningauthority.com",
-          "name": "The Cleaning Authority"
+          "name": "The Cleaning Authority – East Greenville"
         },
         {
           "pos": 8,
           "domain": "maidpro.com",
-          "name": "MaidPro"
+          "name": "MaidPro Greer, SC"
         }
       ],
-      "tip": "Os primeiros são diretórios e franquias (The Cleaning Authority, MaidPro, Merry Maids) com planos semanais e quinzenais; a página de Greenville deve mostrar planos recorrentes, nota do Google e FAQ de preço.",
+      "tip": "Franquias (The Cleaning Authority, MaidPro, Merry Maids) oferecem planos semanais/quinzenais e estimativa grátis; na página de Greenville, destacar plano recorrente, estimativa grátis e avaliações do Google.",
       "error": null
     },
     "mauldin-sc": {
@@ -2025,29 +1965,29 @@
     "saluda-nc": {
       "city": "Saluda, NC",
       "query": "house cleaning Saluda NC",
-      "checkedAt": "2026-12-23T18:35:00Z",
+      "checkedAt": "2026-12-24T15:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House Cleaning in Saluda, NC | Care.com"
+          "title": "House Cleaning in Saluda, NC – Care.com"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "house cleaning Saluda NC"
+          "title": "house cleaning – Angi Saluda NC"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Housekeeping in Saluda, NC"
+          "title": "Housekeeping Saluda NC – Care.com"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Housekeepers in Saluda, NC"
+          "title": "Housekeepers Saluda NC – Care.com"
         },
         {
           "pos": 5,
@@ -2057,37 +1997,17 @@
         {
           "pos": 6,
           "domain": "homeadvisor.com",
-          "title": "house cleaning Saluda NC"
-        },
-        {
-          "pos": 7,
-          "domain": "angi.com",
-          "title": "Compare Quotes House Cleaning (Mill Spring)"
-        },
-        {
-          "pos": 8,
-          "domain": "care.com",
-          "title": "Cleaning lady in Saluda, NC"
-        },
-        {
-          "pos": 9,
-          "domain": "homeadvisor.com",
-          "title": "House Cleaning Saluda NC"
-        },
-        {
-          "pos": 10,
-          "domain": "care.com",
-          "title": "Cleaning lady Saluda page 0"
+          "title": "house cleaning Saluda NC – HomeAdvisor"
         }
       ],
       "competitors": [
         {
           "pos": 5,
           "domain": "maidpro.com",
-          "name": "MaidPro"
+          "name": "MaidPro Saluda, NC"
         }
       ],
-      "tip": "MaidPro (Hendersonville) aparece como franquia atendendo Saluda; a página de Saluda pode destacar que atendemos a região, com orçamento grátis, FAQ e avaliações do Google.",
+      "tip": "Saluda fica na Carolina do Norte, fora do núcleo; deixar claro na página que atendemos a região da fronteira, com telefone e estimativa grátis.",
       "error": null
     },
     "columbus-nc": {
@@ -2645,7 +2565,7 @@
     "pickens-sc": {
       "city": "Pickens, SC",
       "query": "house cleaning Pickens SC",
-      "checkedAt": "2026-12-23T15:35:00Z",
+      "checkedAt": "2026-12-24T15:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2690,14 +2610,8 @@
           "title": "House cleaning Pickens SC – HomeAdvisor"
         }
       ],
-      "competitors": [
-        {
-          "pos": 4,
-          "domain": "thumbtack.com",
-          "name": "Southern Cleaning Services Upstate LLC"
-        }
-      ],
-      "tip": "Só diretórios dominam; Pickens ainda tem poucas empresas locais. Reforçar a página de Pickens com mapa da área atendida, preço inicial e avaliações do Google para disputar o topo.",
+      "competitors": [],
+      "tip": "Só diretórios dominam e as faixas de preço por hora aparecem nos resultados; na página de Pickens, mostrar preço inicial, mapa da área atendida e avaliações do Google.",
       "error": null
     },
     "liberty-sc": {
