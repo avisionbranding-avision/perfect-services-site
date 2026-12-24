@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:40:00Z",
+  "updatedAt": "2026-12-24T06:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -1055,14 +1055,14 @@
     "simpsonville-sc": {
       "city": "Simpsonville, SC",
       "query": "house cleaning Simpsonville SC",
-      "checkedAt": "2026-12-23T09:45:00Z",
+      "checkedAt": "2026-12-24T06:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Simpsonville"
+          "title": "House cleaning Simpsonville SC"
         },
         {
           "pos": 2,
@@ -1071,33 +1071,33 @@
         },
         {
           "pos": 3,
-          "domain": "match.angi.com",
+          "domain": "angi.com",
           "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Simpsonville"
+          "title": "Housekeeping Simpsonville SC"
         },
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "BBB: Cleaning Services Simpsonville"
+          "title": "Cleaning Services in Simpsonville"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Simpsonville"
+          "title": "Housekeepers Simpsonville SC"
         },
         {
           "pos": 7,
-          "domain": "match.angi.com",
-          "title": "Angi: Cleaning Services Simpsonville"
+          "domain": "angi.com",
+          "title": "Maid Service Simpsonville"
         },
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: One-Time Cleaning"
+          "title": "One-Time Cleaning Services"
         },
         {
           "pos": 9,
@@ -1107,7 +1107,7 @@
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Simpsonville"
+          "title": "Cleaning lady Simpsonville SC"
         }
       ],
       "competitors": [
@@ -1115,9 +1115,14 @@
           "pos": 2,
           "domain": "maidpro.com",
           "name": "MaidPro Simpsonville"
+        },
+        {
+          "pos": 9,
+          "domain": "thumbtack.com",
+          "name": "Purely Cleaning Solutions"
         }
       ],
-      "tip": "A única empresa com site próprio no topo é a franquia MaidPro (2º); mostrar na página de Simpsonville preço inicial, avaliações do Google e orçamento grátis, que a franquia não destaca nos resultados.",
+      "tip": "Só a franquia MaidPro tem site próprio no topo; o resto são diretórios. Destacar na página de Simpsonville a visita grátis em casa e as avaliações do Google para competir com a franquia.",
       "error": null
     },
     "berea-sc": {
@@ -1524,14 +1529,14 @@
     "landrum-sc": {
       "city": "Landrum, SC",
       "query": "house cleaning Landrum SC",
-      "checkedAt": "2026-12-23T09:45:00Z",
+      "checkedAt": "2026-12-24T06:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Landrum"
+          "title": "House cleaning Landrum SC"
         },
         {
           "pos": 2,
@@ -1541,17 +1546,17 @@
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Find Trusted Housekeeping Providers in Landrum, SC"
+          "title": "Housekeeping Landrum SC"
         },
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Landrum"
+          "title": "House cleaning Landrum SC"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Landrum"
+          "title": "Housekeepers Landrum SC"
         },
         {
           "pos": 6,
@@ -1561,26 +1566,26 @@
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Landrum"
+          "title": "Cleaning lady Landrum SC"
         },
         {
           "pos": 8,
-          "domain": "match.angi.com",
-          "title": "Compare Quotes from House Cleaning Services"
+          "domain": "angi.com",
+          "title": "Compare Quotes House Cleaning Services"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Landrum"
+          "title": "Housekeepers Landrum SC page"
         },
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Landrum"
+          "title": "Housekeepers Landrum SC page 3"
         }
       ],
       "competitors": [],
-      "tip": "Landrum só mostra diretórios (Care.com, Angi, HomeAdvisor); página de Landrum com preço inicial, nota do Google e FAQ pode alcançar o topo sem concorrente local.",
+      "tip": "Só diretórios aparecem para Landrum; uma página forte com serviços, área atendida e avaliações tem pouca concorrência direta.",
       "error": null
     },
     "spartanburg-sc": {
@@ -1659,29 +1664,29 @@
     "fountain-inn-sc": {
       "city": "Fountain Inn, SC",
       "query": "house cleaning Fountain Inn SC",
-      "checkedAt": "2026-12-23T09:45:00Z",
+      "checkedAt": "2026-12-24T06:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Fountain Inn"
+          "title": "House cleaning Fountain Inn SC"
         },
         {
           "pos": 2,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning Fountain Inn"
+          "title": "House Cleaning in Fountain Inn"
         },
         {
           "pos": 3,
-          "domain": "match.angi.com",
+          "domain": "angi.com",
           "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 4,
-          "domain": "match.angi.com",
-          "title": "Compare Quotes from Cleaning Services"
+          "domain": "angi.com",
+          "title": "Maid Service Fountain Inn"
         },
         {
           "pos": 5,
@@ -1691,31 +1696,31 @@
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB: Cleaning Services Fountain Inn"
+          "title": "Cleaning Services in Fountain Inn"
         },
         {
           "pos": 7,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Fountain Inn"
+          "title": "House cleaning Fountain Inn SC"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Fountain Inn"
+          "title": "Housekeepers Fountain Inn SC"
         },
         {
           "pos": 9,
-          "domain": "homeadvisor.com",
-          "title": "House Cleaning"
+          "domain": "angi.com",
+          "title": "Cleaning Fountain Inn"
         },
         {
           "pos": 10,
-          "domain": "angi.com",
-          "title": "Angi: cleaning Fountain Inn"
+          "domain": "care.com",
+          "title": "Cleaning lady Fountain Inn SC"
         }
       ],
       "competitors": [],
-      "tip": "Fountain Inn só tem diretórios no topo (Care.com, BBB, Angi); destacar na página de Fountain Inn preço inicial e a proximidade com Greer e Simpsonville.",
+      "tip": "Domínio de diretórios e BBB; reforçar a página de Fountain Inn com perguntas frequentes e perfil no BBB (ainda pendente) ajuda a entrar na lista.",
       "error": null
     },
     "woodruff-sc": {
@@ -1773,7 +1778,7 @@
     "powdersville-sc": {
       "city": "Powdersville, SC",
       "query": "house cleaning Powdersville SC",
-      "checkedAt": "2026-12-23T09:45:00Z",
+      "checkedAt": "2026-12-24T06:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1785,12 +1790,12 @@
         {
           "pos": 2,
           "domain": "manta.com",
-          "title": "Cleaning Services (SNP 365 Cleaners)"
+          "title": "SNP 365 Cleaners"
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "BBB: house cleaning Easley"
+          "title": "House cleaning Easley"
         },
         {
           "pos": 4,
@@ -1805,7 +1810,7 @@
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning Pelzer"
+          "title": "House Cleaning Pelzer"
         },
         {
           "pos": 7,
@@ -1820,12 +1825,12 @@
         {
           "pos": 9,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning Clemson"
+          "title": "House Cleaning Clemson"
         },
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "BBB: House Cleaning Pickens"
+          "title": "House Cleaning Pickens"
         }
       ],
       "competitors": [
@@ -1833,14 +1838,9 @@
           "pos": 1,
           "domain": "thumbtack.com",
           "name": "Cris House Cleaning"
-        },
-        {
-          "pos": 2,
-          "domain": "manta.com",
-          "name": "SNP 365 Cleaners"
         }
       ],
-      "tip": "Resultados fracos e genéricos para Powdersville (perfis do Thumbtack e BBB de outras cidades); uma página de Powdersville com título e texto específicos da cidade tem boa chance de aparecer.",
+      "tip": "Poucos resultados específicos de Powdersville; uma página com a cidade no título e menção a Anderson County pode preencher a lacuna.",
       "error": null
     },
     "tryon-nc": {
@@ -1898,18 +1898,18 @@
     "piedmont-sc": {
       "city": "Piedmont, SC",
       "query": "house cleaning Piedmont SC",
-      "checkedAt": "2026-12-23T09:45:00Z",
+      "checkedAt": "2026-12-24T06:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Piedmont"
+          "title": "House cleaning Piedmont SC"
         },
         {
           "pos": 2,
-          "domain": "match.angi.com",
+          "domain": "angi.com",
           "title": "Compare Quotes from House Cleaning Services"
         },
         {
@@ -1920,27 +1920,27 @@
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Piedmont"
+          "title": "House cleaning Piedmont SC"
         },
         {
           "pos": 5,
-          "domain": "match.angi.com",
-          "title": "Compare Quotes from Cleaning Services"
+          "domain": "angi.com",
+          "title": "Maid Service Piedmont"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Piedmont"
+          "title": "Housekeeping Piedmont SC"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com: cleaning lady Piedmont"
+          "title": "Cleaning lady Piedmont SC"
         },
         {
           "pos": 8,
           "domain": "angi.com",
-          "title": "Angi: cleaning Piedmont"
+          "title": "Cleaning Piedmont"
         },
         {
           "pos": 9,
@@ -1954,7 +1954,7 @@
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios (Care.com, Angi, HomeAdvisor) no topo de Piedmont; a página de Piedmont deve mostrar preço inicial, nota do Google e FAQ, e deixar claro que é Piedmont, SC (há resultados de Piedmont, NC).",
+      "tip": "Só diretórios no topo; mostrar serviços, preço de referência e avaliações na página de Piedmont é o caminho para competir.",
       "error": null
     },
     "pauline-sc": {
@@ -2376,7 +2376,7 @@
     "cowpens-sc": {
       "city": "Cowpens, SC",
       "query": "house cleaning Cowpens SC",
-      "checkedAt": "2026-12-23T06:35:00Z",
+      "checkedAt": "2026-12-24T06:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2407,43 +2407,32 @@
         },
         {
           "pos": 6,
-          "domain": "angi.com",
-          "title": "No Prints Professional Cleaning Service"
+          "domain": "care.com",
+          "title": "Housekeeping services Cowpens SC"
         },
         {
           "pos": 7,
+          "domain": "care.com",
+          "title": "Move-out cleaning Cowpens SC"
+        },
+        {
+          "pos": 8,
+          "domain": "angi.com",
+          "title": "No-Prints Professional Cleaning Service"
+        },
+        {
+          "pos": 9,
           "domain": "bbb.org",
           "title": "Home Maintenance in Cowpens"
         },
         {
-          "pos": 8,
-          "domain": "instaservice.com",
-          "title": "house cleaning 3 bed 2 bath"
-        },
-        {
-          "pos": 9,
-          "domain": "care.com",
-          "title": "Move-out cleaning Cowpens"
-        },
-        {
           "pos": 10,
-          "domain": "homeadvisor.com",
-          "title": "Cleaning one time service"
+          "domain": "instaservice.com",
+          "title": "House cleaning 3 bed 2 bath"
         }
       ],
-      "competitors": [
-        {
-          "pos": 1,
-          "domain": "angi.com",
-          "name": "First Class Cleaners LLC"
-        },
-        {
-          "pos": 2,
-          "domain": "angi.com",
-          "name": "No-Prints Cleaning Service"
-        }
-      ],
-      "tip": "Só diretórios aparecem no topo; criar texto local na página de Cowpens com faixa de preço e perguntas frequentes para competir.",
+      "competitors": [],
+      "tip": "Os resultados são só diretórios (Angi, Care.com, BBB); nenhuma empresa local com site próprio aparece. Página de Cowpens com preço de referência e avaliações do Google pode ocupar essa vaga.",
       "error": null
     },
     "chesnee-sc": {
