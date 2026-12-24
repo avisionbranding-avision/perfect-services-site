@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T00:40:00Z",
+  "checkedAt": "2026-12-24T03:40:00Z",
   "overall": "ok",
   "checks": [
     {
@@ -18,7 +18,7 @@
       "id": "posts_json",
       "label": "Artigos",
       "status": "ok",
-      "detail": "664 artigos válidos (mais 10 antigos)"
+      "detail": "668 artigos válidos (mais 10 antigos)"
     },
     {
       "id": "daily_run",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-24T03:40:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-24T00:40:00Z",
       "overall": "ok",
@@ -369,11 +374,6 @@
     },
     {
       "at": "2026-12-16T18:40:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-12-16T15:40:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
     }

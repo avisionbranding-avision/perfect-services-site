@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:40:00Z",
+  "updatedAt": "2026-12-24T03:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -358,79 +358,69 @@
     "wellford-sc": {
       "city": "Wellford, SC",
       "query": "house cleaning Wellford SC",
-      "checkedAt": "2026-12-23T06:35:00Z",
+      "checkedAt": "2026-12-24T03:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "house cleaning"
+          "title": "Angi: house cleaning Wellford SC"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "House cleaning Wellford SC"
+          "title": "Care.com: house cleaning Wellford SC"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Cleaning in Wellford"
+          "title": "Angi: cleaning Wellford SC"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Housekeeping Wellford SC"
+          "title": "Care.com: housekeeping Wellford SC"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "house cleaning Wellford SC"
+          "title": "HomeAdvisor: house cleaning Wellford SC"
         },
         {
           "pos": 6,
           "domain": "homeadvisor.com",
-          "title": "Range Hood Clean"
+          "title": "HomeAdvisor: range hood clean Wellford"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Cleaning lady Wellford SC"
+          "title": "Care.com: cleaning lady Wellford SC"
         },
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "Cleaning one time service"
+          "title": "HomeAdvisor: cleaning one time service"
         },
         {
           "pos": 9,
           "domain": "homeadvisor.com",
-          "title": "Cleaning Maid Services Wellford"
+          "title": "HomeAdvisor: cleaning maid services Wellford"
         },
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "Disinfecting Services"
+          "title": "BBB: disinfecting services Wellford"
         }
       ],
       "competitors": [
         {
-          "pos": 1,
-          "domain": "angi.com",
-          "name": "A Little House Cleaning Services LLC"
-        },
-        {
-          "pos": 2,
+          "pos": 5,
           "domain": "homeadvisor.com",
           "name": "Upstate SK Cleaning Service, Inc."
-        },
-        {
-          "pos": 3,
-          "domain": "homeadvisor.com",
-          "name": "Top Notch Cleaning Solutions"
         }
       ],
-      "tip": "Concorrentes mostram nota e quantidade de avaliações nos diretórios; destacar nota 5,0 do Google e avaliações na página de Wellford.",
+      "tip": "Só diretórios aparecem, sem site de empresa local; uma página de Wellford com nota do Google, preço inicial e orçamento grátis pode ocupar esse espaço.",
       "error": null
     },
     "startex-sc": {
@@ -1274,7 +1264,7 @@
     "gantt-sc": {
       "city": "Gantt, SC",
       "query": "house cleaning Gantt SC",
-      "checkedAt": "2026-12-23T06:35:00Z",
+      "checkedAt": "2026-12-24T03:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -1286,27 +1276,27 @@
         {
           "pos": 2,
           "domain": "thumbtack.com",
-          "title": "Canton Cleaning Company"
+          "title": "Thumbtack: cleaning company (Mount Pleasant)"
         },
         {
           "pos": 3,
           "domain": "thumbtack.com",
-          "title": "Sc cleaning services"
+          "title": "Thumbtack: SC cleaning services"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "South Carolina Housekeeping Services"
+          "title": "Care.com: housekeeping services SC"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "house cleaning Gaston"
+          "title": "Angi: house cleaning Gaston SC"
         },
         {
           "pos": 6,
           "domain": "thumbtack.com",
-          "title": "NJSC Services"
+          "title": "Thumbtack: NJSC Services"
         },
         {
           "pos": 7,
@@ -1316,241 +1306,219 @@
         {
           "pos": 8,
           "domain": "thumbtack.com",
-          "title": "SC Preferred Cleaners"
+          "title": "Thumbtack: SC Preferred Cleaners"
         },
         {
           "pos": 9,
           "domain": "angi.com",
-          "title": "house cleaning Gresham"
+          "title": "Angi: house cleaning Gresham SC"
         },
         {
           "pos": 10,
           "domain": "angi.com",
-          "title": "cleaning Gable"
+          "title": "Angi: cleaning Gable SC"
         }
       ],
-      "competitors": [
-        {
-          "pos": 1,
-          "domain": "thebuildermarket.com",
-          "name": "Castle Keepers of Greenville"
-        }
-      ],
-      "tip": "Poucos resultados são realmente de Gantt; há espaço para ranquear com uma página de Gantt clara, com bairros, serviços e pedido de orçamento.",
+      "competitors": [],
+      "tip": "Não há resultado específico de Gantt, só cidades vizinhas; uma página de Gantt bem localizada (bairros, tempo de deslocamento a partir de Greer, orçamento grátis) tem pouca concorrência direta.",
       "error": null
     },
     "roebuck-sc": {
       "city": "Roebuck, SC",
       "query": "house cleaning Roebuck SC",
-      "checkedAt": "2026-12-23T06:35:00Z",
+      "checkedAt": "2026-12-24T03:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House cleaning Roebuck SC"
+          "title": "Care.com: house cleaning Roebuck SC"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Compare Quotes from House Cleaning Services"
+          "title": "Angi: compare quotes cleaning maid services Roebuck"
         },
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "house cleaning"
+          "title": "Angi: house cleaning Roebuck SC"
         },
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "house cleaning Roebuck SC"
+          "title": "HomeAdvisor: house cleaning Roebuck SC"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Cleaning lady Roebuck SC"
+          "title": "Care.com: cleaning lady Roebuck SC"
         },
         {
           "pos": 6,
           "domain": "angi.com",
-          "title": "cleaning Roebuck"
+          "title": "Angi: cleaning Roebuck SC"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Cleaning lady Roebuck page 2"
+          "title": "Care.com: cleaning lady Roebuck (página 2)"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Move-out cleaning Roebuck"
+          "title": "Care.com: move out cleaning Roebuck"
         },
         {
           "pos": 9,
           "domain": "bbb.org",
-          "title": "Janitor in Roebuck"
+          "title": "BBB: janitor Roebuck"
         },
         {
           "pos": 10,
           "domain": "homeadvisor.com",
-          "title": "Window Cleaning"
+          "title": "HomeAdvisor: window cleaning Roebuck"
         }
       ],
       "competitors": [
         {
-          "pos": 1,
+          "pos": 3,
           "domain": "angi.com",
           "name": "First Class Cleaners LLC"
         }
       ],
-      "tip": "Diretórios dominam; reforçar na página de Roebuck a cobertura por Spartanburg e serviços como limpeza de mudança e profunda.",
+      "tip": "Só diretórios; destacar na página de Roebuck a proximidade com Greer, o orçamento grátis e avaliações reais para se diferenciar dos perfis genéricos.",
       "error": null
     },
     "boiling-springs-sc": {
       "city": "Boiling Springs, SC",
       "query": "house cleaning Boiling Springs SC",
-      "checkedAt": "2026-12-23T06:35:00Z",
+      "checkedAt": "2026-12-24T03:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "House cleaning Boiling Springs SC"
+          "title": "Care.com: house cleaning Boiling Springs SC"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Housekeeping Boiling Springs SC page 2"
+          "title": "Care.com: housekeeping Boiling Springs (página 2)"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Housekeeping Boiling Springs SC"
+          "title": "Care.com: housekeeping Boiling Springs SC"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Cleaning lady Boiling Springs SC"
+          "title": "Care.com: cleaning lady Boiling Springs SC"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Housekeeping page 3"
+          "title": "Care.com: housekeeping Boiling Springs (página 3)"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Housekeepers Boiling Springs SC"
+          "title": "Care.com: housekeepers Boiling Springs SC"
         },
         {
           "pos": 7,
           "domain": "thumbtack.com",
-          "title": "Carolina Cleaning & Staging Service"
+          "title": "Thumbtack: Carolina Cleaning & Staging Service"
         },
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "Range Hood Clean"
+          "title": "HomeAdvisor: range hood clean Boiling Springs"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Cost of house cleaning Boiling Springs SC"
+          "title": "Care.com: custo de limpeza Boiling Springs"
         },
         {
           "pos": 10,
           "domain": "homeadvisor.com",
-          "title": "Cleaning one time service"
+          "title": "HomeAdvisor: cleaning one time service"
         }
       ],
       "competitors": [
         {
-          "pos": 1,
+          "pos": 7,
           "domain": "thumbtack.com",
           "name": "Carolina Cleaning & Staging Service"
-        },
-        {
-          "pos": 2,
-          "domain": "homeadvisor.com",
-          "name": "Upstate SK Cleaning Service, Inc."
-        },
-        {
-          "pos": 3,
-          "domain": "thumbtack.com",
-          "name": "Tidy Cleaning"
         }
       ],
-      "tip": "Resultados mostram preço médio por hora e avaliações; incluir na página de Boiling Springs uma faixa de preço por serviço e perguntas frequentes.",
+      "tip": "Care.com domina; mostrar na página de Boiling Springs um preço inicial e a faixa de custo ajuda a competir com a página de custo do Care.com.",
       "error": null
     },
     "marietta-sc": {
       "city": "Marietta, SC",
       "query": "house cleaning Marietta SC",
-      "checkedAt": "2026-12-23T06:35:00Z",
+      "checkedAt": "2026-12-24T03:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "house cleaning"
+          "title": "Angi: house cleaning Marietta SC"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "House cleaning Marietta SC"
+          "title": "Care.com: house cleaning Marietta SC"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "house cleaning Marietta SC"
+          "title": "HomeAdvisor: house cleaning Marietta SC"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Housekeeping Marietta SC page 2"
+          "title": "Care.com: housekeeping Marietta (página 2)"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Housekeeping Marietta SC"
+          "title": "Care.com: housekeeping Marietta SC"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Cleaning lady Marietta SC"
+          "title": "Care.com: cleaning lady Marietta SC"
         },
         {
           "pos": 7,
           "domain": "angi.com",
-          "title": "cleaning Marietta"
+          "title": "Angi: cleaning Marietta SC"
         },
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "Range Hood Clean"
+          "title": "HomeAdvisor: range hood clean Marietta"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Cleaning lady page 2"
+          "title": "Care.com: cleaning lady Marietta (página 2)"
         },
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Move-out cleaning Marietta"
+          "title": "Care.com: move out cleaning Marietta"
         }
       ],
-      "competitors": [
-        {
-          "pos": 1,
-          "domain": "homeadvisor.com",
-          "name": "Voda Cleaning & Restoration of Greenville"
-        }
-      ],
-      "tip": "Parte dos resultados é de Marietta, GA; deixar claro 'Marietta, SC' (perto de Travelers Rest e Slater) no título e no texto da página.",
+      "competitors": [],
+      "tip": "Os resultados misturam Marietta SC com Marietta GA; deixar claro 'Marietta, SC' no título e no texto da página, junto com a distância de Greer e o orçamento grátis.",
       "error": null
     },
     "landrum-sc": {
@@ -2866,84 +2834,74 @@
     "hendersonville-nc": {
       "city": "Hendersonville, NC",
       "query": "house cleaning Hendersonville NC",
-      "checkedAt": "2026-12-23T03:40:00Z",
+      "checkedAt": "2026-12-24T03:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "angi.com",
-          "title": "10 Best House cleaners in Hendersonville, NC - Dec 2026 (Verified Reviews)"
+          "domain": "care.com",
+          "title": "Care.com: house cleaning Hendersonville NC"
         },
         {
           "pos": 2,
-          "domain": "walmart.com",
-          "title": "Walmart House Cleaning Services in Hendersonville, NC"
+          "domain": "angi.com",
+          "title": "Angi: compare quotes maid service Hendersonville"
         },
         {
           "pos": 3,
-          "domain": "mollymaid.com",
-          "title": "House Cleaning Services in Hendersonville, NC"
+          "domain": "care.com",
+          "title": "Care.com: cleaning lady Hendersonville"
         },
         {
           "pos": 4,
-          "domain": "homeyou.com",
-          "title": "House Cleaning in Hendersonville, NC - Costs 06 / 2026"
+          "domain": "bbb.org",
+          "title": "BBB: house cleaning Hendersonville"
         },
         {
           "pos": 5,
-          "domain": "yelp.com",
-          "title": "TOP 10 BEST House Cleaning Services in Hendersonville, NC"
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: house cleaning Hendersonville"
         },
         {
           "pos": 6,
-          "domain": "orchidscleaningservice.com",
-          "title": "House and Office Cleaning in Hendersonville, NC"
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: house cleaning Hendersonville (lista)"
         },
         {
           "pos": 7,
-          "domain": "iwantamaid.com",
-          "title": "I Want A Maid"
+          "domain": "merrymaids.com",
+          "title": "Merry Maids Asheville/Hendersonville"
         },
         {
           "pos": 8,
-          "domain": "theorganicmaids.com",
-          "title": "House Cleaning in Hendersonville, NC - The Organic Maids"
+          "domain": "homeadvisor.com",
+          "title": "HomeAdvisor: cleaning one time service"
         },
         {
           "pos": 9,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Hendersonville, NC"
+          "domain": "angi.com",
+          "title": "Angi: cleaning companies Hendersonville"
+        },
+        {
+          "pos": 10,
+          "domain": "angi.com",
+          "title": "Angi: G&A Cleaning Solutions, LLC"
         }
       ],
       "competitors": [
         {
-          "pos": 3,
-          "domain": "mollymaid.com",
-          "name": "Molly Maid"
-        },
-        {
-          "pos": 6,
-          "domain": "orchidscleaningservice.com",
-          "name": "Orchids Cleaning Service"
-        },
-        {
           "pos": 7,
-          "domain": "iwantamaid.com",
-          "name": "I Want A Maid"
+          "domain": "merrymaids.com",
+          "name": "Merry Maids"
         },
         {
-          "pos": 8,
-          "domain": "theorganicmaids.com",
-          "name": "The Organic Maids"
-        },
-        {
-          "pos": 9,
-          "domain": "homeglowcleaningservices.com",
-          "name": "Home Glow Cleaning Services"
+          "pos": 10,
+          "domain": "angi.com",
+          "name": "G&A Cleaning Solutions, LLC"
         }
       ],
-      "tip": "Concorrentes mostram preço inicial e garantias na página (Home Glow lista valores por visita). Colocar na página de Hendersonville uma faixa de preço e o que a visita inclui, e deixar claro que atendemos NC a partir de Greer.",
+      "tip": "Só diretórios e a franquia Merry Maids aparecem; uma página de Hendersonville com serviços, orçamento grátis e avaliações reais pode entrar entre os resultados de empresas locais.",
       "error": null
     }
   }
