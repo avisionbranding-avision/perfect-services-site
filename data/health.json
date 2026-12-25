@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T21:45:00Z",
+  "checkedAt": "2026-12-25T00:45:00Z",
   "overall": "ok",
   "checks": [
     {
@@ -18,19 +18,19 @@
       "id": "posts_json",
       "label": "Artigos",
       "status": "ok",
-      "detail": "668 artigos válidos (mais 10 antigos)"
+      "detail": "670 artigos válidos (mais 10 antigos)"
     },
     {
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Rotina de hoje (24/12) publicou às 10:02 UTC"
+      "detail": "Rotina de 24/12 publicou às 10:02 UTC; a de hoje roda às 10:00 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "2 artigos de hoje (meta: 2)"
+      "detail": "Antes da rotina de hoje; 2 artigos de ontem (meta: 2)"
     },
     {
       "id": "gbp_posts",
@@ -66,17 +66,22 @@
       "id": "gtm",
       "label": "Google Tag Manager",
       "status": "ok",
-      "detail": "Google Tag Manager presente na home e no artigo mais novo"
+      "detail": "GTM-WTM3FM9G presente na home e no artigo mais novo"
     },
     {
       "id": "lead_form",
       "label": "Formulário de contato",
       "status": "ok",
-      "detail": "Formulário envia para /api/lead nas páginas de cidade e serviço"
+      "detail": "Formulário envia para /api/lead no build do Cloudflare"
     }
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-25T00:45:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-24T21:45:00Z",
       "overall": "ok",
@@ -371,11 +376,6 @@
       "at": "2026-12-17T15:40:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-12-17T12:40:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo; 1 título corrigido"
     }
   ]
 }
