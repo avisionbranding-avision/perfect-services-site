@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T10:02:27.516Z",
+ "generatedAt": "2026-12-25T10:02:23.706Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 545,
+  "urls": 547,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": -135,
   "fixedPagesTotal": 531,
-  "posts": 680,
+  "posts": 682,
   "legacyPosts": 10,
-  "queueRemaining": 328,
+  "queueRemaining": 326,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -38,7 +38,7 @@
    "miles": 4,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 14
+   "posts": 15
   },
   {
    "name": "Duncan",
@@ -178,7 +178,7 @@
    "miles": 14,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 14
+   "posts": 15
   },
   {
    "name": "Berea",
@@ -452,6 +452,22 @@
   }
  ],
  "recentPosts": [
+  {
+   "title": "After-party cleaning in Simpsonville: what to do the next morning",
+   "slug": "after-party-cleaning-in-simpsonville-what-to-do-the-next-morning",
+   "url": "https://perfectservicespaintingcleaning.com/blog/after-party-cleaning-in-simpsonville-what-to-do-the-next-morning",
+   "city": "Simpsonville, SC",
+   "service": "One-time cleaning",
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Weekly vs. biweekly maid service in Taylors: which is right for you?",
+   "slug": "weekly-vs-biweekly-maid-service-in-taylors-which-is-right-for-you",
+   "url": "https://perfectservicespaintingcleaning.com/blog/weekly-vs-biweekly-maid-service-in-taylors-which-is-right-for-you",
+   "city": "Taylors, SC",
+   "service": "House cleaning",
+   "date": "2026-12-25"
+  },
   {
    "title": "Brazilian cleaners vs. a typical cleaning service in Greenville",
    "slug": "brazilian-cleaners-vs-a-typical-cleaning-service-in-greenville",
@@ -755,22 +771,6 @@
    "city": "Taylors, SC",
    "service": "One-time cleaning",
    "date": "2026-12-05"
-  },
-  {
-   "title": "Apartment cleaning checklist for Mauldin renters",
-   "slug": "apartment-cleaning-checklist-for-mauldin-renters",
-   "url": "https://perfectservicespaintingcleaning.com/blog/apartment-cleaning-checklist-for-mauldin-renters",
-   "city": "Mauldin, SC",
-   "service": "Apartment cleaning",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Deep vs. regular cleaning in Simpsonville: the difference",
-   "slug": "deep-cleaning-vs-regular-cleaning-in-simpsonville-what-is-the-difference",
-   "url": "https://perfectservicespaintingcleaning.com/blog/deep-cleaning-vs-regular-cleaning-in-simpsonville-what-is-the-difference",
-   "city": "Simpsonville, SC",
-   "service": "Deep cleaning",
-   "date": "2026-12-04"
   }
  ],
  "inspectQueue": [
@@ -1236,6 +1236,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/after-party-cleaning-in-simpsonville-what-to-do-the-next-morning",
+  "https://perfectservicespaintingcleaning.com/blog/weekly-vs-biweekly-maid-service-in-taylors-which-is-right-for-you",
   "https://perfectservicespaintingcleaning.com/blog/brazilian-cleaners-vs-a-typical-cleaning-service-in-greenville",
   "https://perfectservicespaintingcleaning.com/blog/how-cleaning-affects-your-airbnb-reviews-in-spartanburg",
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-taylors-homes",
@@ -1321,14 +1323,14 @@
  ],
  "nextTopics": [
   {
-   "title": "After-party cleaning in Simpsonville: what to do the next morning",
-   "city": "Simpsonville, SC",
-   "service": "One-Time House Cleaning"
+   "title": "How much does a deep cleaning cost in Mauldin, SC?",
+   "city": "Mauldin, SC",
+   "service": "Deep Cleaning"
   },
   {
-   "title": "Weekly vs. biweekly maid service in Taylors: which is right for you?",
-   "city": "Taylors, SC",
-   "service": "House Cleaning & Maid Service"
+   "title": "How cleaning affects your Airbnb reviews in Greenville",
+   "city": "Greenville, SC",
+   "service": "Airbnb & Vacation Rental Cleaning"
   }
  ]
 }
