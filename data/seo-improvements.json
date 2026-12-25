@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T12:40:00Z",
-  "now": "Revisei 6 cidades (Williamston, Startex, Reidville, Inman, Greenville, Saluda), 3 diretórios e o formulário/GTM; nenhuma melhoria nova aplicada nesta rodada.",
+  "updatedAt": "2026-12-25T15:40:00Z",
+  "now": "Revisei 6 cidades (Pickens, Taylors, Mauldin, Campobello, Columbus NC, Easley), 3 diretórios e os títulos/descrições/links de 672 artigos; 1 melhoria aplicada.",
   "items": [
     {
       "id": "seo-links-greer-zip-2026-12-04",
@@ -784,7 +784,7 @@
       "action": "Reduzir o título para menos de 65 caracteres.",
       "foundAt": "2026-12-04",
       "doneAt": "2026-12-04",
-      "result": "Título agora com 57 caracteres."
+      "result": "Título agora com 56 caracteres."
     },
     {
       "id": "seo-mauldin-tr-avaliacoes-2026-12-07",
@@ -995,6 +995,20 @@
       "foundAt": "2026-12-23",
       "doneAt": "2026-12-23",
       "result": "Descrição com 159 caracteres; vai ao ar às 7h."
+    },
+    {
+      "id": "seo-titulo-taylors-weekly-2026-12-25",
+      "title": "Encurtar título do artigo semanal vs. quinzenal em Taylors",
+      "area": "conteudo",
+      "owner": "auto",
+      "status": "feita",
+      "priority": 4,
+      "page": "https://perfectservicespaintingcleaning.com/blog/weekly-vs-biweekly-maid-service-in-taylors-which-is-right-for-you.html",
+      "why": "O título tinha 68 caracteres e seria cortado no Google.",
+      "action": "Reduzir o título para até 60 caracteres.",
+      "foundAt": "2026-12-25",
+      "doneAt": "2026-12-25",
+      "result": "Título agora com 56 caracteres; vai ao ar no deploy das 7h."
     }
   ]
 }
