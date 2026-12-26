@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T10:02:23.706Z",
+ "generatedAt": "2026-12-26T10:02:21.394Z",
  "domain": "https://perfectservicespaintingcleaning.com",
  "settings": {
   "dailyPosts": 2,
@@ -8,14 +8,14 @@
   "paused": false
  },
  "totals": {
-  "urls": 547,
+  "urls": 549,
   "citiesLive": 43,
   "citiesTotal": 43,
   "fixedPagesLive": -135,
   "fixedPagesTotal": 531,
-  "posts": 682,
+  "posts": 684,
   "legacyPosts": 10,
-  "queueRemaining": 326,
+  "queueRemaining": 324,
   "articlesPerDay": 2,
   "greerDaysLeft": null
  },
@@ -128,7 +128,7 @@
    "miles": 11,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 15
+   "posts": 16
   },
   {
    "name": "Mauldin",
@@ -138,7 +138,7 @@
    "miles": 12,
    "releaseDate": "2026-11-09",
    "live": true,
-   "posts": 14
+   "posts": 15
   },
   {
    "name": "Travelers Rest",
@@ -453,6 +453,22 @@
  ],
  "recentPosts": [
   {
+   "title": "How cleaning affects your Airbnb reviews in Greenville",
+   "slug": "how-cleaning-affects-your-airbnb-reviews-in-greenville",
+   "url": "https://perfectservicespaintingcleaning.com/blog/how-cleaning-affects-your-airbnb-reviews-in-greenville",
+   "city": "Greenville, SC",
+   "service": "Airbnb cleaning",
+   "date": "2026-12-26"
+  },
+  {
+   "title": "How much does a deep cleaning cost in Mauldin, SC?",
+   "slug": "how-much-does-a-deep-cleaning-cost-in-mauldin-sc",
+   "url": "https://perfectservicespaintingcleaning.com/blog/how-much-does-a-deep-cleaning-cost-in-mauldin-sc",
+   "city": "Mauldin, SC",
+   "service": "Deep cleaning",
+   "date": "2026-12-26"
+  },
+  {
    "title": "After-party cleaning in Simpsonville: what to do the next morning",
    "slug": "after-party-cleaning-in-simpsonville-what-to-do-the-next-morning",
    "url": "https://perfectservicespaintingcleaning.com/blog/after-party-cleaning-in-simpsonville-what-to-do-the-next-morning",
@@ -461,7 +477,7 @@
    "date": "2026-12-25"
   },
   {
-   "title": "Weekly vs. biweekly maid service in Taylors: which is right for you?",
+   "title": "Weekly vs. Biweekly Maid Service in Taylors: Which Fits?",
    "slug": "weekly-vs-biweekly-maid-service-in-taylors-which-is-right-for-you",
    "url": "https://perfectservicespaintingcleaning.com/blog/weekly-vs-biweekly-maid-service-in-taylors-which-is-right-for-you",
    "city": "Taylors, SC",
@@ -755,22 +771,6 @@
    "city": "Mauldin, SC",
    "service": "One-time cleaning",
    "date": "2026-12-06"
-  },
-  {
-   "title": "A guide to eco-friendly house cleaning in Spartanburg",
-   "slug": "a-guide-to-eco-friendly-house-cleaning-in-spartanburg",
-   "url": "https://perfectservicespaintingcleaning.com/blog/a-guide-to-eco-friendly-house-cleaning-in-spartanburg",
-   "city": "Spartanburg, SC",
-   "service": "Green cleaning",
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Holiday cleaning checklist for Taylors hosts",
-   "slug": "holiday-cleaning-checklist-for-taylors-hosts",
-   "url": "https://perfectservicespaintingcleaning.com/blog/holiday-cleaning-checklist-for-taylors-hosts",
-   "city": "Taylors, SC",
-   "service": "One-time cleaning",
-   "date": "2026-12-05"
   }
  ],
  "inspectQueue": [
@@ -1236,6 +1236,8 @@
   "https://perfectservicespaintingcleaning.com/blog/pet-safe-cleaning-tips-for-greer-homes",
   "https://perfectservicespaintingcleaning.com/blog/small-space-cleaning-tips-for-greer-apartments-and-condos",
   "https://perfectservicespaintingcleaning.com/blog/what-to-expect-from-your-first-house-cleaning-in-greer",
+  "https://perfectservicespaintingcleaning.com/blog/how-cleaning-affects-your-airbnb-reviews-in-greenville",
+  "https://perfectservicespaintingcleaning.com/blog/how-much-does-a-deep-cleaning-cost-in-mauldin-sc",
   "https://perfectservicespaintingcleaning.com/blog/after-party-cleaning-in-simpsonville-what-to-do-the-next-morning",
   "https://perfectservicespaintingcleaning.com/blog/weekly-vs-biweekly-maid-service-in-taylors-which-is-right-for-you",
   "https://perfectservicespaintingcleaning.com/blog/brazilian-cleaners-vs-a-typical-cleaning-service-in-greenville",
@@ -1323,14 +1325,14 @@
  ],
  "nextTopics": [
   {
-   "title": "How much does a deep cleaning cost in Mauldin, SC?",
-   "city": "Mauldin, SC",
-   "service": "Deep Cleaning"
+   "title": "Small-space cleaning tips for Spartanburg apartments and condos",
+   "city": "Spartanburg, SC",
+   "service": "Apartment & Condo Cleaning"
   },
   {
-   "title": "How cleaning affects your Airbnb reviews in Greenville",
-   "city": "Greenville, SC",
-   "service": "Airbnb & Vacation Rental Cleaning"
+   "title": "Pet-safe cleaning tips for Simpsonville homes",
+   "city": "Simpsonville, SC",
+   "service": "Eco-Friendly Green Cleaning"
   }
  ]
 }

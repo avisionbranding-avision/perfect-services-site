@@ -1,37 +1,7 @@
 {
- "generatedAt": "2026-12-25T10:02:23.708Z",
+ "generatedAt": "2026-12-26T10:02:21.396Z",
  "dailyPosts": 3,
  "schedule": [
-  {
-   "date": "2026-12-25",
-   "id": "2026-12-25-1",
-   "cityName": "Greenville, SC",
-   "serviceName": "House Cleaning & Maid Service",
-   "button": "Book",
-   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
-   "keyword": "cleaning services Greenville SC",
-   "searchVolume": 880
-  },
-  {
-   "date": "2026-12-25",
-   "id": "2026-12-25-2",
-   "cityName": "Greenville, SC",
-   "serviceName": "Commercial & Office Cleaning",
-   "button": "Learn more",
-   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/commercial-office-cleaning/",
-   "keyword": "office cleaning Greenville SC",
-   "searchVolume": 880
-  },
-  {
-   "date": "2026-12-25",
-   "id": "2026-12-25-3",
-   "cityName": "Taylors, SC",
-   "serviceName": "Airbnb & Vacation Rental Cleaning",
-   "button": "Learn more",
-   "page": "https://perfectservicespaintingcleaning.com/areas/taylors-sc/airbnb-vacation-rental-cleaning/",
-   "keyword": "Airbnb cleaning Taylors SC",
-   "searchVolume": 10
-  },
   {
    "date": "2026-12-26",
    "id": "2026-12-26-1",
@@ -421,6 +391,36 @@
    "page": "https://perfectservicespaintingcleaning.com/areas/spartanburg-sc/airbnb-vacation-rental-cleaning/",
    "keyword": "Airbnb cleaning Spartanburg SC",
    "searchVolume": 320
+  },
+  {
+   "date": "2027-01-08",
+   "id": "2027-01-08-1",
+   "cityName": "Greenville, SC",
+   "serviceName": "House Cleaning & Maid Service",
+   "button": "Book",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
+   "keyword": "cleaning services Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2027-01-08",
+   "id": "2027-01-08-2",
+   "cityName": "Greenville, SC",
+   "serviceName": "Apartment & Condo Cleaning",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/apartment-condo-cleaning/",
+   "keyword": "apartment cleaning Greenville SC",
+   "searchVolume": 880
+  },
+  {
+   "date": "2027-01-08",
+   "id": "2027-01-08-3",
+   "cityName": "Taylors, SC",
+   "serviceName": "Commercial & Office Cleaning",
+   "button": "Learn more",
+   "page": "https://perfectservicespaintingcleaning.com/areas/taylors-sc/commercial-office-cleaning/",
+   "keyword": "cleaning company Taylors SC",
+   "searchVolume": 10
   }
  ],
  "services": [
@@ -476,6 +476,57 @@
   }
  ],
  "posts": [
+  {
+   "date": "2027-01-01",
+   "id": "2027-01-01-1",
+   "city": "greenville-sc",
+   "cityName": "Greenville, SC",
+   "service": "house-cleaning",
+   "serviceName": "House Cleaning & Maid Service",
+   "type": "Update",
+   "title": "Residential cleaning in Greenville SC, done by hand",
+   "text": "Residential cleaning in Greenville SC works best when the same local team shows up the same way every time. Our crew drives over from Greer, about 11 miles away, and cleans room by room with the Brazilian detail-first method. Kitchen counters, sink and stovetop are cleaned and sanitized, bathrooms get the toilet, shower, tub, mirrors and chrome, and floors are vacuumed and mopped by hand rather than just run over.\n\nBaseboards and door frames are touched up on a rotation, and light switches and other high-touch spots are wiped. It suits busy families, pet owners fighting hair and dander, and homeowners who want a guest-ready house every week, whether you live downtown near Main Street or in Greenville County neighborhoods off I-385. Weekly, biweekly or monthly all work. Tap Book to ask for your free in-home estimate in Greenville.",
+   "button": "Book",
+   "link": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/?utm_source=google&utm_medium=gbp_post&utm_campaign=house-cleaning&utm_content=greenville-sc#book",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/house-cleaning/",
+   "photo": "carpet-hallway-vacuum-lines.jpg",
+   "image": "https://perfectservicespaintingcleaning.com/images/gbp/2027-01-01-1.jpg",
+   "keyword": "residential cleaning Greenville SC"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2027-01-01-2",
+   "city": "greenville-sc",
+   "cityName": "Greenville, SC",
+   "service": "commercial-office-cleaning",
+   "serviceName": "Commercial & Office Cleaning",
+   "type": "Update",
+   "title": "Before you book office cleaning in Greenville",
+   "text": "Planning office cleaning in Greenville SC? A little preparation makes the first visit smoother. Decide which hours work best for your team, since we can clean around your schedule, and note which areas matter most: reception, restrooms, the break room or the main workspace. Our crew drives in from Greer, about 11 miles down I-85, and the free in-home estimate starts with a quick walk through the space so we can see it first.\n\nA regular visit covers desks and workstations, high-touch points like handles and keypads, restrooms cleaned, disinfected and restocked, the break room sink and microwave, trash and recycling, floors vacuumed and mopped, and glass doors at the entry. It suits small offices, retail stores, salons, studios and property managers with common areas. Tap Learn more to see what is included for Greenville businesses.",
+   "button": "Learn more",
+   "link": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/commercial-office-cleaning/?utm_source=google&utm_medium=gbp_post&utm_campaign=commercial-office-cleaning&utm_content=greenville-sc",
+   "page": "https://perfectservicespaintingcleaning.com/areas/greenville-sc/commercial-office-cleaning/",
+   "photo": "carpet-hallway-vacuum-lines.jpg",
+   "image": "https://perfectservicespaintingcleaning.com/images/gbp/2027-01-01-2.jpg",
+   "keyword": "office cleaning Greenville SC"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "2027-01-01-3",
+   "city": "mauldin-sc",
+   "cityName": "Mauldin, SC",
+   "service": "deep-cleaning",
+   "serviceName": "Deep Cleaning",
+   "type": "Update",
+   "title": "Deep cleaning tip for Mauldin homes",
+   "text": "Here is a quick tip for cleaning services in Mauldin SC: before a deep cleaning, clear the counters, the bathroom floor and the area around the stove. Rooms with nothing on the surfaces get cleaned faster and more thoroughly, so the time goes into the build-up instead of moving things around. Our team comes from Greer, about 12 miles up I-385 from Mauldin in Greenville County.\n\nA deep cleaning goes well beyond a regular visit: baseboards and door frames wiped by hand, cabinet fronts and handles degreased, grout lines scrubbed in the kitchen and bathrooms, fan blades, vents and light fixtures dusted, and window sills and tracks cleaned. It is a good fit before you start recurring maid service or when it has been months since a professional clean. Tap Learn more to see what is included in Mauldin.",
+   "button": "Learn more",
+   "link": "https://perfectservicespaintingcleaning.com/areas/mauldin-sc/deep-cleaning/?utm_source=google&utm_medium=gbp_post&utm_campaign=deep-cleaning&utm_content=mauldin-sc",
+   "page": "https://perfectservicespaintingcleaning.com/areas/mauldin-sc/deep-cleaning/",
+   "photo": "master-bedroom-cleaning-greer.jpg",
+   "image": "https://perfectservicespaintingcleaning.com/images/gbp/2027-01-01-3.jpg",
+   "keyword": "cleaning services Mauldin SC"
+  },
   {
    "date": "2026-12-31",
    "id": "2026-12-31-1",
