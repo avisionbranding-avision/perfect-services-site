@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:40:00Z",
+  "updatedAt": "2026-12-27T06:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -405,111 +405,111 @@
     "startex-sc": {
       "city": "Startex, SC",
       "query": "house cleaning Startex SC",
-      "checkedAt": "2026-12-26T09:34:00Z",
+      "checkedAt": "2026-12-27T06:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Startex"
+          "title": "house cleaning"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com cleaning lady Startex p0"
+          "title": "Care.com"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Startex"
+          "title": "HomeAdvisor house cleaning Startex"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com cleaning lady Startex"
+          "title": "Care.com"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi: cleaning Startex"
+          "title": "Angi cleaning"
         },
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Care.com housekeepers p2"
+          "title": "Care.com"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com cleaning lady p2"
+          "title": "Care.com"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com housekeepers p3"
+          "title": "Care.com"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com cleaning lady p3"
+          "title": "Care.com"
         },
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "BBB: janitor Startex"
+          "title": "BBB janitor Startex"
         }
       ],
       "competitors": [],
-      "tip": "Nenhuma empresa local de limpeza aparece, só diretórios; a página de Startex pode ganhar com preço claro, avaliações e links para Wellford, Duncan e Greer.",
+      "tip": "Só diretórios (Angi, Care.com, HomeAdvisor) aparecem para Startex; a página da cidade pode ganhar vantagem mostrando a proximidade com Greer e ligando aos bairros vizinhos.",
       "error": null
     },
     "reidville-sc": {
       "city": "Reidville, SC",
       "query": "house cleaning Reidville SC",
-      "checkedAt": "2026-12-26T09:34:00Z",
+      "checkedAt": "2026-12-27T06:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Reidville"
+          "title": "house cleaning"
         },
         {
           "pos": 2,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Reidville"
+          "title": "HomeAdvisor house cleaning Reidville"
         },
         {
           "pos": 3,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Dryer Vent Clean Reidville"
+          "title": "Dryer Vent Clean"
         },
         {
           "pos": 4,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: powerwashing Reidville"
+          "title": "Powerwashing Reidville"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: Post Construction Clean up"
+          "title": "Post Construction Clean up"
         },
         {
           "pos": 6,
           "domain": "merrymaids.com",
-          "title": "Merry Maids: home cleaning"
+          "title": "Merry Maids"
         },
         {
           "pos": 7,
           "domain": "instaservice.com",
-          "title": "Instaservice: bedroom cleaning Reidville"
+          "title": "InstaService Reidville"
         },
         {
           "pos": 8,
           "domain": "merrymaids.com",
-          "title": "Merry Maids: maid service"
+          "title": "Merry Maids maid service"
         },
         {
           "pos": 9,
@@ -526,7 +526,12 @@
         {
           "pos": 6,
           "domain": "merrymaids.com",
-          "name": "Merry Maids (Moore, SC)"
+          "name": "Merry Maids"
+        },
+        {
+          "pos": 7,
+          "domain": "instaservice.com",
+          "name": "InstaService"
         },
         {
           "pos": 10,
@@ -534,7 +539,7 @@
           "name": "MaidPro Greer"
         }
       ],
-      "tip": "Merry Maids cita o escritório em Reidville Road; reforçar na página de Reidville a proximidade com Greer e Moore e os serviços de limpeza pós-obra.",
+      "tip": "Merry Maids e MaidPro (franquias) aparecem na frente com páginas de recorrência semanal/quinzenal; destacar na página de Reidville as opções de limpeza recorrente e a empresa local de Greer.",
       "error": null
     },
     "five-forks-sc": {
@@ -587,14 +592,14 @@
     "inman-sc": {
       "city": "Inman, SC",
       "query": "house cleaning Inman SC",
-      "checkedAt": "2026-12-26T09:34:00Z",
+      "checkedAt": "2026-12-27T06:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Inman SC"
+          "title": "Care.com"
         },
         {
           "pos": 2,
@@ -604,17 +609,17 @@
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Inman"
+          "title": "house cleaning"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com housekeeping Inman"
+          "title": "Care.com"
         },
         {
           "pos": 5,
           "domain": "angi.com",
-          "title": "Angi: cleaning Inman"
+          "title": "Angi cleaning"
         },
         {
           "pos": 6,
@@ -624,80 +629,75 @@
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com housekeepers Inman"
+          "title": "Care.com"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com housekeeping p3"
+          "title": "Care.com"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com cleaning lady p3"
+          "title": "Care.com"
         },
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "BBB: maid service Inman"
+          "title": "BBB maid service Inman"
         }
       ],
       "competitors": [
-        {
-          "pos": 2,
-          "domain": "angi.com",
-          "name": "Williams Family Solutions LLC"
-        },
         {
           "pos": 6,
           "domain": "maidpro.com",
           "name": "MaidPro Inman"
         }
       ],
-      "tip": "MaidPro mostra nota e número de avaliações na própria página; mostrar as avaliações do Google e um bloco de perguntas sobre preço na página de Inman.",
+      "tip": "MaidPro mostra nota 4,8 com 161 avaliações na página de Inman; destacar a nota do Google (5,0) e avaliações reais na página de Inman para competir.",
       "error": null
     },
     "greenville-sc": {
       "city": "Greenville, SC",
       "query": "house cleaning Greenville SC",
-      "checkedAt": "2026-12-26T09:34:00Z",
+      "checkedAt": "2026-12-27T06:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Greenville SC"
+          "title": "Serving Greenville, SC"
         },
         {
           "pos": 2,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: 12 house cleaners in Greenville"
+          "title": "Thumbtack maids Greenville"
         },
         {
           "pos": 3,
           "domain": "thecleaningauthority.com",
-          "title": "The Cleaning Authority East Greenville: house cleaning"
+          "title": "The Cleaning Authority house cleaning"
         },
         {
           "pos": 4,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Greenville"
+          "title": "house cleaning"
         },
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "BBB: house cleaning Greenville"
+          "title": "BBB house cleaning Greenville"
         },
         {
           "pos": 6,
           "domain": "thumbtack.com",
-          "title": "Thumbtack: 15 house cleaners"
+          "title": "Thumbtack house cleaners"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Greenville SC"
+          "title": "Care.com"
         },
         {
           "pos": 8,
@@ -712,7 +712,7 @@
         {
           "pos": 10,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: House Cleaning Greenville"
+          "title": "HomeAdvisor House Cleaning"
         }
       ],
       "competitors": [
@@ -724,15 +724,10 @@
         {
           "pos": 8,
           "domain": "maidpro.com",
-          "name": "MaidPro Greer"
-        },
-        {
-          "pos": 14,
-          "domain": "maidpro.com",
-          "name": "MaidPro Greenville"
+          "name": "MaidPro"
         }
       ],
-      "tip": "Franquias (Cleaning Authority, MaidPro, Merry Maids) mostram planos semanais e quinzenais; destacar na página de Greenville os planos recorrentes, a nota 5,0 do Google e o pedido de orçamento grátis.",
+      "tip": "Cidade muito disputada: diretórios e franquias (The Cleaning Authority, MaidPro) dominam; a página de Greenville deve destacar planos semanais/quinzenais, avaliações do Google e perguntas frequentes para chamar atenção.",
       "error": null
     },
     "mauldin-sc": {
@@ -1920,29 +1915,29 @@
     "saluda-nc": {
       "city": "Saluda, NC",
       "query": "house cleaning Saluda NC",
-      "checkedAt": "2026-12-26T09:34:00Z",
+      "checkedAt": "2026-12-27T06:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Saluda NC"
+          "title": "Care.com"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "Angi: house cleaning Saluda"
+          "title": "house cleaning"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com housekeepers p3"
+          "title": "Care.com"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com housekeeping Saluda"
+          "title": "Care.com"
         },
         {
           "pos": 5,
@@ -1952,37 +1947,37 @@
         {
           "pos": 6,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: house cleaning Saluda"
+          "title": "HomeAdvisor house cleaning Saluda"
         },
         {
           "pos": 7,
-          "domain": "angi.com",
-          "title": "Angi: Mill Spring cleaning services"
+          "domain": "match.angi.com",
+          "title": "Angi Mill Spring"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com cleaning lady Saluda"
+          "title": "Care.com"
         },
         {
           "pos": 9,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: House Cleaning Saluda"
+          "title": "HomeAdvisor House Cleaning"
         },
         {
           "pos": 10,
           "domain": "care.com",
-          "title": "Care.com cleaning lady p0"
+          "title": "Care.com"
         }
       ],
       "competitors": [
         {
           "pos": 5,
           "domain": "maidpro.com",
-          "name": "MaidPro (Hendersonville)"
+          "name": "MaidPro (escritório de Hendersonville)"
         }
       ],
-      "tip": "Só MaidPro de Hendersonville aparece como empresa; reforçar a página de Saluda com atendimento semanal, avulso e o link para Hendersonville e Tryon.",
+      "tip": "Só MaidPro (de Hendersonville) e diretórios aparecem para Saluda; a página de Saluda pode explicar a distância de atendimento a partir de Greer/Hendersonville e a garantia de satisfação.",
       "error": null
     },
     "columbus-nc": {
@@ -2346,7 +2341,7 @@
     "chesnee-sc": {
       "city": "Chesnee, SC",
       "query": "house cleaning Chesnee SC",
-      "checkedAt": "2026-12-26T06:40:00Z",
+      "checkedAt": "2026-12-27T06:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
@@ -2358,57 +2353,51 @@
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com house cleaning"
+          "title": "Care.com"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com housekeeping"
+          "title": "Care.com"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com housekeeping p2"
+          "title": "Care.com"
         },
         {
           "pos": 5,
           "domain": "care.com",
-          "title": "Care.com cleaning lady"
+          "title": "Care.com"
         },
         {
           "pos": 6,
           "domain": "angi.com",
-          "title": "cleaning"
+          "title": "Angi cleaning"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com housekeepers"
+          "title": "Care.com"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com housekeepers p3"
+          "title": "Care.com"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Care.com move-out cleaning"
+          "title": "Care.com"
         },
         {
           "pos": 10,
           "domain": "angi.com",
-          "title": "couch cleaning services"
+          "title": "Angi couch cleaning"
         }
       ],
-      "competitors": [
-        {
-          "pos": 1,
-          "domain": "angi.com",
-          "name": "Sunrise Cleaning Services (listado no Angi)"
-        }
-      ],
-      "tip": "Só diretórios (Angi, Care.com) aparecem no topo, sem empresa local própria; reforçar a página de Chesnee com serviços, telefone e avaliações para competir.",
+      "competitors": [],
+      "tip": "O topo de Chesnee é só diretório (Angi e Care.com), sem empresa com site próprio; vale reforçar a página de Chesnee com serviços, bairros atendidos e pedido de orçamento grátis para ocupar esse espaço.",
       "error": null
     },
     "flat-rock-nc": {
