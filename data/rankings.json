@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:40:00Z",
+  "updatedAt": "2026-12-27T12:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
@@ -264,14 +264,14 @@
     "wade-hampton-sc": {
       "city": "Wade Hampton, SC",
       "query": "house cleaning Wade Hampton SC",
-      "checkedAt": "2026-12-26T15:40:00Z",
+      "checkedAt": "2026-12-27T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "House cleaning (Angi, Hampton)"
+          "title": "house cleaning - Hampton, SC"
         },
         {
           "pos": 2,
@@ -295,23 +295,18 @@
         },
         {
           "pos": 6,
-          "domain": "homeaglow.com",
-          "title": "Deep Cleaning Services in Hampton, SC"
-        },
-        {
-          "pos": 7,
           "domain": "maidpro.com",
           "title": "MaidPro Greer, SC"
         }
       ],
       "competitors": [
         {
-          "pos": 7,
+          "pos": 1,
           "domain": "maidpro.com",
-          "name": "MaidPro Greer, SC"
+          "name": "MaidPro Greer"
         }
       ],
-      "tip": "A busca confunde com Hampton, SC (outra cidade). Deixar claro no título e no texto da página que é Wade Hampton, Greenville County, com bairros e CEPs locais.",
+      "tip": "A busca confunde Wade Hampton com Hampton, SC (outra cidade, longe); deixar claro no título e no texto 'Wade Hampton, Greenville County (CEP 29615)' e a distância até Greer.",
       "error": null
     },
     "wellford-sc": {
@@ -769,59 +764,54 @@
     "travelers-rest-sc": {
       "city": "Travelers Rest, SC",
       "query": "house cleaning Travelers Rest SC",
-      "checkedAt": "2026-12-26T15:40:00Z",
+      "checkedAt": "2026-12-27T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com house cleaning Travelers Rest SC"
+          "title": "House cleaning in Travelers Rest, SC"
         },
         {
           "pos": 2,
           "domain": "bbb.org",
-          "title": "House Cleaning (BBB, Travelers Rest)"
+          "title": "House Cleaning - Travelers Rest, SC"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Housekeeping Travelers Rest"
+          "title": "Housekeeping in Travelers Rest, SC"
         },
         {
           "pos": 4,
-          "domain": "care.com",
-          "title": "Cleaning lady Travelers Rest"
+          "domain": "angi.com",
+          "title": "Cleaning in Travelers Rest, SC"
         },
         {
           "pos": 5,
-          "domain": "bbb.org",
-          "title": "Cleaning Services (BBB)"
+          "domain": "homeadvisor.com",
+          "title": "House cleaning Travelers Rest, SC"
         },
         {
           "pos": 6,
-          "domain": "homeadvisor.com",
-          "title": "Range Hood Clean"
-        },
-        {
-          "pos": 7,
-          "domain": "angi.com",
-          "title": "Cleaning (Angi, Travelers Rest)"
-        },
-        {
-          "pos": 8,
-          "domain": "homeadvisor.com",
-          "title": "House cleaning Travelers Rest SC"
+          "domain": "care.com",
+          "title": "Patty's Housekeeping"
         }
       ],
       "competitors": [
         {
-          "pos": 12,
+          "pos": 1,
           "domain": "care.com",
           "name": "Patty's Housekeeping"
+        },
+        {
+          "pos": 2,
+          "domain": "care.com",
+          "name": "Cantrell Painting and Cleaning Services"
         }
       ],
-      "tip": "Diretórios dominam; os perfis mostram nota (ex.: 5,0 no HomeAdvisor) e preço por hora. Destacar avaliações do Google e um bloco de preços na página de Travelers Rest.",
+      "tip": "Só diretórios e pequenas empresas em listagens; mostrar na página de Travelers Rest a nota do Google, o preço inicial e os bairros atendidos (o Angi mostra nota média 4,6 na página).",
       "error": null
     },
     "campobello-sc": {
@@ -889,48 +879,43 @@
     "moore-sc": {
       "city": "Moore, SC",
       "query": "house cleaning Moore SC",
-      "checkedAt": "2026-12-26T15:40:00Z",
+      "checkedAt": "2026-12-27T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "House cleaning (Angi, Moore)"
+          "title": "house cleaning - Moore, SC"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com house cleaning Moore SC"
+          "title": "House cleaning in Moore, SC"
         },
         {
           "pos": 3,
-          "domain": "angi.com",
+          "domain": "match.angi.com",
           "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 4,
-          "domain": "angi.com",
-          "title": "Compare Quotes from Cleaning Services"
+          "domain": "homeadvisor.com",
+          "title": "house cleaning Moore, SC"
         },
         {
           "pos": 5,
-          "domain": "care.com",
-          "title": "Housekeeping Moore SC"
+          "domain": "bbb.org",
+          "title": "maid service - Moore, SC"
         },
         {
           "pos": 6,
-          "domain": "homeadvisor.com",
-          "title": "House cleaning Moore SC"
-        },
-        {
-          "pos": 7,
-          "domain": "bbb.org",
-          "title": "Maid service (BBB, Moore)"
+          "domain": "care.com",
+          "title": "Housekeeping in Moore, SC"
         }
       ],
       "competitors": [],
-      "tip": "Nenhuma empresa local aparece, só diretórios. Oportunidade: página de Moore com preços, FAQ e avaliações para ser a única empresa com site próprio nos resultados.",
+      "tip": "Diretórios dominam e mostram nota (Angi 4,6) e preço por hora; na página de Moore destacar orçamento grátis, avaliações reais e perguntas sobre preço.",
       "error": null
     },
     "simpsonville-sc": {
@@ -1009,72 +994,61 @@
     "berea-sc": {
       "city": "Berea, SC",
       "query": "house cleaning Berea SC",
-      "checkedAt": "2026-12-26T15:40:00Z",
+      "checkedAt": "2026-12-27T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "aaarousse.com",
-          "title": "Hoarding cleanup in Berea SC"
+          "title": "Hoarding cleanup Berea, SC"
         },
         {
           "pos": 2,
           "domain": "nannylane.com",
-          "title": "Housekeeper nannies in Berea SC"
+          "title": "Housekeeper nanny in Berea, SC"
         },
         {
           "pos": 3,
-          "domain": "homeadvisor.com",
-          "title": "One-time cleaning (Berea, OH)"
+          "domain": "bbb.org",
+          "title": "House Cleaning - SC"
         },
         {
           "pos": 4,
           "domain": "bbb.org",
-          "title": "House Cleaning (BBB, SC)"
+          "title": "House Cleaning - Newberry"
         },
         {
           "pos": 5,
-          "domain": "bbb.org",
-          "title": "House Cleaning (BBB, Newberry)"
-        },
-        {
-          "pos": 6,
           "domain": "thumbtack.com",
           "title": "SC Preferred Cleaners"
         },
         {
-          "pos": 7,
+          "pos": 6,
           "domain": "maids.com",
           "title": "House Cleaning Services in South Carolina"
         }
       ],
-      "competitors": [
-        {
-          "pos": 1,
-          "domain": "aaarousse.com",
-          "name": "AAA Rousse (limpeza de acumuladores)"
-        }
-      ],
-      "tip": "Resultados fracos e fora do tema (outros estados, serviços de nanny). Boa chance de aparecer: reforçar a página de Berea com 'house cleaning Berea SC' no título e links dos artigos de Greer.",
+      "competitors": [],
+      "tip": "Nenhuma empresa local de limpeza residencial aparece para Berea; oportunidade: página de Berea com serviços, preço inicial, orçamento grátis e distância de Greer.",
       "error": null
     },
     "parker-sc": {
       "city": "Parker, SC",
       "query": "house cleaning Parker SC",
-      "checkedAt": "2026-12-26T15:40:00Z",
+      "checkedAt": "2026-12-27T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "homeadvisor.com",
-          "title": "Parkers Cleaning (outra região)"
+          "title": "Parker's Cleaning"
         },
         {
           "pos": 2,
           "domain": "thumbtack.com",
-          "title": "Cleaning services (Jasper, GA)"
+          "title": "cleaning services"
         },
         {
           "pos": 3,
@@ -1088,33 +1062,23 @@
         },
         {
           "pos": 5,
-          "domain": "angi.com",
-          "title": "Compare Quotes (State Park, SC)"
+          "domain": "match.angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 6,
           "domain": "servpro.com",
           "title": "Parker Cleanup and Restoration"
-        },
-        {
-          "pos": 7,
-          "domain": "aaarousse.com",
-          "title": "Hoarding cleanup Parker SC"
-        },
-        {
-          "pos": 8,
-          "domain": "maidpro.com",
-          "title": "MaidPro Greer, SC"
         }
       ],
       "competitors": [
         {
-          "pos": 8,
-          "domain": "maidpro.com",
-          "name": "MaidPro Greer, SC"
+          "pos": 1,
+          "domain": "homeadvisor.com",
+          "name": "Parker's Cleaning"
         }
       ],
-      "tip": "Poucos resultados realmente locais; MaidPro Greer é a única empresa de limpeza residencial próxima. Reforçar a página de Parker com o nome do bairro e a ligação com Greenville/Greer.",
+      "tip": "Resultados fracos e de outras cidades; reforçar na página de Parker o nome 'Parker, SC (Greenville County)', preço inicial e orçamento grátis para ocupar o espaço.",
       "error": null
     },
     "gantt-sc": {
@@ -2381,84 +2345,48 @@
     "williamston-sc": {
       "city": "Williamston, SC",
       "query": "house cleaning Williamston SC",
-      "checkedAt": "2026-12-26T12:45:00Z",
+      "checkedAt": "2026-12-27T12:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
-          "domain": "angi.com",
-          "title": "Top 10 Best House cleaners in Williamston, SC"
+          "domain": "care.com",
+          "title": "Find Trusted House Cleaning Services in Williamston, SC"
         },
         {
           "pos": 2,
-          "domain": "yellowpages.com",
-          "title": "Best 30 House Cleaning in Williamston, SC with Reviews"
+          "domain": "angi.com",
+          "title": "Angi: house cleaning in Williamston, SC"
         },
         {
           "pos": 3,
-          "domain": "ariscleaningservices.com",
-          "title": "Affordable Cleaning Service in Williamston, SC"
+          "domain": "match.angi.com",
+          "title": "Compare Quotes from House Cleaning Services"
         },
         {
           "pos": 4,
-          "domain": "myhomet.com",
-          "title": "House Cleaning in Williamston, South Carolina"
+          "domain": "care.com",
+          "title": "Evans Cleaning Service (Williamston, SC)"
         },
         {
           "pos": 5,
-          "domain": "gototalcarecleaning.com",
-          "title": "House Cleaning Williamston, SC"
+          "domain": "homeadvisor.com",
+          "title": "Cleaning one time service - Williamston, SC"
         },
         {
           "pos": 6,
-          "domain": "getsudgo.com",
-          "title": "House Cleaning & Maid Service Williamston, SC"
+          "domain": "homeadvisor.com",
+          "title": "Maid Service - Williamston, SC"
         },
         {
           "pos": 7,
-          "domain": "cvpressurewash.com",
-          "title": "Pressure Washing Williamston SC"
-        },
-        {
-          "pos": 8,
-          "domain": "homeglowcleaningservices.com",
-          "title": "House Cleaning in Williamston, SC"
-        },
-        {
-          "pos": 9,
-          "domain": "nestlyhomeservices.com",
-          "title": "Williamston, South Carolina House & Deep Cleaning"
+          "domain": "thebuildermarket.com",
+          "title": "Top-Rated Cleaning & Maid Services in Williamston, SC"
         }
       ],
-      "competitors": [
-        {
-          "pos": 3,
-          "domain": "ariscleaningservices.com",
-          "name": "Aris Cleaning Services"
-        },
-        {
-          "pos": 5,
-          "domain": "gototalcarecleaning.com",
-          "name": "TotalCare Cleaning"
-        },
-        {
-          "pos": 6,
-          "domain": "getsudgo.com",
-          "name": "Sudgo"
-        },
-        {
-          "pos": 8,
-          "domain": "homeglowcleaningservices.com",
-          "name": "Home Glow Cleaning Services"
-        },
-        {
-          "pos": 9,
-          "domain": "nestlyhomeservices.com",
-          "name": "Nestly Home Services"
-        }
-      ],
-      "tip": "Os concorrentes mostram preço inicial na página (a partir de cerca de US$ 81–139); incluir uma faixa de preço e o que está incluso na página de Williamston, e citar Greer como base próxima.",
+      "competitors": [],
+      "tip": "Só diretórios (Care.com, Angi, HomeAdvisor) no topo, com preço por hora visível; mostrar na página de Williamston o preço inicial, o orçamento grátis e perguntas frequentes para ganhar dos diretórios.",
       "error": null
     },
     "pacolet-sc": {
