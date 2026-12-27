@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-26T21:45:00Z",
+  "updatedAt": "2026-12-27T00:40:00Z",
   "method": "Busca na web (aproximada, não é o Google oficial)",
   "cities": {
     "greer-sc": {
       "city": "Greer, SC",
       "query": "house cleaning Greer SC",
-      "checkedAt": "2026-12-26T03:40:00Z",
+      "checkedAt": "2026-12-27T00:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com house cleaning Greer SC"
+          "title": "Care.com house cleaning Greer"
         },
         {
           "pos": 2,
@@ -22,7 +22,7 @@
         {
           "pos": 3,
           "domain": "angi.com",
-          "title": "House cleaning Greer"
+          "title": "house cleaning Greer"
         },
         {
           "pos": 4,
@@ -47,7 +47,7 @@
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Cleaning lady Greer SC"
+          "title": "Care.com cleaning lady Greer"
         },
         {
           "pos": 9,
@@ -57,7 +57,7 @@
         {
           "pos": 10,
           "domain": "bbb.org",
-          "title": "Maid service Greer SC"
+          "title": "maid service Greer"
         }
       ],
       "competitors": [
@@ -72,7 +72,7 @@
           "name": "The Cleaning Authority Greer"
         }
       ],
-      "tip": "MaidPro (nota 4,8 com 161 avaliações segundo a busca) e The Cleaning Authority disputam o topo; na página de Greer, destacar avaliações do Google, preço inicial e orçamento grátis, e ser empresa local.",
+      "tip": "MaidPro mostra nota 4,8 com 161 avaliações e Angi mostra média 4,6; destacar na página de Greer as avaliações do Google (5,0) e criar o perfil no Angi para entrar nesses resultados.",
       "error": null
     },
     "taylors-sc": {
@@ -166,19 +166,19 @@
     "duncan-sc": {
       "city": "Duncan, SC",
       "query": "house cleaning Duncan SC",
-      "checkedAt": "2026-12-26T03:40:00Z",
+      "checkedAt": "2026-12-27T00:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com house cleaning Duncan SC"
+          "title": "Care.com house cleaning Duncan"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "House cleaning Duncan"
+          "title": "house cleaning Duncan"
         },
         {
           "pos": 3,
@@ -188,27 +188,27 @@
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Housekeeping Duncan SC"
+          "title": "Care.com housekeeping Duncan"
         },
         {
           "pos": 5,
           "domain": "homeadvisor.com",
-          "title": "Compare Quotes from Cleaning Services"
+          "title": "Maid Service Duncan"
         },
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "Maid service Duncan"
+          "title": "maid service Duncan"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Cleaning lady Duncan SC"
+          "title": "Care.com cleaning lady Duncan"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Housekeeping Duncan page 2"
+          "title": "Care.com housekeeping Duncan page 2"
         },
         {
           "pos": 9,
@@ -222,30 +222,30 @@
         }
       ],
       "competitors": [],
-      "tip": "Nenhuma empresa local de limpeza aparece, só diretórios; a página de Duncan pode ganhar com preço inicial, FAQ e a distância de 5 milhas até Greer.",
+      "tip": "Só diretórios (Care.com, Angi, HomeAdvisor, BBB) no topo; nenhuma empresa local própria aparece. Há espaço: página de Duncan com preços, FAQ e a distância de Greer deve competir.",
       "error": null
     },
     "lyman-sc": {
       "city": "Lyman, SC",
       "query": "house cleaning Lyman SC",
-      "checkedAt": "2026-12-26T03:40:00Z",
+      "checkedAt": "2026-12-27T00:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "House cleaning Lyman"
+          "title": "house cleaning Lyman"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com house cleaning Lyman SC"
+          "title": "Care.com house cleaning Lyman"
         },
         {
           "pos": 3,
           "domain": "bbb.org",
-          "title": "House cleaning Lyman"
+          "title": "house cleaning Lyman"
         },
         {
           "pos": 4,
@@ -260,31 +260,31 @@
         {
           "pos": 6,
           "domain": "bbb.org",
-          "title": "Maid service Lyman"
+          "title": "maid service Lyman"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Housekeeping Lyman SC"
+          "title": "Care.com housekeeping Lyman"
         },
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Cleaning lady Lyman SC"
+          "title": "Care.com cleaning lady Lyman"
         },
         {
           "pos": 9,
           "domain": "care.com",
-          "title": "Cleaning lady Lyman page 2"
+          "title": "Care.com cleaning lady Lyman page 2"
         },
         {
           "pos": 10,
           "domain": "homeadvisor.com",
-          "title": "House cleaning Lyman SC"
+          "title": "House Cleaning Lyman"
         }
       ],
       "competitors": [],
-      "tip": "Só diretórios no topo; na página de Lyman, mostrar preço inicial, orçamento grátis e perguntas frequentes para competir com as listas.",
+      "tip": "Topo dominado por Angi, Care.com e BBB, sem empresa local. Completar o perfil no BBB e no Angi e reforçar a página de Lyman com FAQ local e avaliações.",
       "error": null
     },
     "wade-hampton-sc": {
@@ -1015,14 +1015,14 @@
     "simpsonville-sc": {
       "city": "Simpsonville, SC",
       "query": "house cleaning Simpsonville SC",
-      "checkedAt": "2026-12-26T00:40:00Z",
+      "checkedAt": "2026-12-27T00:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "care.com",
-          "title": "Care.com: house cleaning Simpsonville"
+          "title": "Care.com house cleaning Simpsonville"
         },
         {
           "pos": 2,
@@ -1037,52 +1037,52 @@
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Care.com: housekeeping Simpsonville"
+          "title": "Care.com housekeeping Simpsonville"
         },
         {
           "pos": 5,
           "domain": "bbb.org",
-          "title": "BBB: cleaning services Simpsonville"
+          "title": "Cleaning Services Simpsonville"
         },
         {
           "pos": 6,
           "domain": "angi.com",
-          "title": "Compare Quotes: Maid Service Simpsonville"
+          "title": "Compare Quotes from Cleaning Services"
         },
         {
           "pos": 7,
           "domain": "care.com",
-          "title": "Care.com: housekeepers Simpsonville"
+          "title": "Care.com housekeepers Simpsonville"
         },
         {
           "pos": 8,
           "domain": "homeadvisor.com",
-          "title": "HomeAdvisor: one-time cleaning Simpsonville"
+          "title": "One-Time Cleaning Services"
         },
         {
           "pos": 9,
-          "domain": "thumbtack.com",
-          "title": "Purely Cleaning Solutions"
+          "domain": "care.com",
+          "title": "Care.com cleaning lady Simpsonville"
         },
         {
           "pos": 10,
-          "domain": "care.com",
-          "title": "Care.com: cleaning lady Simpsonville"
+          "domain": "thumbtack.com",
+          "title": "Purely Cleaning Solutions"
         }
       ],
       "competitors": [
         {
           "pos": 2,
           "domain": "maidpro.com",
-          "name": "MaidPro Simpsonville"
+          "name": "MaidPro Simpsonville, SC"
         },
         {
-          "pos": 9,
+          "pos": 10,
           "domain": "thumbtack.com",
           "name": "Purely Cleaning Solutions"
         }
       ],
-      "tip": "MaidPro (franquia) é a única empresa de limpeza no topo; reforçar na página de Simpsonville a nota do Google, preço inicial e o atendimento familiar local.",
+      "tip": "Os 10 primeiros são diretórios e a franquia MaidPro; só aparece o preço por hora do Care.com. Reforçar a página de Simpsonville com faixa de preço, FAQ e avaliações reais do Google para ganhar espaço.",
       "error": null
     },
     "berea-sc": {
@@ -2227,29 +2227,29 @@
     "gray-court-sc": {
       "city": "Gray Court, SC",
       "query": "house cleaning Gray Court SC",
-      "checkedAt": "2026-12-26T03:40:00Z",
+      "checkedAt": "2026-12-27T00:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "bbb.org",
-          "title": "House Cleaning, Gray Court (1.249 resultados)"
+          "title": "House Cleaning Gray Court"
         },
         {
           "pos": 2,
           "domain": "angi.com",
-          "title": "House cleaning Gray Court"
+          "title": "house cleaning Gray Court"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Care.com Gray Court SC"
+          "title": "Care.com house cleaning Gray Court"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Cleaning lady Gray Court SC"
+          "title": "Care.com cleaning lady Gray Court"
         },
         {
           "pos": 5,
@@ -2264,7 +2264,7 @@
         {
           "pos": 7,
           "domain": "bbb.org",
-          "title": "Estate Cleaning Services"
+          "title": "Estate Cleaning Services Gray Court"
         },
         {
           "pos": 8,
@@ -2282,14 +2282,8 @@
           "title": "Floor Cleaning Gray Court"
         }
       ],
-      "competitors": [
-        {
-          "pos": 12,
-          "domain": "instaservice.com",
-          "name": "InstaService house cleaning Gray Court"
-        }
-      ],
-      "tip": "Topo dominado por diretórios, sem empresa local; destacar na página de Gray Court limpeza de mudança, orçamento grátis e preço inicial.",
+      "competitors": [],
+      "tip": "BBB, Angi e Care.com ocupam o topo e só 1 resultado de plataforma de agendamento (InstaService) aparece. Criar o perfil no BBB e reforçar a página de Gray Court com serviços de mudança e FAQ.",
       "error": null
     },
     "pelzer-sc": {
@@ -2357,29 +2351,29 @@
     "cowpens-sc": {
       "city": "Cowpens, SC",
       "query": "house cleaning Cowpens SC",
-      "checkedAt": "2026-12-26T03:40:00Z",
+      "checkedAt": "2026-12-27T00:40:00Z",
       "ourPosition": null,
       "ourUrl": null,
       "top": [
         {
           "pos": 1,
           "domain": "angi.com",
-          "title": "House cleaning Cowpens"
+          "title": "house cleaning Cowpens"
         },
         {
           "pos": 2,
           "domain": "care.com",
-          "title": "Care.com house cleaning Cowpens SC"
+          "title": "Care.com house cleaning Cowpens"
         },
         {
           "pos": 3,
           "domain": "care.com",
-          "title": "Housekeepers Cowpens page 2"
+          "title": "cowpens sc page2"
         },
         {
           "pos": 4,
           "domain": "care.com",
-          "title": "Cleaning lady Cowpens SC"
+          "title": "Care.com cleaning lady Cowpens"
         },
         {
           "pos": 5,
@@ -2389,7 +2383,7 @@
         {
           "pos": 6,
           "domain": "care.com",
-          "title": "Housekeeping services Cowpens"
+          "title": "cowpens sc"
         },
         {
           "pos": 7,
@@ -2399,12 +2393,12 @@
         {
           "pos": 8,
           "domain": "care.com",
-          "title": "Care.com profile"
+          "title": "jennyb6458 housekeeper"
         },
         {
           "pos": 9,
           "domain": "angi.com",
-          "title": "No-Prints Professional Cleaning Service"
+          "title": "No Prints Professional Cleaning Service"
         },
         {
           "pos": 10,
@@ -2416,10 +2410,10 @@
         {
           "pos": 9,
           "domain": "angi.com",
-          "name": "No-Prints Professional Cleaning Service"
+          "name": "No Prints Professional Cleaning Service"
         }
       ],
-      "tip": "Só uma empresa local (No-Prints, com avaliações antigas de 2015 a 2018 na Angi); a página de Cowpens pode ganhar com avaliações recentes, preço inicial e FAQ.",
+      "tip": "Resultados fracos e quase só diretórios; Angi mostra 4,5 com 98 avaliações. Uma página de Cowpens com preço, FAQ e avaliações pode chegar ao topo rápido.",
       "error": null
     },
     "chesnee-sc": {

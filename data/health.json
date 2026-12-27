@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T21:45:00Z",
+  "checkedAt": "2026-12-27T00:40:00Z",
   "overall": "ok",
   "checks": [
     {
@@ -24,13 +24,13 @@
       "id": "daily_run",
       "label": "Rotina diária",
       "status": "ok",
-      "detail": "Rotina de hoje (26/12) publicou às 10:02 UTC"
+      "detail": "Rotina de ontem (26/12) publicou às 10:02 UTC"
     },
     {
       "id": "daily_count",
       "label": "Quantidade de artigos",
       "status": "ok",
-      "detail": "2 artigos de hoje, como esperado"
+      "detail": "Ainda não é hora da rotina de hoje; ontem saíram 2 artigos, como esperado"
     },
     {
       "id": "gbp_posts",
@@ -77,6 +77,11 @@
   ],
   "fixes": [],
   "history": [
+    {
+      "at": "2026-12-27T00:40:00Z",
+      "overall": "ok",
+      "summary": "Tudo certo"
+    },
     {
       "at": "2026-12-26T21:45:00Z",
       "overall": "ok",
@@ -369,11 +374,6 @@
     },
     {
       "at": "2026-12-19T15:40:00Z",
-      "overall": "ok",
-      "summary": "Tudo certo"
-    },
-    {
-      "at": "2026-12-19T12:40:00Z",
       "overall": "ok",
       "summary": "Tudo certo"
     }
